@@ -1,0 +1,586 @@
+{
+  "durationSec": 52.222,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_hook",
+      "text": "Ever lie down to rest, scroll your phone for thirty minutes, and somehow feel more exhausted than when you were working?",
+      "startSec": 0.1,
+      "endSec": 9.96,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "01b",
+      "scene": "scene1_hook",
+      "text": "Your body rested, but your brain just ran a sprint.",
+      "startSec": 10.18,
+      "endSec": 14.387,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_overload",
+      "text": "Every swipe forces your prefrontal cortex to rapidly switch contexts, a joke, bad news, an ad, a debate, dozens of emotional resets every single minute.",
+      "startSec": 14.647,
+      "endSec": 27.131,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_isometric",
+      "text": "That constant switching burns glucose fast and blocks your brain's actual recharge system, the default mode network, which only turns on when your mind has nothing to consume.",
+      "startSec": 27.391,
+      "endSec": 41.696,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_reframe",
+      "text": "Scrolling isn't rest.",
+      "startSec": 41.956,
+      "endSec": 43.699,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "04b",
+      "scene": "scene4_reframe",
+      "text": "It's stimulation in disguise.",
+      "startSec": 43.899,
+      "endSec": 46.256,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "05a",
+      "scene": "scene5_payoff",
+      "text": "Want real energy back?",
+      "startSec": 46.496,
+      "endSec": 48.286,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "05b",
+      "scene": "scene5_payoff",
+      "text": "Put the screen down for five quiet minutes.",
+      "startSec": 48.506,
+      "endSec": 52.022,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Ever",
+      "startSec": 0.0,
+      "endSec": 0.54
+    },
+    {
+      "word": "lie",
+      "startSec": 0.54,
+      "endSec": 0.84
+    },
+    {
+      "word": "down",
+      "startSec": 0.84,
+      "endSec": 1.18
+    },
+    {
+      "word": "to",
+      "startSec": 1.18,
+      "endSec": 1.4
+    },
+    {
+      "word": "rest,",
+      "startSec": 1.4,
+      "endSec": 1.64
+    },
+    {
+      "word": "scroll",
+      "startSec": 2.24,
+      "endSec": 2.64
+    },
+    {
+      "word": "your",
+      "startSec": 2.64,
+      "endSec": 2.92
+    },
+    {
+      "word": "phone",
+      "startSec": 2.92,
+      "endSec": 3.2
+    },
+    {
+      "word": "for",
+      "startSec": 3.2,
+      "endSec": 3.42
+    },
+    {
+      "word": "30",
+      "startSec": 3.42,
+      "endSec": 3.82
+    },
+    {
+      "word": "minutes,",
+      "startSec": 3.82,
+      "endSec": 4.2
+    },
+    {
+      "word": "and",
+      "startSec": 4.84,
+      "endSec": 5.18
+    },
+    {
+      "word": "somehow",
+      "startSec": 5.18,
+      "endSec": 5.74
+    },
+    {
+      "word": "feel",
+      "startSec": 5.74,
+      "endSec": 6.44
+    },
+    {
+      "word": "more",
+      "startSec": 6.44,
+      "endSec": 6.72
+    },
+    {
+      "word": "exhausted",
+      "startSec": 6.72,
+      "endSec": 7.26
+    },
+    {
+      "word": "than",
+      "startSec": 8.04,
+      "endSec": 8.42
+    },
+    {
+      "word": "when",
+      "startSec": 8.42,
+      "endSec": 8.86
+    },
+    {
+      "word": "you",
+      "startSec": 8.86,
+      "endSec": 9.12
+    },
+    {
+      "word": "were",
+      "startSec": 9.12,
+      "endSec": 9.28
+    },
+    {
+      "word": "working.",
+      "startSec": 9.28,
+      "endSec": 9.68
+    },
+    {
+      "word": "Your",
+      "startSec": 10.36,
+      "endSec": 10.58
+    },
+    {
+      "word": "body",
+      "startSec": 10.58,
+      "endSec": 10.92
+    },
+    {
+      "word": "rested,",
+      "startSec": 10.92,
+      "endSec": 11.2
+    },
+    {
+      "word": "but",
+      "startSec": 12.04,
+      "endSec": 12.22
+    },
+    {
+      "word": "your",
+      "startSec": 12.22,
+      "endSec": 12.34
+    },
+    {
+      "word": "brain",
+      "startSec": 12.34,
+      "endSec": 12.68
+    },
+    {
+      "word": "just",
+      "startSec": 12.68,
+      "endSec": 13.12
+    },
+    {
+      "word": "ran",
+      "startSec": 13.12,
+      "endSec": 13.46
+    },
+    {
+      "word": "a",
+      "startSec": 13.46,
+      "endSec": 13.7
+    },
+    {
+      "word": "sprint.",
+      "startSec": 13.7,
+      "endSec": 14.0
+    },
+    {
+      "word": "Every",
+      "startSec": 14.64,
+      "endSec": 15.02
+    },
+    {
+      "word": "swipe",
+      "startSec": 15.02,
+      "endSec": 15.44
+    },
+    {
+      "word": "forces",
+      "startSec": 15.44,
+      "endSec": 15.96
+    },
+    {
+      "word": "your",
+      "startSec": 15.96,
+      "endSec": 16.32
+    },
+    {
+      "word": "prefrontal",
+      "startSec": 16.32,
+      "endSec": 16.82
+    },
+    {
+      "word": "cortex",
+      "startSec": 16.82,
+      "endSec": 17.38
+    },
+    {
+      "word": "to",
+      "startSec": 17.38,
+      "endSec": 18.04
+    },
+    {
+      "word": "rapidly",
+      "startSec": 18.04,
+      "endSec": 18.38
+    },
+    {
+      "word": "switch",
+      "startSec": 18.38,
+      "endSec": 19.0
+    },
+    {
+      "word": "contexts,",
+      "startSec": 19.0,
+      "endSec": 19.58
+    },
+    {
+      "word": "a",
+      "startSec": 20.18,
+      "endSec": 20.32
+    },
+    {
+      "word": "joke,",
+      "startSec": 20.32,
+      "endSec": 20.58
+    },
+    {
+      "word": "bad",
+      "startSec": 21.16,
+      "endSec": 21.3
+    },
+    {
+      "word": "news,",
+      "startSec": 21.3,
+      "endSec": 21.64
+    },
+    {
+      "word": "and",
+      "startSec": 22.18,
+      "endSec": 22.36
+    },
+    {
+      "word": "add",
+      "startSec": 22.36,
+      "endSec": 22.68
+    },
+    {
+      "word": "a",
+      "startSec": 22.68,
+      "endSec": 23.1
+    },
+    {
+      "word": "debate,",
+      "startSec": 23.1,
+      "endSec": 23.4
+    },
+    {
+      "word": "dozens",
+      "startSec": 23.82,
+      "endSec": 24.18
+    },
+    {
+      "word": "of",
+      "startSec": 24.18,
+      "endSec": 24.5
+    },
+    {
+      "word": "emotional",
+      "startSec": 24.5,
+      "endSec": 24.78
+    },
+    {
+      "word": "resets",
+      "startSec": 24.78,
+      "endSec": 25.6
+    },
+    {
+      "word": "every",
+      "startSec": 25.6,
+      "endSec": 26.14
+    },
+    {
+      "word": "single",
+      "startSec": 26.14,
+      "endSec": 26.54
+    },
+    {
+      "word": "minute.",
+      "startSec": 26.54,
+      "endSec": 26.96
+    },
+    {
+      "word": "That",
+      "startSec": 26.96,
+      "endSec": 27.6
+    },
+    {
+      "word": "constant",
+      "startSec": 27.6,
+      "endSec": 27.98
+    },
+    {
+      "word": "switching",
+      "startSec": 27.98,
+      "endSec": 28.64
+    },
+    {
+      "word": "burns",
+      "startSec": 28.64,
+      "endSec": 29.22
+    },
+    {
+      "word": "glucose",
+      "startSec": 29.22,
+      "endSec": 30.08
+    },
+    {
+      "word": "fast",
+      "startSec": 30.08,
+      "endSec": 30.8
+    },
+    {
+      "word": "and",
+      "startSec": 30.8,
+      "endSec": 31.64
+    },
+    {
+      "word": "blocks",
+      "startSec": 31.64,
+      "endSec": 32.08
+    },
+    {
+      "word": "your",
+      "startSec": 32.08,
+      "endSec": 32.44
+    },
+    {
+      "word": "brain's",
+      "startSec": 32.44,
+      "endSec": 32.96
+    },
+    {
+      "word": "actual",
+      "startSec": 32.96,
+      "endSec": 33.48
+    },
+    {
+      "word": "recharge",
+      "startSec": 33.48,
+      "endSec": 33.86
+    },
+    {
+      "word": "system.",
+      "startSec": 33.86,
+      "endSec": 34.56
+    },
+    {
+      "word": "The",
+      "startSec": 35.38,
+      "endSec": 35.52
+    },
+    {
+      "word": "default",
+      "startSec": 35.52,
+      "endSec": 35.96
+    },
+    {
+      "word": "mode",
+      "startSec": 35.96,
+      "endSec": 36.28
+    },
+    {
+      "word": "network,",
+      "startSec": 36.28,
+      "endSec": 36.68
+    },
+    {
+      "word": "which",
+      "startSec": 37.36,
+      "endSec": 37.7
+    },
+    {
+      "word": "only",
+      "startSec": 37.7,
+      "endSec": 38.06
+    },
+    {
+      "word": "turns",
+      "startSec": 38.06,
+      "endSec": 38.56
+    },
+    {
+      "word": "on",
+      "startSec": 38.56,
+      "endSec": 38.84
+    },
+    {
+      "word": "when",
+      "startSec": 38.84,
+      "endSec": 39.02
+    },
+    {
+      "word": "your",
+      "startSec": 39.02,
+      "endSec": 39.16
+    },
+    {
+      "word": "mind",
+      "startSec": 39.16,
+      "endSec": 39.68
+    },
+    {
+      "word": "has",
+      "startSec": 39.68,
+      "endSec": 40.32
+    },
+    {
+      "word": "nothing",
+      "startSec": 40.32,
+      "endSec": 40.7
+    },
+    {
+      "word": "to",
+      "startSec": 40.7,
+      "endSec": 40.88
+    },
+    {
+      "word": "consume.",
+      "startSec": 40.88,
+      "endSec": 41.34
+    },
+    {
+      "word": "Scrolling",
+      "startSec": 42.28,
+      "endSec": 42.6
+    },
+    {
+      "word": "isn't",
+      "startSec": 42.6,
+      "endSec": 43.06
+    },
+    {
+      "word": "rest.",
+      "startSec": 43.06,
+      "endSec": 43.24
+    },
+    {
+      "word": "It's",
+      "startSec": 44.08,
+      "endSec": 44.22
+    },
+    {
+      "word": "stimulation",
+      "startSec": 44.22,
+      "endSec": 44.64
+    },
+    {
+      "word": "in",
+      "startSec": 44.64,
+      "endSec": 45.22
+    },
+    {
+      "word": "disguise.",
+      "startSec": 45.22,
+      "endSec": 45.6
+    },
+    {
+      "word": "Want",
+      "startSec": 46.86,
+      "endSec": 46.96
+    },
+    {
+      "word": "real",
+      "startSec": 46.96,
+      "endSec": 47.24
+    },
+    {
+      "word": "energy",
+      "startSec": 47.24,
+      "endSec": 47.74
+    },
+    {
+      "word": "back?",
+      "startSec": 47.74,
+      "endSec": 48.02
+    },
+    {
+      "word": "Put",
+      "startSec": 48.98,
+      "endSec": 49.06
+    },
+    {
+      "word": "the",
+      "startSec": 49.06,
+      "endSec": 49.2
+    },
+    {
+      "word": "screen",
+      "startSec": 49.2,
+      "endSec": 49.48
+    },
+    {
+      "word": "down",
+      "startSec": 49.48,
+      "endSec": 49.82
+    },
+    {
+      "word": "for",
+      "startSec": 49.82,
+      "endSec": 50.22
+    },
+    {
+      "word": "five",
+      "startSec": 50.22,
+      "endSec": 50.72
+    },
+    {
+      "word": "quiet",
+      "startSec": 50.72,
+      "endSec": 51.14
+    },
+    {
+      "word": "minutes.",
+      "startSec": 51.14,
+      "endSec": 51.64
+    }
+  ]
+}

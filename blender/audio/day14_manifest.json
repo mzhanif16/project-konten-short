@@ -1,0 +1,589 @@
+{
+  "durationSec": 51.872,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_hook",
+      "text": "Ever notice how you always quit a new habit right around Day 14?",
+      "startSec": 0.1,
+      "endSec": 5.363,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "01b",
+      "scene": "scene1_hook",
+      "text": "It's not because you're lazy.",
+      "startSec": 5.583,
+      "endSec": 7.976,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_dopamine",
+      "text": "When you start something new, your brain floods you with dopamine\u2014a surge of excitement that makes Day 1 feel effortless.",
+      "startSec": 8.236,
+      "endSec": 18.329,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_crash",
+      "text": "But around Day 14, novelty wears off and dopamine crashes.",
+      "startSec": 18.569,
+      "endSec": 23.276,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "03b",
+      "scene": "scene3_crash",
+      "text": "Meanwhile, your brain's automatic habit center\u2014the basal ganglia\u2014hasn't finished rewiring yet.",
+      "startSec": 23.536,
+      "endSec": 31.594,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_gap",
+      "text": "You're trapped in a biological gap, zero excitement, and zero autopilot.",
+      "startSec": 31.834,
+      "endSec": 37.678,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "04b",
+      "scene": "scene4_gap",
+      "text": "That's where motivation dies.",
+      "startSec": 37.918,
+      "endSec": 40.312,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "05a",
+      "scene": "scene5_payoff",
+      "text": "So to survive Day 14, don't chase motivation.",
+      "startSec": 40.592,
+      "endSec": 44.216,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "05b",
+      "scene": "scene5_payoff",
+      "text": "Shrink the habit until it feels too easy to skip\u2014and let your brain finish the wiring.",
+      "startSec": 44.436,
+      "endSec": 51.672,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Ever",
+      "startSec": 0.0,
+      "endSec": 0.42
+    },
+    {
+      "word": "notice",
+      "startSec": 0.42,
+      "endSec": 0.64
+    },
+    {
+      "word": "how",
+      "startSec": 0.64,
+      "endSec": 1.02
+    },
+    {
+      "word": "you",
+      "startSec": 1.02,
+      "endSec": 1.18
+    },
+    {
+      "word": "always",
+      "startSec": 1.18,
+      "endSec": 1.42
+    },
+    {
+      "word": "quit",
+      "startSec": 1.42,
+      "endSec": 1.86
+    },
+    {
+      "word": "a",
+      "startSec": 1.86,
+      "endSec": 2.12
+    },
+    {
+      "word": "new",
+      "startSec": 2.12,
+      "endSec": 2.34
+    },
+    {
+      "word": "habit",
+      "startSec": 2.34,
+      "endSec": 2.78
+    },
+    {
+      "word": "right",
+      "startSec": 2.78,
+      "endSec": 3.54
+    },
+    {
+      "word": "around",
+      "startSec": 3.54,
+      "endSec": 3.96
+    },
+    {
+      "word": "day",
+      "startSec": 3.96,
+      "endSec": 4.28
+    },
+    {
+      "word": "14?",
+      "startSec": 4.28,
+      "endSec": 4.64
+    },
+    {
+      "word": "It's",
+      "startSec": 5.68,
+      "endSec": 6.1
+    },
+    {
+      "word": "not",
+      "startSec": 6.1,
+      "endSec": 6.3
+    },
+    {
+      "word": "because",
+      "startSec": 6.3,
+      "endSec": 6.7
+    },
+    {
+      "word": "you're",
+      "startSec": 6.7,
+      "endSec": 7.06
+    },
+    {
+      "word": "lazy.",
+      "startSec": 7.06,
+      "endSec": 7.48
+    },
+    {
+      "word": "When",
+      "startSec": 8.34,
+      "endSec": 8.5
+    },
+    {
+      "word": "you",
+      "startSec": 8.5,
+      "endSec": 8.66
+    },
+    {
+      "word": "start",
+      "startSec": 8.66,
+      "endSec": 8.94
+    },
+    {
+      "word": "something",
+      "startSec": 8.94,
+      "endSec": 9.36
+    },
+    {
+      "word": "new,",
+      "startSec": 9.36,
+      "endSec": 9.76
+    },
+    {
+      "word": "your",
+      "startSec": 10.14,
+      "endSec": 10.32
+    },
+    {
+      "word": "brain",
+      "startSec": 10.32,
+      "endSec": 10.66
+    },
+    {
+      "word": "floods",
+      "startSec": 10.66,
+      "endSec": 11.08
+    },
+    {
+      "word": "you",
+      "startSec": 11.08,
+      "endSec": 11.42
+    },
+    {
+      "word": "with",
+      "startSec": 11.42,
+      "endSec": 11.56
+    },
+    {
+      "word": "dopamine,",
+      "startSec": 11.56,
+      "endSec": 11.82
+    },
+    {
+      "word": "a",
+      "startSec": 12.94,
+      "endSec": 13.12
+    },
+    {
+      "word": "surge",
+      "startSec": 13.12,
+      "endSec": 13.38
+    },
+    {
+      "word": "of",
+      "startSec": 13.38,
+      "endSec": 13.66
+    },
+    {
+      "word": "excitement",
+      "startSec": 13.66,
+      "endSec": 14.22
+    },
+    {
+      "word": "that",
+      "startSec": 14.22,
+      "endSec": 15.2
+    },
+    {
+      "word": "makes",
+      "startSec": 15.2,
+      "endSec": 15.4
+    },
+    {
+      "word": "day",
+      "startSec": 15.4,
+      "endSec": 15.68
+    },
+    {
+      "word": "one",
+      "startSec": 15.68,
+      "endSec": 16.22
+    },
+    {
+      "word": "feel",
+      "startSec": 16.22,
+      "endSec": 17.14
+    },
+    {
+      "word": "effortless.",
+      "startSec": 17.14,
+      "endSec": 17.98
+    },
+    {
+      "word": "But",
+      "startSec": 18.66,
+      "endSec": 18.74
+    },
+    {
+      "word": "around",
+      "startSec": 18.74,
+      "endSec": 19.02
+    },
+    {
+      "word": "day",
+      "startSec": 19.02,
+      "endSec": 19.38
+    },
+    {
+      "word": "14,",
+      "startSec": 19.38,
+      "endSec": 19.96
+    },
+    {
+      "word": "novelty",
+      "startSec": 20.32,
+      "endSec": 20.74
+    },
+    {
+      "word": "wears",
+      "startSec": 20.74,
+      "endSec": 21.18
+    },
+    {
+      "word": "off",
+      "startSec": 21.18,
+      "endSec": 21.62
+    },
+    {
+      "word": "and",
+      "startSec": 21.62,
+      "endSec": 21.9
+    },
+    {
+      "word": "dopamine",
+      "startSec": 21.9,
+      "endSec": 22.26
+    },
+    {
+      "word": "crashes.",
+      "startSec": 22.26,
+      "endSec": 22.74
+    },
+    {
+      "word": "Meanwhile,",
+      "startSec": 23.64,
+      "endSec": 23.98
+    },
+    {
+      "word": "your",
+      "startSec": 24.68,
+      "endSec": 24.92
+    },
+    {
+      "word": "brain's",
+      "startSec": 24.92,
+      "endSec": 25.44
+    },
+    {
+      "word": "automatic",
+      "startSec": 25.44,
+      "endSec": 25.9
+    },
+    {
+      "word": "habit",
+      "startSec": 25.9,
+      "endSec": 26.46
+    },
+    {
+      "word": "center,",
+      "startSec": 26.46,
+      "endSec": 26.82
+    },
+    {
+      "word": "the",
+      "startSec": 27.62,
+      "endSec": 27.76
+    },
+    {
+      "word": "basal",
+      "startSec": 27.76,
+      "endSec": 28.06
+    },
+    {
+      "word": "ganglia,",
+      "startSec": 28.06,
+      "endSec": 28.66
+    },
+    {
+      "word": "hasn't",
+      "startSec": 29.3,
+      "endSec": 29.86
+    },
+    {
+      "word": "finished",
+      "startSec": 29.86,
+      "endSec": 30.24
+    },
+    {
+      "word": "rewiring",
+      "startSec": 30.24,
+      "endSec": 30.82
+    },
+    {
+      "word": "yet.",
+      "startSec": 30.82,
+      "endSec": 31.24
+    },
+    {
+      "word": "You're",
+      "startSec": 32.1,
+      "endSec": 32.38
+    },
+    {
+      "word": "trapped",
+      "startSec": 32.38,
+      "endSec": 32.62
+    },
+    {
+      "word": "in",
+      "startSec": 32.62,
+      "endSec": 32.92
+    },
+    {
+      "word": "a",
+      "startSec": 32.92,
+      "endSec": 32.98
+    },
+    {
+      "word": "biological",
+      "startSec": 32.98,
+      "endSec": 33.44
+    },
+    {
+      "word": "gap,",
+      "startSec": 33.44,
+      "endSec": 34.14
+    },
+    {
+      "word": "zero",
+      "startSec": 34.48,
+      "endSec": 34.74
+    },
+    {
+      "word": "excitement,",
+      "startSec": 34.74,
+      "endSec": 35.28
+    },
+    {
+      "word": "and",
+      "startSec": 36.0,
+      "endSec": 36.12
+    },
+    {
+      "word": "zero",
+      "startSec": 36.12,
+      "endSec": 36.52
+    },
+    {
+      "word": "autopilot.",
+      "startSec": 36.52,
+      "endSec": 37.26
+    },
+    {
+      "word": "That's",
+      "startSec": 38.0,
+      "endSec": 38.44
+    },
+    {
+      "word": "where",
+      "startSec": 38.44,
+      "endSec": 38.62
+    },
+    {
+      "word": "motivation",
+      "startSec": 38.62,
+      "endSec": 39.02
+    },
+    {
+      "word": "dies.",
+      "startSec": 39.02,
+      "endSec": 39.82
+    },
+    {
+      "word": "So",
+      "startSec": 40.64,
+      "endSec": 40.7
+    },
+    {
+      "word": "to",
+      "startSec": 40.7,
+      "endSec": 40.84
+    },
+    {
+      "word": "survive",
+      "startSec": 40.84,
+      "endSec": 41.12
+    },
+    {
+      "word": "day",
+      "startSec": 41.12,
+      "endSec": 41.56
+    },
+    {
+      "word": "14,",
+      "startSec": 41.56,
+      "endSec": 41.9
+    },
+    {
+      "word": "don't",
+      "startSec": 42.72,
+      "endSec": 42.96
+    },
+    {
+      "word": "chase",
+      "startSec": 42.96,
+      "endSec": 43.18
+    },
+    {
+      "word": "motivation.",
+      "startSec": 43.18,
+      "endSec": 43.66
+    },
+    {
+      "word": "Shrink",
+      "startSec": 44.62,
+      "endSec": 44.84
+    },
+    {
+      "word": "the",
+      "startSec": 44.84,
+      "endSec": 45.04
+    },
+    {
+      "word": "habit",
+      "startSec": 45.04,
+      "endSec": 45.42
+    },
+    {
+      "word": "until",
+      "startSec": 45.42,
+      "endSec": 45.98
+    },
+    {
+      "word": "it",
+      "startSec": 45.98,
+      "endSec": 46.3
+    },
+    {
+      "word": "feels",
+      "startSec": 46.3,
+      "endSec": 46.56
+    },
+    {
+      "word": "too",
+      "startSec": 46.56,
+      "endSec": 46.9
+    },
+    {
+      "word": "easy",
+      "startSec": 46.9,
+      "endSec": 47.32
+    },
+    {
+      "word": "to",
+      "startSec": 47.32,
+      "endSec": 47.58
+    },
+    {
+      "word": "skip.",
+      "startSec": 47.58,
+      "endSec": 47.96
+    },
+    {
+      "word": "And",
+      "startSec": 49.0,
+      "endSec": 49.22
+    },
+    {
+      "word": "let",
+      "startSec": 49.22,
+      "endSec": 49.48
+    },
+    {
+      "word": "your",
+      "startSec": 49.48,
+      "endSec": 49.7
+    },
+    {
+      "word": "brain",
+      "startSec": 49.7,
+      "endSec": 50.16
+    },
+    {
+      "word": "finish",
+      "startSec": 50.16,
+      "endSec": 50.64
+    },
+    {
+      "word": "the",
+      "startSec": 50.64,
+      "endSec": 50.96
+    },
+    {
+      "word": "wiring.",
+      "startSec": 50.96,
+      "endSec": 51.24
+    }
+  ]
+}

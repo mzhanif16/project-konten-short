@@ -1,0 +1,42 @@
+{
+ "title": "No Running",
+ "look": "golden",
+ "format": {"w": 1080, "h": 1920, "fps": 30},
+ "engine": "EEVEE",
+ "caption_mode": "word",
+ "movers": ["truck"],
+ "cast": {
+  "leo":  {"kid": true, "skin": "light", "shirt": "#f2c14e", "pants": "#3a4a6b", "hair": "spiky", "hair_color": "#2a1a10", "face": "neutral", "acc": ["backpack"], "team": "#c0392b"},
+  "mom":  {"skin": "tan", "shirt": "#8e44ad", "pants": "#2b2d42", "hair": "bun", "hair_color": "#3a2316", "face": "angry"},
+  "pike": {"skin": "pale", "shirt": "#a33b3b", "sleeves": "long", "pants": "#4a4a4a", "hair": "white_puff", "hair_color": "#e6e6e6", "face": "grin", "beard": true},
+  "zoe":  {"kid": true, "skin": "brown", "shirt": "#27ae60", "pants": "#1d1d24", "hair": "ponytail", "hair_color": "#1a1210", "face": "smile"}
+ },
+ "shots": [
+  {"lines": ["In this town,", "nobody is allowed", "to *run*."],
+   "camera": {"pos": [-38, -72, 24], "look": [0, -6, 2], "shot": "establishing", "move": "drone"}},
+  {"lines": ["Not to school."],
+   "place": {"leo": "corner"},
+   "do": [{"a": "leo", "d": "walk", "to": "far_walk", "at": 0, "dur": 6.5}],
+   "camera": {"on": "leo", "shot": "full", "side": "front-right", "move": "track-left"}},
+  {"lines": ["Not even when", "you're *late*."],
+   "place": {"mom": "h1_porch"},
+   "do": [{"a": "mom", "d": "act", "name": "crossed", "at": 0.1, "hold": true}],
+   "camera": {"on": "mom", "shot": "medium", "angle": "low", "move": "push"}},
+  {"lines": ["So when Leo heard", "the ice cream truck…"],
+   "do": [{"a": "truck", "d": "drive", "to": "truck_stop", "at": 0, "dur": 4.5}],
+   "camera": {"on": "truck", "shot": "wide", "angle": "low", "side": "front", "move": "push"}},
+  {"lines": ["he did the one thing", "*nobody* does."],
+   "do": [{"a": "leo", "d": "face", "expr": "shock", "at": 0}, {"a": "leo", "d": "turn", "to": "truck", "at": 0.3}],
+   "camera": {"on": "leo", "shot": "close", "move": "push"},
+   "fx": [{"punch": 0.12, "at": "~nobody"}]},
+  {"lines": ["He *ran*."],
+   "do": [{"a": "leo", "d": "run", "to": "truck_stop", "at": 0, "dur": 2.4}, {"a": "leo", "d": "face", "expr": "happy", "at": 0}],
+   "camera": {"on": "leo", "shot": "full", "angle": "worm", "side": "front", "move": "pull"}},
+  {"lines": ["And the whole street…", "*followed him*."],
+   "place": {"pike": "h2_door", "zoe": "h3_door"},
+   "do": [{"a": "pike", "d": "run", "to": {"spot": "truck_stop", "off": [-2, -2]}, "at": 0.4, "dur": 3},
+          {"a": "zoe", "d": "run", "to": {"spot": "truck_stop", "off": [2, -2.5]}, "at": 0.2, "dur": 3},
+          {"a": "mom", "d": "face", "expr": "laugh", "at": 1.0}],
+   "camera": {"pos": [-1.2, 24, 3.2], "look": [0.5, 4, 0.8], "lens": 30, "move": "pull", "amount": 0.5, "handheld": 0.3}}
+ ]
+}

@@ -1,0 +1,1207 @@
+[
+  {
+    "startFrame": 0,
+    "endFrame": 57,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "You",
+        "startFrame": 0,
+        "endFrame": 19
+      },
+      {
+        "word": "go",
+        "startFrame": 19,
+        "endFrame": 26
+      },
+      {
+        "word": "completely",
+        "startFrame": 26,
+        "endFrame": 49
+      }
+    ]
+  },
+  {
+    "startFrame": 49,
+    "endFrame": 109,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "blind",
+        "startFrame": 49,
+        "endFrame": 71
+      },
+      {
+        "word": "for",
+        "startFrame": 71,
+        "endFrame": 84
+      },
+      {
+        "word": "40",
+        "startFrame": 84,
+        "endFrame": 101
+      }
+    ]
+  },
+  {
+    "startFrame": 101,
+    "endFrame": 158,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "minutes",
+        "startFrame": 101,
+        "endFrame": 115
+      },
+      {
+        "word": "every",
+        "startFrame": 115,
+        "endFrame": 132
+      },
+      {
+        "word": "single",
+        "startFrame": 132,
+        "endFrame": 150
+      }
+    ]
+  },
+  {
+    "startFrame": 150,
+    "endFrame": 192,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "day",
+        "startFrame": 150,
+        "endFrame": 169
+      },
+      {
+        "word": "and",
+        "startFrame": 169,
+        "endFrame": 179
+      },
+      {
+        "word": "you",
+        "startFrame": 179,
+        "endFrame": 184
+      }
+    ]
+  },
+  {
+    "startFrame": 184,
+    "endFrame": 229,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "have",
+        "startFrame": 184,
+        "endFrame": 190
+      },
+      {
+        "word": "never",
+        "startFrame": 190,
+        "endFrame": 204
+      },
+      {
+        "word": "noticed",
+        "startFrame": 204,
+        "endFrame": 221
+      }
+    ]
+  },
+  {
+    "startFrame": 221,
+    "endFrame": 318,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "once.",
+        "startFrame": 221,
+        "endFrame": 239
+      },
+      {
+        "word": "Try",
+        "startFrame": 276,
+        "endFrame": 292
+      },
+      {
+        "word": "this.",
+        "startFrame": 292,
+        "endFrame": 310
+      }
+    ]
+  },
+  {
+    "startFrame": 342,
+    "endFrame": 385,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "Move",
+        "startFrame": 342,
+        "endFrame": 350
+      },
+      {
+        "word": "your",
+        "startFrame": 350,
+        "endFrame": 361
+      },
+      {
+        "word": "eyes",
+        "startFrame": 361,
+        "endFrame": 377
+      }
+    ]
+  },
+  {
+    "startFrame": 377,
+    "endFrame": 433,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "quickly",
+        "startFrame": 377,
+        "endFrame": 392
+      },
+      {
+        "word": "from",
+        "startFrame": 392,
+        "endFrame": 419
+      },
+      {
+        "word": "the",
+        "startFrame": 419,
+        "endFrame": 425
+      }
+    ]
+  },
+  {
+    "startFrame": 425,
+    "endFrame": 469,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "left",
+        "startFrame": 425,
+        "endFrame": 434
+      },
+      {
+        "word": "side",
+        "startFrame": 434,
+        "endFrame": 454
+      },
+      {
+        "word": "of",
+        "startFrame": 454,
+        "endFrame": 461
+      }
+    ]
+  },
+  {
+    "startFrame": 461,
+    "endFrame": 502,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "the",
+        "startFrame": 461,
+        "endFrame": 467
+      },
+      {
+        "word": "room",
+        "startFrame": 467,
+        "endFrame": 481
+      },
+      {
+        "word": "to",
+        "startFrame": 481,
+        "endFrame": 494
+      }
+    ]
+  },
+  {
+    "startFrame": 494,
+    "endFrame": 590,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "the",
+        "startFrame": 494,
+        "endFrame": 500
+      },
+      {
+        "word": "right.",
+        "startFrame": 500,
+        "endFrame": 517
+      },
+      {
+        "word": "Feels",
+        "startFrame": 559,
+        "endFrame": 582
+      }
+    ]
+  },
+  {
+    "startFrame": 582,
+    "endFrame": 680,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "smooth,",
+        "startFrame": 582,
+        "endFrame": 602
+      },
+      {
+        "word": "right,",
+        "startFrame": 637,
+        "endFrame": 652
+      },
+      {
+        "word": "like",
+        "startFrame": 662,
+        "endFrame": 672
+      }
+    ]
+  },
+  {
+    "startFrame": 672,
+    "endFrame": 730,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "a",
+        "startFrame": 672,
+        "endFrame": 678
+      },
+      {
+        "word": "camera",
+        "startFrame": 678,
+        "endFrame": 697
+      },
+      {
+        "word": "panning",
+        "startFrame": 697,
+        "endFrame": 722
+      }
+    ]
+  },
+  {
+    "startFrame": 722,
+    "endFrame": 778,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "across",
+        "startFrame": 722,
+        "endFrame": 737
+      },
+      {
+        "word": "a",
+        "startFrame": 737,
+        "endFrame": 752
+      },
+      {
+        "word": "scene.",
+        "startFrame": 752,
+        "endFrame": 770
+      }
+    ]
+  },
+  {
+    "startFrame": 833,
+    "endFrame": 880,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "But",
+        "startFrame": 833,
+        "endFrame": 860
+      },
+      {
+        "word": "if",
+        "startFrame": 860,
+        "endFrame": 868
+      },
+      {
+        "word": "your",
+        "startFrame": 868,
+        "endFrame": 872
+      }
+    ]
+  },
+  {
+    "startFrame": 872,
+    "endFrame": 925,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "eyes",
+        "startFrame": 872,
+        "endFrame": 886
+      },
+      {
+        "word": "actually",
+        "startFrame": 886,
+        "endFrame": 901
+      },
+      {
+        "word": "work",
+        "startFrame": 901,
+        "endFrame": 917
+      }
+    ]
+  },
+  {
+    "startFrame": 917,
+    "endFrame": 955,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "like",
+        "startFrame": 917,
+        "endFrame": 926
+      },
+      {
+        "word": "a",
+        "startFrame": 926,
+        "endFrame": 932
+      },
+      {
+        "word": "camera,",
+        "startFrame": 932,
+        "endFrame": 947
+      }
+    ]
+  },
+  {
+    "startFrame": 954,
+    "endFrame": 988,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "moving",
+        "startFrame": 954,
+        "endFrame": 964
+      },
+      {
+        "word": "them",
+        "startFrame": 964,
+        "endFrame": 972
+      },
+      {
+        "word": "that",
+        "startFrame": 972,
+        "endFrame": 980
+      }
+    ]
+  },
+  {
+    "startFrame": 980,
+    "endFrame": 1024,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "fast",
+        "startFrame": 980,
+        "endFrame": 992
+      },
+      {
+        "word": "would",
+        "startFrame": 992,
+        "endFrame": 1007
+      },
+      {
+        "word": "turn",
+        "startFrame": 1007,
+        "endFrame": 1016
+      }
+    ]
+  },
+  {
+    "startFrame": 1016,
+    "endFrame": 1060,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "your",
+        "startFrame": 1016,
+        "endFrame": 1024
+      },
+      {
+        "word": "entire",
+        "startFrame": 1024,
+        "endFrame": 1034
+      },
+      {
+        "word": "world",
+        "startFrame": 1034,
+        "endFrame": 1052
+      }
+    ]
+  },
+  {
+    "startFrame": 1052,
+    "endFrame": 1104,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "into",
+        "startFrame": 1052,
+        "endFrame": 1066
+      },
+      {
+        "word": "a",
+        "startFrame": 1066,
+        "endFrame": 1070
+      },
+      {
+        "word": "nauseating",
+        "startFrame": 1070,
+        "endFrame": 1096
+      }
+    ]
+  },
+  {
+    "startFrame": 1096,
+    "endFrame": 1170,
+    "darkTheme": false,
+    "words": [
+      {
+        "word": "blurry",
+        "startFrame": 1096,
+        "endFrame": 1105
+      },
+      {
+        "word": "smear.",
+        "startFrame": 1105,
+        "endFrame": 1124
+      },
+      {
+        "word": "So",
+        "startFrame": 1153,
+        "endFrame": 1162
+      }
+    ]
+  },
+  {
+    "startFrame": 1162,
+    "endFrame": 1219,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "your",
+        "startFrame": 1162,
+        "endFrame": 1170
+      },
+      {
+        "word": "brain",
+        "startFrame": 1170,
+        "endFrame": 1192
+      },
+      {
+        "word": "pulls",
+        "startFrame": 1192,
+        "endFrame": 1211
+      }
+    ]
+  },
+  {
+    "startFrame": 1211,
+    "endFrame": 1274,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "a",
+        "startFrame": 1211,
+        "endFrame": 1220
+      },
+      {
+        "word": "radical",
+        "startFrame": 1220,
+        "endFrame": 1236
+      },
+      {
+        "word": "trick.",
+        "startFrame": 1236,
+        "endFrame": 1266
+      }
+    ]
+  },
+  {
+    "startFrame": 1294,
+    "endFrame": 1348,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "The",
+        "startFrame": 1294,
+        "endFrame": 1296
+      },
+      {
+        "word": "millisecond",
+        "startFrame": 1296,
+        "endFrame": 1332
+      },
+      {
+        "word": "your",
+        "startFrame": 1332,
+        "endFrame": 1340
+      }
+    ]
+  },
+  {
+    "startFrame": 1340,
+    "endFrame": 1392,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "eyes",
+        "startFrame": 1340,
+        "endFrame": 1354
+      },
+      {
+        "word": "move,",
+        "startFrame": 1354,
+        "endFrame": 1370
+      },
+      {
+        "word": "it",
+        "startFrame": 1379,
+        "endFrame": 1384
+      }
+    ]
+  },
+  {
+    "startFrame": 1384,
+    "endFrame": 1429,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "cuts",
+        "startFrame": 1384,
+        "endFrame": 1393
+      },
+      {
+        "word": "the",
+        "startFrame": 1393,
+        "endFrame": 1408
+      },
+      {
+        "word": "feed.",
+        "startFrame": 1408,
+        "endFrame": 1421
+      }
+    ]
+  },
+  {
+    "startFrame": 1625,
+    "endFrame": 1675,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "Wait",
+        "startFrame": 1625,
+        "endFrame": 1651
+      },
+      {
+        "word": "if",
+        "startFrame": 1651,
+        "endFrame": 1662
+      },
+      {
+        "word": "it",
+        "startFrame": 1662,
+        "endFrame": 1667
+      }
+    ]
+  },
+  {
+    "startFrame": 1667,
+    "endFrame": 1714,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "cuts",
+        "startFrame": 1667,
+        "endFrame": 1679
+      },
+      {
+        "word": "the",
+        "startFrame": 1679,
+        "endFrame": 1692
+      },
+      {
+        "word": "feed,",
+        "startFrame": 1692,
+        "endFrame": 1706
+      }
+    ]
+  },
+  {
+    "startFrame": 1715,
+    "endFrame": 1746,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "why",
+        "startFrame": 1715,
+        "endFrame": 1724
+      },
+      {
+        "word": "don't",
+        "startFrame": 1724,
+        "endFrame": 1733
+      },
+      {
+        "word": "you",
+        "startFrame": 1733,
+        "endFrame": 1738
+      }
+    ]
+  },
+  {
+    "startFrame": 1738,
+    "endFrame": 1795,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "see",
+        "startFrame": 1738,
+        "endFrame": 1752
+      },
+      {
+        "word": "black",
+        "startFrame": 1752,
+        "endFrame": 1770
+      },
+      {
+        "word": "flashes",
+        "startFrame": 1770,
+        "endFrame": 1787
+      }
+    ]
+  },
+  {
+    "startFrame": 1787,
+    "endFrame": 1874,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "all",
+        "startFrame": 1787,
+        "endFrame": 1811
+      },
+      {
+        "word": "day?",
+        "startFrame": 1811,
+        "endFrame": 1825
+      },
+      {
+        "word": "Because",
+        "startFrame": 1854,
+        "endFrame": 1866
+      }
+    ]
+  },
+  {
+    "startFrame": 1866,
+    "endFrame": 1920,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "your",
+        "startFrame": 1866,
+        "endFrame": 1877
+      },
+      {
+        "word": "brain",
+        "startFrame": 1877,
+        "endFrame": 1889
+      },
+      {
+        "word": "cheats,",
+        "startFrame": 1889,
+        "endFrame": 1912
+      }
+    ]
+  },
+  {
+    "startFrame": 1912,
+    "endFrame": 1947,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "it",
+        "startFrame": 1912,
+        "endFrame": 1920
+      },
+      {
+        "word": "takes",
+        "startFrame": 1920,
+        "endFrame": 1927
+      },
+      {
+        "word": "what",
+        "startFrame": 1927,
+        "endFrame": 1939
+      }
+    ]
+  },
+  {
+    "startFrame": 1939,
+    "endFrame": 1982,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "you",
+        "startFrame": 1939,
+        "endFrame": 1948
+      },
+      {
+        "word": "see",
+        "startFrame": 1948,
+        "endFrame": 1958
+      },
+      {
+        "word": "after",
+        "startFrame": 1958,
+        "endFrame": 1974
+      }
+    ]
+  },
+  {
+    "startFrame": 1974,
+    "endFrame": 2022,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "your",
+        "startFrame": 1974,
+        "endFrame": 1982
+      },
+      {
+        "word": "eyes",
+        "startFrame": 1982,
+        "endFrame": 1996
+      },
+      {
+        "word": "land",
+        "startFrame": 1996,
+        "endFrame": 2014
+      }
+    ]
+  },
+  {
+    "startFrame": 2014,
+    "endFrame": 2076,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "and",
+        "startFrame": 2014,
+        "endFrame": 2042
+      },
+      {
+        "word": "paste",
+        "startFrame": 2042,
+        "endFrame": 2053
+      },
+      {
+        "word": "it",
+        "startFrame": 2053,
+        "endFrame": 2068
+      }
+    ]
+  },
+  {
+    "startFrame": 2068,
+    "endFrame": 2115,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "backward",
+        "startFrame": 2068,
+        "endFrame": 2083
+      },
+      {
+        "word": "in",
+        "startFrame": 2083,
+        "endFrame": 2095
+      },
+      {
+        "word": "time",
+        "startFrame": 2095,
+        "endFrame": 2107
+      }
+    ]
+  },
+  {
+    "startFrame": 2107,
+    "endFrame": 2149,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "to",
+        "startFrame": 2107,
+        "endFrame": 2119
+      },
+      {
+        "word": "fill",
+        "startFrame": 2119,
+        "endFrame": 2130
+      },
+      {
+        "word": "the",
+        "startFrame": 2130,
+        "endFrame": 2141
+      }
+    ]
+  },
+  {
+    "startFrame": 2141,
+    "endFrame": 2241,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "gap.",
+        "startFrame": 2141,
+        "endFrame": 2154
+      },
+      {
+        "word": "That",
+        "startFrame": 2204,
+        "endFrame": 2225
+      },
+      {
+        "word": "is",
+        "startFrame": 2225,
+        "endFrame": 2233
+      }
+    ]
+  },
+  {
+    "startFrame": 2233,
+    "endFrame": 2280,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "why",
+        "startFrame": 2233,
+        "endFrame": 2245
+      },
+      {
+        "word": "a",
+        "startFrame": 2245,
+        "endFrame": 2254
+      },
+      {
+        "word": "ticking",
+        "startFrame": 2254,
+        "endFrame": 2272
+      }
+    ]
+  },
+  {
+    "startFrame": 2272,
+    "endFrame": 2346,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "clock",
+        "startFrame": 2272,
+        "endFrame": 2291
+      },
+      {
+        "word": "feels",
+        "startFrame": 2291,
+        "endFrame": 2315
+      },
+      {
+        "word": "frozen",
+        "startFrame": 2315,
+        "endFrame": 2338
+      }
+    ]
+  },
+  {
+    "startFrame": 2338,
+    "endFrame": 2404,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "the",
+        "startFrame": 2338,
+        "endFrame": 2360
+      },
+      {
+        "word": "first",
+        "startFrame": 2360,
+        "endFrame": 2376
+      },
+      {
+        "word": "second",
+        "startFrame": 2376,
+        "endFrame": 2396
+      }
+    ]
+  },
+  {
+    "startFrame": 2396,
+    "endFrame": 2445,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "you",
+        "startFrame": 2396,
+        "endFrame": 2414
+      },
+      {
+        "word": "look",
+        "startFrame": 2414,
+        "endFrame": 2425
+      },
+      {
+        "word": "at",
+        "startFrame": 2425,
+        "endFrame": 2437
+      }
+    ]
+  },
+  {
+    "startFrame": 2437,
+    "endFrame": 2499,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "it.",
+        "startFrame": 2437,
+        "endFrame": 2447
+      },
+      {
+        "word": "Add",
+        "startFrame": 2477,
+        "endFrame": 2484
+      },
+      {
+        "word": "up",
+        "startFrame": 2484,
+        "endFrame": 2491
+      }
+    ]
+  },
+  {
+    "startFrame": 2491,
+    "endFrame": 2540,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "every",
+        "startFrame": 2491,
+        "endFrame": 2504
+      },
+      {
+        "word": "glance",
+        "startFrame": 2504,
+        "endFrame": 2519
+      },
+      {
+        "word": "you",
+        "startFrame": 2519,
+        "endFrame": 2532
+      }
+    ]
+  },
+  {
+    "startFrame": 2532,
+    "endFrame": 2568,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "make",
+        "startFrame": 2532,
+        "endFrame": 2543
+      },
+      {
+        "word": "and",
+        "startFrame": 2543,
+        "endFrame": 2554
+      },
+      {
+        "word": "you",
+        "startFrame": 2554,
+        "endFrame": 2560
+      }
+    ]
+  },
+  {
+    "startFrame": 2560,
+    "endFrame": 2612,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "spend",
+        "startFrame": 2560,
+        "endFrame": 2570
+      },
+      {
+        "word": "40",
+        "startFrame": 2570,
+        "endFrame": 2590
+      },
+      {
+        "word": "minutes",
+        "startFrame": 2590,
+        "endFrame": 2604
+      }
+    ]
+  },
+  {
+    "startFrame": 2604,
+    "endFrame": 2648,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "a",
+        "startFrame": 2604,
+        "endFrame": 2615
+      },
+      {
+        "word": "day",
+        "startFrame": 2615,
+        "endFrame": 2626
+      },
+      {
+        "word": "living",
+        "startFrame": 2626,
+        "endFrame": 2640
+      }
+    ]
+  },
+  {
+    "startFrame": 2640,
+    "endFrame": 2689,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "inside",
+        "startFrame": 2640,
+        "endFrame": 2660
+      },
+      {
+        "word": "a",
+        "startFrame": 2660,
+        "endFrame": 2670
+      },
+      {
+        "word": "fake,",
+        "startFrame": 2670,
+        "endFrame": 2681
+      }
+    ]
+  },
+  {
+    "startFrame": 2708,
+    "endFrame": 2794,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "edited",
+        "startFrame": 2708,
+        "endFrame": 2718
+      },
+      {
+        "word": "memory.",
+        "startFrame": 2718,
+        "endFrame": 2738
+      },
+      {
+        "word": "You",
+        "startFrame": 2779,
+        "endFrame": 2786
+      }
+    ]
+  },
+  {
+    "startFrame": 2786,
+    "endFrame": 2845,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "aren't",
+        "startFrame": 2786,
+        "endFrame": 2800
+      },
+      {
+        "word": "watching",
+        "startFrame": 2800,
+        "endFrame": 2819
+      },
+      {
+        "word": "reality",
+        "startFrame": 2819,
+        "endFrame": 2837
+      }
+    ]
+  },
+  {
+    "startFrame": 2837,
+    "endFrame": 2899,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "live,",
+        "startFrame": 2837,
+        "endFrame": 2860
+      },
+      {
+        "word": "you",
+        "startFrame": 2879,
+        "endFrame": 2885
+      },
+      {
+        "word": "are",
+        "startFrame": 2885,
+        "endFrame": 2891
+      }
+    ]
+  },
+  {
+    "startFrame": 2891,
+    "endFrame": 2950,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "watching",
+        "startFrame": 2891,
+        "endFrame": 2910
+      },
+      {
+        "word": "your",
+        "startFrame": 2910,
+        "endFrame": 2921
+      },
+      {
+        "word": "brain's",
+        "startFrame": 2921,
+        "endFrame": 2942
+      }
+    ]
+  },
+  {
+    "startFrame": 2942,
+    "endFrame": 2992,
+    "darkTheme": true,
+    "words": [
+      {
+        "word": "director's",
+        "startFrame": 2942,
+        "endFrame": 2970
+      },
+      {
+        "word": "cut.",
+        "startFrame": 2970,
+        "endFrame": 2984
+      }
+    ]
+  }
+]

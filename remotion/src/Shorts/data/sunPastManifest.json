@@ -1,0 +1,384 @@
+{
+  "audioFile": "audio/sun_past_cloned.mp3",
+  "durationSec": 27.74,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You have never seen the sun as it is right now.",
+      "startSec": 0.0,
+      "endSec": 3.695
+    },
+    {
+      "id": "light_travel",
+      "text": "Sunlight takes eight minutes and twenty seconds to reach you.",
+      "startSec": 3.915,
+      "endSec": 8.692
+    },
+    {
+      "id": "past_sun",
+      "text": "So what you see is the sun from eight minutes ago.",
+      "startSec": 8.912,
+      "endSec": 12.841
+    },
+    {
+      "id": "night_sky",
+      "text": "At night, it gets stranger. Some starlight left hundreds, even thousands of years ago.",
+      "startSec": 13.061,
+      "endSec": 18.748
+    },
+    {
+      "id": "delayed_hand",
+      "text": "Everything you see is the past, arriving late. Even your own hand.",
+      "startSec": 18.968,
+      "endSec": 23.697
+    },
+    {
+      "id": "closing",
+      "text": "You never see the present. Only what has already happened.",
+      "startSec": 23.917,
+      "endSec": 27.74
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "word": "have",
+      "start": 0.18,
+      "end": 0.4
+    },
+    {
+      "word": "never",
+      "start": 0.4,
+      "end": 0.92
+    },
+    {
+      "word": "seen",
+      "start": 0.92,
+      "end": 1.48
+    },
+    {
+      "word": "the",
+      "start": 1.48,
+      "end": 1.66
+    },
+    {
+      "word": "sun",
+      "start": 1.66,
+      "end": 1.94
+    },
+    {
+      "word": "as",
+      "start": 1.94,
+      "end": 2.26
+    },
+    {
+      "word": "it",
+      "start": 2.26,
+      "end": 2.58
+    },
+    {
+      "word": "is",
+      "start": 2.58,
+      "end": 2.76
+    },
+    {
+      "word": "right",
+      "start": 2.76,
+      "end": 3.06
+    },
+    {
+      "word": "now.",
+      "start": 3.06,
+      "end": 3.4
+    },
+    {
+      "word": "Sunlight",
+      "start": 3.94,
+      "end": 4.38
+    },
+    {
+      "word": "takes",
+      "start": 4.38,
+      "end": 4.9
+    },
+    {
+      "word": "eight",
+      "start": 4.9,
+      "end": 5.46
+    },
+    {
+      "word": "minutes",
+      "start": 5.46,
+      "end": 5.94
+    },
+    {
+      "word": "and",
+      "start": 5.94,
+      "end": 6.68
+    },
+    {
+      "word": "20",
+      "start": 6.68,
+      "end": 6.98
+    },
+    {
+      "word": "seconds",
+      "start": 6.98,
+      "end": 7.56
+    },
+    {
+      "word": "to",
+      "start": 7.56,
+      "end": 7.88
+    },
+    {
+      "word": "reach",
+      "start": 7.88,
+      "end": 8.08
+    },
+    {
+      "word": "you.",
+      "start": 8.08,
+      "end": 8.46
+    },
+    {
+      "word": "So",
+      "start": 9.06,
+      "end": 9.14
+    },
+    {
+      "word": "what",
+      "start": 9.14,
+      "end": 9.44
+    },
+    {
+      "word": "you",
+      "start": 9.44,
+      "end": 9.66
+    },
+    {
+      "word": "see",
+      "start": 9.66,
+      "end": 9.98
+    },
+    {
+      "word": "is",
+      "start": 9.98,
+      "end": 10.36
+    },
+    {
+      "word": "the",
+      "start": 10.36,
+      "end": 10.56
+    },
+    {
+      "word": "sun",
+      "start": 10.56,
+      "end": 10.94
+    },
+    {
+      "word": "from",
+      "start": 10.94,
+      "end": 11.26
+    },
+    {
+      "word": "eight",
+      "start": 11.26,
+      "end": 11.66
+    },
+    {
+      "word": "minutes",
+      "start": 11.66,
+      "end": 12.1
+    },
+    {
+      "word": "ago.",
+      "start": 12.1,
+      "end": 12.54
+    },
+    {
+      "word": "At",
+      "start": 13.16,
+      "end": 13.38
+    },
+    {
+      "word": "night",
+      "start": 13.38,
+      "end": 13.64
+    },
+    {
+      "word": "it",
+      "start": 13.64,
+      "end": 13.84
+    },
+    {
+      "word": "gets",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "word": "stranger.",
+      "start": 14.0,
+      "end": 14.42
+    },
+    {
+      "word": "Some",
+      "start": 15.2,
+      "end": 15.26
+    },
+    {
+      "word": "starlight",
+      "start": 15.26,
+      "end": 15.76
+    },
+    {
+      "word": "left",
+      "start": 15.76,
+      "end": 15.96
+    },
+    {
+      "word": "hundreds,",
+      "start": 15.96,
+      "end": 16.32
+    },
+    {
+      "word": "even",
+      "start": 17.0,
+      "end": 17.22
+    },
+    {
+      "word": "thousands",
+      "start": 17.22,
+      "end": 17.54
+    },
+    {
+      "word": "of",
+      "start": 17.54,
+      "end": 17.96
+    },
+    {
+      "word": "years",
+      "start": 17.96,
+      "end": 18.12
+    },
+    {
+      "word": "ago.",
+      "start": 18.12,
+      "end": 18.48
+    },
+    {
+      "word": "Everything",
+      "start": 19.06,
+      "end": 19.28
+    },
+    {
+      "word": "you",
+      "start": 19.28,
+      "end": 19.64
+    },
+    {
+      "word": "see",
+      "start": 19.64,
+      "end": 19.82
+    },
+    {
+      "word": "is",
+      "start": 19.82,
+      "end": 19.98
+    },
+    {
+      "word": "the",
+      "start": 19.98,
+      "end": 20.1
+    },
+    {
+      "word": "past,",
+      "start": 20.1,
+      "end": 20.38
+    },
+    {
+      "word": "arriving",
+      "start": 20.98,
+      "end": 21.2
+    },
+    {
+      "word": "late,",
+      "start": 21.2,
+      "end": 21.64
+    },
+    {
+      "word": "even",
+      "start": 22.64,
+      "end": 22.64
+    },
+    {
+      "word": "your",
+      "start": 22.64,
+      "end": 22.84
+    },
+    {
+      "word": "own",
+      "start": 22.84,
+      "end": 23.06
+    },
+    {
+      "word": "hand.",
+      "start": 23.06,
+      "end": 23.36
+    },
+    {
+      "word": "You",
+      "start": 24.1,
+      "end": 24.68
+    },
+    {
+      "word": "never",
+      "start": 24.68,
+      "end": 24.86
+    },
+    {
+      "word": "see",
+      "start": 24.86,
+      "end": 25.18
+    },
+    {
+      "word": "the",
+      "start": 25.18,
+      "end": 25.3
+    },
+    {
+      "word": "present,",
+      "start": 25.3,
+      "end": 25.66
+    },
+    {
+      "word": "only",
+      "start": 26.06,
+      "end": 26.36
+    },
+    {
+      "word": "what",
+      "start": 26.36,
+      "end": 26.58
+    },
+    {
+      "word": "has",
+      "start": 26.58,
+      "end": 26.68
+    },
+    {
+      "word": "already",
+      "start": 26.68,
+      "end": 26.88
+    },
+    {
+      "word": "happened.",
+      "start": 26.88,
+      "end": 27.44
+    }
+  ]
+}

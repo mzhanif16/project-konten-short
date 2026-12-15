@@ -1,0 +1,816 @@
+{
+  "audioFile": "vo-mirrors.mp3",
+  "videoFile": "PlainSight_EP05_Clean3D.mp4",
+  "durationSec": 70.5,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "01_hook",
+      "text": "Stand in front of a mirror and point right.",
+      "startSec": 0.25,
+      "endSec": 3.856
+    },
+    {
+      "id": "01b",
+      "scene": "01_hook",
+      "text": "Everyone thinks mirrors flip left and right, but they do not.",
+      "startSec": 4.016,
+      "endSec": 9.162
+    },
+    {
+      "id": "02a",
+      "scene": "02_setup",
+      "text": "Wait, if a mirror flipped things sideways, why not top and bottom?",
+      "startSec": 9.322,
+      "endSec": 14.969
+    },
+    {
+      "id": "02b",
+      "scene": "02_setup",
+      "text": "Your head stays on top, and your feet stay down.",
+      "startSec": 15.129,
+      "endSec": 19.25
+    },
+    {
+      "id": "02c",
+      "scene": "02_setup",
+      "text": "Point east, and your reflection still points east.",
+      "startSec": 19.41,
+      "endSec": 23.702
+    },
+    {
+      "id": "03a",
+      "scene": "03_conflict",
+      "text": "So why does text on your shirt look backwards?",
+      "startSec": 23.862,
+      "endSec": 27.765
+    },
+    {
+      "id": "03b",
+      "scene": "03_conflict",
+      "text": "Because a mirror does not flip left and right.",
+      "startSec": 27.925,
+      "endSec": 31.619
+    },
+    {
+      "id": "03c",
+      "scene": "03_conflict",
+      "text": "It flips front and back.",
+      "startSec": 31.779,
+      "endSec": 33.853
+    },
+    {
+      "id": "03d",
+      "scene": "03_conflict",
+      "text": "Along the depth axis pointing straight into the glass.",
+      "startSec": 34.013,
+      "endSec": 38.424
+    },
+    {
+      "id": "04a",
+      "scene": "04_twist",
+      "text": "Imagine holding a clear glass card facing the mirror.",
+      "startSec": 38.584,
+      "endSec": 43.132
+    },
+    {
+      "id": "04b",
+      "scene": "04_twist",
+      "text": "You did not flip it sideways, you turned it around.",
+      "startSec": 43.292,
+      "endSec": 47.584
+    },
+    {
+      "id": "04c",
+      "scene": "04_twist",
+      "text": "A mirror pushes the front straight through the back.",
+      "startSec": 47.744,
+      "endSec": 52.186
+    },
+    {
+      "id": "04d",
+      "scene": "04_twist",
+      "text": "Like turning a glove inside out.",
+      "startSec": 52.346,
+      "endSec": 55.033
+    },
+    {
+      "id": "05a",
+      "scene": "05_payoff",
+      "text": "So the mirror is not reversing you at all.",
+      "startSec": 55.193,
+      "endSec": 58.706
+    },
+    {
+      "id": "05b",
+      "scene": "05_payoff",
+      "text": "Your brain just imagines stepping inside and turning around.",
+      "startSec": 58.866,
+      "endSec": 63.98
+    },
+    {
+      "id": "05c",
+      "scene": "05_payoff",
+      "text": "You are looking at yourself turned inside out.",
+      "startSec": 64.14,
+      "endSec": 68.09
+    }
+  ],
+  "words": [
+    {
+      "word": "Stand",
+      "start": 0.22,
+      "end": 0.64
+    },
+    {
+      "word": "in",
+      "start": 0.64,
+      "end": 1.1
+    },
+    {
+      "word": "front",
+      "start": 1.1,
+      "end": 1.32
+    },
+    {
+      "word": "of",
+      "start": 1.32,
+      "end": 1.52
+    },
+    {
+      "word": "a",
+      "start": 1.52,
+      "end": 1.62
+    },
+    {
+      "word": "mirror",
+      "start": 1.62,
+      "end": 1.9
+    },
+    {
+      "word": "and",
+      "start": 1.9,
+      "end": 2.32
+    },
+    {
+      "word": "point",
+      "start": 2.32,
+      "end": 2.76
+    },
+    {
+      "word": "right.",
+      "start": 2.76,
+      "end": 3.48
+    },
+    {
+      "word": "Everyone",
+      "start": 4.02,
+      "end": 4.36
+    },
+    {
+      "word": "thinks",
+      "start": 4.36,
+      "end": 4.8
+    },
+    {
+      "word": "mirrors",
+      "start": 4.8,
+      "end": 5.14
+    },
+    {
+      "word": "flip",
+      "start": 5.14,
+      "end": 5.58
+    },
+    {
+      "word": "left",
+      "start": 5.58,
+      "end": 5.96
+    },
+    {
+      "word": "and",
+      "start": 5.96,
+      "end": 6.34
+    },
+    {
+      "word": "right.",
+      "start": 6.34,
+      "end": 6.68
+    },
+    {
+      "word": "But",
+      "start": 7.66,
+      "end": 8.14
+    },
+    {
+      "word": "they",
+      "start": 8.14,
+      "end": 8.32
+    },
+    {
+      "word": "don't.",
+      "start": 8.32,
+      "end": 9.04
+    },
+    {
+      "word": "Wait,",
+      "start": 9.32,
+      "end": 9.62
+    },
+    {
+      "word": "if",
+      "start": 10.02,
+      "end": 10.34
+    },
+    {
+      "word": "a",
+      "start": 10.34,
+      "end": 10.42
+    },
+    {
+      "word": "mirror",
+      "start": 10.42,
+      "end": 10.78
+    },
+    {
+      "word": "flipped",
+      "start": 10.78,
+      "end": 11.22
+    },
+    {
+      "word": "things",
+      "start": 11.22,
+      "end": 11.6
+    },
+    {
+      "word": "sideways,",
+      "start": 11.6,
+      "end": 12.08
+    },
+    {
+      "word": "why",
+      "start": 12.84,
+      "end": 13.2
+    },
+    {
+      "word": "not",
+      "start": 13.2,
+      "end": 13.46
+    },
+    {
+      "word": "top",
+      "start": 13.46,
+      "end": 13.94
+    },
+    {
+      "word": "and",
+      "start": 13.94,
+      "end": 14.28
+    },
+    {
+      "word": "bottom?",
+      "start": 14.28,
+      "end": 14.68
+    },
+    {
+      "word": "Your",
+      "start": 15.26,
+      "end": 15.32
+    },
+    {
+      "word": "head",
+      "start": 15.32,
+      "end": 15.7
+    },
+    {
+      "word": "stays",
+      "start": 15.7,
+      "end": 16.18
+    },
+    {
+      "word": "on",
+      "start": 16.18,
+      "end": 16.54
+    },
+    {
+      "word": "top,",
+      "start": 16.54,
+      "end": 16.9
+    },
+    {
+      "word": "and",
+      "start": 17.48,
+      "end": 17.68
+    },
+    {
+      "word": "your",
+      "start": 17.68,
+      "end": 17.86
+    },
+    {
+      "word": "feet",
+      "start": 17.86,
+      "end": 18.2
+    },
+    {
+      "word": "stay",
+      "start": 18.2,
+      "end": 18.58
+    },
+    {
+      "word": "down,",
+      "start": 18.58,
+      "end": 18.98
+    },
+    {
+      "word": "point",
+      "start": 19.48,
+      "end": 19.8
+    },
+    {
+      "word": "east,",
+      "start": 19.8,
+      "end": 20.24
+    },
+    {
+      "word": "and",
+      "start": 20.88,
+      "end": 21.2
+    },
+    {
+      "word": "your",
+      "start": 21.2,
+      "end": 21.38
+    },
+    {
+      "word": "reflection",
+      "start": 21.38,
+      "end": 21.82
+    },
+    {
+      "word": "still",
+      "start": 21.82,
+      "end": 22.5
+    },
+    {
+      "word": "points",
+      "start": 22.5,
+      "end": 22.9
+    },
+    {
+      "word": "east.",
+      "start": 22.9,
+      "end": 23.3
+    },
+    {
+      "word": "So",
+      "start": 23.98,
+      "end": 24.1
+    },
+    {
+      "word": "why",
+      "start": 24.1,
+      "end": 24.76
+    },
+    {
+      "word": "does",
+      "start": 24.76,
+      "end": 24.98
+    },
+    {
+      "word": "text",
+      "start": 24.98,
+      "end": 25.28
+    },
+    {
+      "word": "on",
+      "start": 25.28,
+      "end": 25.74
+    },
+    {
+      "word": "your",
+      "start": 25.74,
+      "end": 25.92
+    },
+    {
+      "word": "shirt",
+      "start": 25.92,
+      "end": 26.3
+    },
+    {
+      "word": "look",
+      "start": 26.3,
+      "end": 26.72
+    },
+    {
+      "word": "backwards?",
+      "start": 26.72,
+      "end": 27.28
+    },
+    {
+      "word": "It's",
+      "start": 27.28,
+      "end": 28.0
+    },
+    {
+      "word": "because",
+      "start": 28.0,
+      "end": 28.32
+    },
+    {
+      "word": "a",
+      "start": 28.32,
+      "end": 28.52
+    },
+    {
+      "word": "mirror",
+      "start": 28.52,
+      "end": 28.86
+    },
+    {
+      "word": "doesn't",
+      "start": 28.86,
+      "end": 29.34
+    },
+    {
+      "word": "flip",
+      "start": 29.34,
+      "end": 29.6
+    },
+    {
+      "word": "left",
+      "start": 29.6,
+      "end": 29.98
+    },
+    {
+      "word": "and",
+      "start": 29.98,
+      "end": 30.86
+    },
+    {
+      "word": "right.",
+      "start": 30.86,
+      "end": 31.24
+    },
+    {
+      "word": "It",
+      "start": 31.86,
+      "end": 31.92
+    },
+    {
+      "word": "flips",
+      "start": 31.92,
+      "end": 32.14
+    },
+    {
+      "word": "front",
+      "start": 32.14,
+      "end": 32.64
+    },
+    {
+      "word": "and",
+      "start": 32.64,
+      "end": 33.16
+    },
+    {
+      "word": "back.",
+      "start": 33.16,
+      "end": 33.54
+    },
+    {
+      "word": "Along",
+      "start": 34.3,
+      "end": 34.52
+    },
+    {
+      "word": "the",
+      "start": 34.52,
+      "end": 35.16
+    },
+    {
+      "word": "depth",
+      "start": 35.16,
+      "end": 35.46
+    },
+    {
+      "word": "axis",
+      "start": 35.46,
+      "end": 36.08
+    },
+    {
+      "word": "pointing",
+      "start": 36.08,
+      "end": 36.48
+    },
+    {
+      "word": "straight",
+      "start": 36.48,
+      "end": 37.1
+    },
+    {
+      "word": "into",
+      "start": 37.1,
+      "end": 37.56
+    },
+    {
+      "word": "the",
+      "start": 37.56,
+      "end": 37.76
+    },
+    {
+      "word": "glass,",
+      "start": 37.76,
+      "end": 38.06
+    },
+    {
+      "word": "imagine",
+      "start": 38.56,
+      "end": 38.98
+    },
+    {
+      "word": "holding",
+      "start": 38.98,
+      "end": 39.52
+    },
+    {
+      "word": "a",
+      "start": 39.52,
+      "end": 39.72
+    },
+    {
+      "word": "clear",
+      "start": 39.72,
+      "end": 39.98
+    },
+    {
+      "word": "glass",
+      "start": 39.98,
+      "end": 40.38
+    },
+    {
+      "word": "card.",
+      "start": 40.38,
+      "end": 40.88
+    },
+    {
+      "word": "Facing",
+      "start": 41.84,
+      "end": 42.34
+    },
+    {
+      "word": "the",
+      "start": 42.34,
+      "end": 42.58
+    },
+    {
+      "word": "mirror,",
+      "start": 42.58,
+      "end": 42.82
+    },
+    {
+      "word": "you",
+      "start": 43.26,
+      "end": 43.52
+    },
+    {
+      "word": "didn't",
+      "start": 43.52,
+      "end": 43.84
+    },
+    {
+      "word": "flip",
+      "start": 43.84,
+      "end": 44.1
+    },
+    {
+      "word": "it",
+      "start": 44.1,
+      "end": 44.3
+    },
+    {
+      "word": "sideways.",
+      "start": 44.3,
+      "end": 44.66
+    },
+    {
+      "word": "You",
+      "start": 45.96,
+      "end": 46.2
+    },
+    {
+      "word": "turned",
+      "start": 46.2,
+      "end": 46.54
+    },
+    {
+      "word": "it",
+      "start": 46.54,
+      "end": 46.74
+    },
+    {
+      "word": "around.",
+      "start": 46.74,
+      "end": 47.14
+    },
+    {
+      "word": "A",
+      "start": 48.6,
+      "end": 49.32
+    },
+    {
+      "word": "mirror",
+      "start": 49.32,
+      "end": 49.66
+    },
+    {
+      "word": "pushes",
+      "start": 49.66,
+      "end": 50.0
+    },
+    {
+      "word": "the",
+      "start": 50.0,
+      "end": 50.3
+    },
+    {
+      "word": "front",
+      "start": 50.3,
+      "end": 50.56
+    },
+    {
+      "word": "straight",
+      "start": 50.56,
+      "end": 51.06
+    },
+    {
+      "word": "through",
+      "start": 51.06,
+      "end": 51.52
+    },
+    {
+      "word": "the",
+      "start": 51.52,
+      "end": 51.66
+    },
+    {
+      "word": "back,",
+      "start": 51.66,
+      "end": 51.94
+    },
+    {
+      "word": "like",
+      "start": 52.22,
+      "end": 52.66
+    },
+    {
+      "word": "turning",
+      "start": 52.66,
+      "end": 53.38
+    },
+    {
+      "word": "a",
+      "start": 53.38,
+      "end": 53.64
+    },
+    {
+      "word": "glove",
+      "start": 53.64,
+      "end": 53.9
+    },
+    {
+      "word": "inside",
+      "start": 53.9,
+      "end": 54.22
+    },
+    {
+      "word": "out.",
+      "start": 54.22,
+      "end": 54.82
+    },
+    {
+      "word": "So,",
+      "start": 54.82,
+      "end": 55.46
+    },
+    {
+      "word": "the",
+      "start": 55.94,
+      "end": 56.12
+    },
+    {
+      "word": "mirror",
+      "start": 56.12,
+      "end": 56.48
+    },
+    {
+      "word": "isn't",
+      "start": 56.48,
+      "end": 57.06
+    },
+    {
+      "word": "reversing",
+      "start": 57.06,
+      "end": 57.42
+    },
+    {
+      "word": "you",
+      "start": 57.42,
+      "end": 57.9
+    },
+    {
+      "word": "at",
+      "start": 57.9,
+      "end": 58.18
+    },
+    {
+      "word": "all.",
+      "start": 58.18,
+      "end": 58.42
+    },
+    {
+      "word": "Your",
+      "start": 59.14,
+      "end": 59.16
+    },
+    {
+      "word": "brain",
+      "start": 59.16,
+      "end": 59.56
+    },
+    {
+      "word": "just",
+      "start": 59.56,
+      "end": 60.08
+    },
+    {
+      "word": "imagine",
+      "start": 60.08,
+      "end": 60.5
+    },
+    {
+      "word": "stepping",
+      "start": 60.5,
+      "end": 61.2
+    },
+    {
+      "word": "inside",
+      "start": 61.2,
+      "end": 61.8
+    },
+    {
+      "word": "and",
+      "start": 61.8,
+      "end": 62.62
+    },
+    {
+      "word": "turning",
+      "start": 62.62,
+      "end": 63.04
+    },
+    {
+      "word": "around.",
+      "start": 63.04,
+      "end": 63.64
+    },
+    {
+      "word": "You",
+      "start": 64.2,
+      "end": 64.48
+    },
+    {
+      "word": "are",
+      "start": 64.48,
+      "end": 64.76
+    },
+    {
+      "word": "looking",
+      "start": 64.76,
+      "end": 65.12
+    },
+    {
+      "word": "at",
+      "start": 65.12,
+      "end": 65.4
+    },
+    {
+      "word": "yourself",
+      "start": 65.4,
+      "end": 65.86
+    },
+    {
+      "word": "turned",
+      "start": 65.86,
+      "end": 66.38
+    },
+    {
+      "word": "inside",
+      "start": 66.38,
+      "end": 67.18
+    },
+    {
+      "word": "out.",
+      "start": 67.18,
+      "end": 67.78
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "durationSec": 49.477,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_hook",
+      "text": "Ever stare at the ceiling at 2 AM, forcing yourself to sleep, only to feel more wide awake?",
+      "startSec": 0.1,
+      "endSec": 7.581,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "01b",
+      "scene": "scene1_hook",
+      "text": "That's not a broken brain.",
+      "startSec": 7.801,
+      "endSec": 9.809,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "01c",
+      "scene": "scene1_hook",
+      "text": "It's performance anxiety.",
+      "startSec": 10.009,
+      "endSec": 12.082,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_threat",
+      "text": "The harder you try to force sleep, the more your brain treats bedtime like a threat, triggering your sympathetic nervous system to flood your bloodstream with cortisol and adrenaline.",
+      "startSec": 12.342,
+      "endSec": 27.365,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "02b",
+      "scene": "scene2_threat",
+      "text": "The exact chemicals designed to wake you up.",
+      "startSec": 27.585,
+      "endSec": 31.216,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_paradox",
+      "text": "Psychologists call the fix paradoxical intention, put the phone away, lie in the dark, and gently try to stay awake.",
+      "startSec": 31.496,
+      "endSec": 41.025,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_payoff",
+      "text": "The moment you stop fighting for sleep, your brain drops its guard, and sleep finally takes over.",
+      "startSec": 41.305,
+      "endSec": 49.277,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Ever",
+      "startSec": 0.0,
+      "endSec": 1.06
+    },
+    {
+      "word": "stare",
+      "startSec": 1.06,
+      "endSec": 1.36
+    },
+    {
+      "word": "at",
+      "startSec": 1.36,
+      "endSec": 1.58
+    },
+    {
+      "word": "the",
+      "startSec": 1.58,
+      "endSec": 1.66
+    },
+    {
+      "word": "ceiling",
+      "startSec": 1.66,
+      "endSec": 1.9
+    },
+    {
+      "word": "at",
+      "startSec": 1.9,
+      "endSec": 2.2
+    },
+    {
+      "word": "2",
+      "startSec": 2.2,
+      "endSec": 2.44
+    },
+    {
+      "word": "a",
+      "startSec": 2.44,
+      "endSec": 2.66
+    },
+    {
+      "word": ".m.",
+      "startSec": 2.66,
+      "endSec": 2.96
+    },
+    {
+      "word": "forcing",
+      "startSec": 3.64,
+      "endSec": 3.64
+    },
+    {
+      "word": "yourself",
+      "startSec": 3.64,
+      "endSec": 4.24
+    },
+    {
+      "word": "to",
+      "startSec": 4.24,
+      "endSec": 4.44
+    },
+    {
+      "word": "sleep",
+      "startSec": 4.44,
+      "endSec": 4.78
+    },
+    {
+      "word": "only",
+      "startSec": 4.78,
+      "endSec": 5.68
+    },
+    {
+      "word": "to",
+      "startSec": 5.68,
+      "endSec": 6.0
+    },
+    {
+      "word": "feel",
+      "startSec": 6.0,
+      "endSec": 6.22
+    },
+    {
+      "word": "more",
+      "startSec": 6.22,
+      "endSec": 6.5
+    },
+    {
+      "word": "wide",
+      "startSec": 6.5,
+      "endSec": 6.88
+    },
+    {
+      "word": "awake.",
+      "startSec": 6.88,
+      "endSec": 7.26
+    },
+    {
+      "word": "That's",
+      "startSec": 7.94,
+      "endSec": 8.22
+    },
+    {
+      "word": "not",
+      "startSec": 8.22,
+      "endSec": 8.42
+    },
+    {
+      "word": "a",
+      "startSec": 8.42,
+      "endSec": 8.54
+    },
+    {
+      "word": "broken",
+      "startSec": 8.54,
+      "endSec": 8.9
+    },
+    {
+      "word": "brain.",
+      "startSec": 8.9,
+      "endSec": 9.42
+    },
+    {
+      "word": "It's",
+      "startSec": 10.22,
+      "endSec": 10.4
+    },
+    {
+      "word": "performance",
+      "startSec": 10.4,
+      "endSec": 10.72
+    },
+    {
+      "word": "anxiety.",
+      "startSec": 10.72,
+      "endSec": 11.52
+    },
+    {
+      "word": "The",
+      "startSec": 13.43,
+      "endSec": 13.78
+    },
+    {
+      "word": "harder",
+      "startSec": 13.78,
+      "endSec": 14.06
+    },
+    {
+      "word": "you",
+      "startSec": 14.06,
+      "endSec": 14.38
+    },
+    {
+      "word": "try",
+      "startSec": 14.38,
+      "endSec": 14.62
+    },
+    {
+      "word": "to",
+      "startSec": 14.62,
+      "endSec": 14.78
+    },
+    {
+      "word": "force",
+      "startSec": 14.78,
+      "endSec": 15.08
+    },
+    {
+      "word": "sleep,",
+      "startSec": 15.08,
+      "endSec": 15.52
+    },
+    {
+      "word": "the",
+      "startSec": 16.28,
+      "endSec": 16.42
+    },
+    {
+      "word": "more",
+      "startSec": 16.42,
+      "endSec": 16.6
+    },
+    {
+      "word": "your",
+      "startSec": 16.6,
+      "endSec": 16.8
+    },
+    {
+      "word": "brain",
+      "startSec": 16.8,
+      "endSec": 17.14
+    },
+    {
+      "word": "treats",
+      "startSec": 17.14,
+      "endSec": 17.56
+    },
+    {
+      "word": "bedtime",
+      "startSec": 17.56,
+      "endSec": 18.5
+    },
+    {
+      "word": "like",
+      "startSec": 18.5,
+      "endSec": 18.8
+    },
+    {
+      "word": "a",
+      "startSec": 18.8,
+      "endSec": 18.94
+    },
+    {
+      "word": "threat,",
+      "startSec": 18.94,
+      "endSec": 19.32
+    },
+    {
+      "word": "triggering",
+      "startSec": 19.86,
+      "endSec": 20.46
+    },
+    {
+      "word": "your",
+      "startSec": 20.46,
+      "endSec": 20.82
+    },
+    {
+      "word": "sympathetic",
+      "startSec": 20.82,
+      "endSec": 21.4
+    },
+    {
+      "word": "nervous",
+      "startSec": 21.4,
+      "endSec": 21.94
+    },
+    {
+      "word": "system",
+      "startSec": 21.94,
+      "endSec": 22.72
+    },
+    {
+      "word": "to",
+      "startSec": 22.72,
+      "endSec": 23.34
+    },
+    {
+      "word": "flood",
+      "startSec": 23.34,
+      "endSec": 23.6
+    },
+    {
+      "word": "your",
+      "startSec": 23.6,
+      "endSec": 23.88
+    },
+    {
+      "word": "bloodstream",
+      "startSec": 23.88,
+      "endSec": 24.48
+    },
+    {
+      "word": "with",
+      "startSec": 24.48,
+      "endSec": 25.22
+    },
+    {
+      "word": "cortisol",
+      "startSec": 25.22,
+      "endSec": 25.66
+    },
+    {
+      "word": "and",
+      "startSec": 25.66,
+      "endSec": 26.46
+    },
+    {
+      "word": "adrenaline.",
+      "startSec": 26.46,
+      "endSec": 26.9
+    },
+    {
+      "word": "The",
+      "startSec": 26.9,
+      "endSec": 27.72
+    },
+    {
+      "word": "exact",
+      "startSec": 27.72,
+      "endSec": 27.92
+    },
+    {
+      "word": "chemicals",
+      "startSec": 27.92,
+      "endSec": 28.84
+    },
+    {
+      "word": "designed",
+      "startSec": 28.84,
+      "endSec": 29.62
+    },
+    {
+      "word": "to",
+      "startSec": 29.62,
+      "endSec": 30.14
+    },
+    {
+      "word": "wake",
+      "startSec": 30.14,
+      "endSec": 30.42
+    },
+    {
+      "word": "you",
+      "startSec": 30.42,
+      "endSec": 30.68
+    },
+    {
+      "word": "up,",
+      "startSec": 30.68,
+      "endSec": 31.12
+    },
+    {
+      "word": "psychologists",
+      "startSec": 31.4,
+      "endSec": 32.16
+    },
+    {
+      "word": "call",
+      "startSec": 32.16,
+      "endSec": 32.88
+    },
+    {
+      "word": "the",
+      "startSec": 32.88,
+      "endSec": 33.06
+    },
+    {
+      "word": "fixed",
+      "startSec": 33.06,
+      "endSec": 33.38
+    },
+    {
+      "word": "paradoxical",
+      "startSec": 33.38,
+      "endSec": 34.32
+    },
+    {
+      "word": "intention,",
+      "startSec": 34.32,
+      "endSec": 34.56
+    },
+    {
+      "word": "put",
+      "startSec": 35.78,
+      "endSec": 36.02
+    },
+    {
+      "word": "the",
+      "startSec": 36.02,
+      "endSec": 36.18
+    },
+    {
+      "word": "phone",
+      "startSec": 36.18,
+      "endSec": 36.46
+    },
+    {
+      "word": "away,",
+      "startSec": 36.46,
+      "endSec": 36.82
+    },
+    {
+      "word": "lie",
+      "startSec": 37.38,
+      "endSec": 37.74
+    },
+    {
+      "word": "in",
+      "startSec": 37.74,
+      "endSec": 37.94
+    },
+    {
+      "word": "the",
+      "startSec": 37.94,
+      "endSec": 38.04
+    },
+    {
+      "word": "dark,",
+      "startSec": 38.04,
+      "endSec": 38.3
+    },
+    {
+      "word": "and",
+      "startSec": 38.94,
+      "endSec": 39.16
+    },
+    {
+      "word": "gently",
+      "startSec": 39.16,
+      "endSec": 39.46
+    },
+    {
+      "word": "try",
+      "startSec": 39.46,
+      "endSec": 39.82
+    },
+    {
+      "word": "to",
+      "startSec": 39.82,
+      "endSec": 40.06
+    },
+    {
+      "word": "stay",
+      "startSec": 40.06,
+      "endSec": 40.3
+    },
+    {
+      "word": "awake.",
+      "startSec": 40.3,
+      "endSec": 40.66
+    },
+    {
+      "word": "The",
+      "startSec": 41.8,
+      "endSec": 42.1
+    },
+    {
+      "word": "moment",
+      "startSec": 42.1,
+      "endSec": 42.4
+    },
+    {
+      "word": "you",
+      "startSec": 42.4,
+      "endSec": 42.62
+    },
+    {
+      "word": "stop",
+      "startSec": 42.62,
+      "endSec": 42.9
+    },
+    {
+      "word": "fighting",
+      "startSec": 42.9,
+      "endSec": 43.34
+    },
+    {
+      "word": "for",
+      "startSec": 43.34,
+      "endSec": 43.64
+    },
+    {
+      "word": "sleep,",
+      "startSec": 43.64,
+      "endSec": 43.94
+    },
+    {
+      "word": "your",
+      "startSec": 44.6,
+      "endSec": 44.76
+    },
+    {
+      "word": "brain",
+      "startSec": 44.76,
+      "endSec": 45.2
+    },
+    {
+      "word": "drops",
+      "startSec": 45.2,
+      "endSec": 45.56
+    },
+    {
+      "word": "its",
+      "startSec": 45.56,
+      "endSec": 45.9
+    },
+    {
+      "word": "guard,",
+      "startSec": 45.9,
+      "endSec": 46.24
+    },
+    {
+      "word": "and",
+      "startSec": 47.04,
+      "endSec": 47.18
+    },
+    {
+      "word": "sleep",
+      "startSec": 47.18,
+      "endSec": 47.56
+    },
+    {
+      "word": "finally",
+      "startSec": 47.56,
+      "endSec": 48.14
+    },
+    {
+      "word": "takes",
+      "startSec": 48.14,
+      "endSec": 48.56
+    },
+    {
+      "word": "over.",
+      "startSec": 48.56,
+      "endSec": 49.04
+    }
+  ]
+}

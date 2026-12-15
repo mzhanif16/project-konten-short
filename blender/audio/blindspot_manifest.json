@@ -1,0 +1,746 @@
+{
+  "durationSec": 61.682,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_hook",
+      "text": "You have a literal hole in your vision right now, and I can prove it.",
+      "startSec": 0.2,
+      "endSec": 5.809,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "01b",
+      "scene": "scene1_test",
+      "text": "Cover your left eye.",
+      "startSec": 6.159,
+      "endSec": 7.816,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "01c",
+      "scene": "scene1_test",
+      "text": "Stare straight at the plus sign on the left.",
+      "startSec": 8.096,
+      "endSec": 11.727,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "01d",
+      "scene": "scene1_test",
+      "text": "Now slowly move your phone closer, and watch the orange dot vanish.",
+      "startSec": 12.007,
+      "endSec": 17.439,
+      "pauseAfter": 2.5
+    },
+    {
+      "id": "01e",
+      "scene": "scene1_reveal",
+      "text": "Gone, right, that's your blind spot.",
+      "startSec": 19.939,
+      "endSec": 22.908,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_3d",
+      "text": "Behind every eye, there's a gap where the optic nerve plugs into your retina, with zero light sensors at all.",
+      "startSec": 23.258,
+      "endSec": 32.133,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "02b",
+      "scene": "scene2_3d",
+      "text": "You should see a pitch-black hole right there.",
+      "startSec": 32.413,
+      "endSec": 36.204,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_2d",
+      "text": "So why don't you?",
+      "startSec": 36.554,
+      "endSec": 37.966,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "03b",
+      "scene": "scene3_2d",
+      "text": "Because your brain hates missing data.",
+      "startSec": 38.246,
+      "endSec": 41.37,
+      "pauseAfter": 0.25
+    },
+    {
+      "id": "03c",
+      "scene": "scene3_2d",
+      "text": "In real time, it runs a live Photoshop auto-fill,",
+      "startSec": 41.62,
+      "endSec": 45.656,
+      "pauseAfter": 0.14
+    },
+    {
+      "id": "03d",
+      "scene": "scene3_3d",
+      "text": "copying the colors and textures around the hole to fake a seamless picture.",
+      "startSec": 45.796,
+      "endSec": 51.907,
+      "pauseAfter": 0.35
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_reframe",
+      "text": "You aren't actually seeing the full world.",
+      "startSec": 52.257,
+      "endSec": 55.717,
+      "pauseAfter": 0.25
+    },
+    {
+      "id": "04b",
+      "scene": "scene4_reframe",
+      "text": "Your brain is quietly editing reality, right in front of your eyes.",
+      "startSec": 55.967,
+      "endSec": 61.382,
+      "pauseAfter": 0.3
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "startSec": 0.0,
+      "endSec": 0.68
+    },
+    {
+      "word": "have",
+      "startSec": 0.68,
+      "endSec": 0.94
+    },
+    {
+      "word": "a",
+      "startSec": 0.94,
+      "endSec": 1.12
+    },
+    {
+      "word": "literal",
+      "startSec": 1.12,
+      "endSec": 1.56
+    },
+    {
+      "word": "hole",
+      "startSec": 1.56,
+      "endSec": 2.0
+    },
+    {
+      "word": "in",
+      "startSec": 2.0,
+      "endSec": 2.48
+    },
+    {
+      "word": "your",
+      "startSec": 2.48,
+      "endSec": 2.62
+    },
+    {
+      "word": "vision",
+      "startSec": 2.62,
+      "endSec": 3.02
+    },
+    {
+      "word": "right",
+      "startSec": 3.02,
+      "endSec": 3.34
+    },
+    {
+      "word": "now,",
+      "startSec": 3.34,
+      "endSec": 3.72
+    },
+    {
+      "word": "and",
+      "startSec": 4.28,
+      "endSec": 4.52
+    },
+    {
+      "word": "I",
+      "startSec": 4.52,
+      "endSec": 4.76
+    },
+    {
+      "word": "can",
+      "startSec": 4.76,
+      "endSec": 4.96
+    },
+    {
+      "word": "prove",
+      "startSec": 4.96,
+      "endSec": 5.38
+    },
+    {
+      "word": "it?",
+      "startSec": 5.38,
+      "endSec": 5.62
+    },
+    {
+      "word": "Cover",
+      "startSec": 6.18,
+      "endSec": 6.38
+    },
+    {
+      "word": "your",
+      "startSec": 6.38,
+      "endSec": 6.6
+    },
+    {
+      "word": "left",
+      "startSec": 6.6,
+      "endSec": 6.88
+    },
+    {
+      "word": "eye.",
+      "startSec": 6.88,
+      "endSec": 7.52
+    },
+    {
+      "word": "Stay",
+      "startSec": 8.6,
+      "endSec": 9.28
+    },
+    {
+      "word": "straight",
+      "startSec": 9.28,
+      "endSec": 9.68
+    },
+    {
+      "word": "at",
+      "startSec": 9.68,
+      "endSec": 10.12
+    },
+    {
+      "word": "the",
+      "startSec": 10.12,
+      "endSec": 10.22
+    },
+    {
+      "word": "plus",
+      "startSec": 10.22,
+      "endSec": 10.42
+    },
+    {
+      "word": "sign",
+      "startSec": 10.42,
+      "endSec": 10.84
+    },
+    {
+      "word": "on",
+      "startSec": 10.84,
+      "endSec": 10.98
+    },
+    {
+      "word": "the",
+      "startSec": 10.98,
+      "endSec": 11.1
+    },
+    {
+      "word": "left.",
+      "startSec": 11.1,
+      "endSec": 11.38
+    },
+    {
+      "word": "Now",
+      "startSec": 12.38,
+      "endSec": 12.68
+    },
+    {
+      "word": "slowly",
+      "startSec": 12.68,
+      "endSec": 13.22
+    },
+    {
+      "word": "move",
+      "startSec": 13.22,
+      "endSec": 13.72
+    },
+    {
+      "word": "your",
+      "startSec": 13.72,
+      "endSec": 13.92
+    },
+    {
+      "word": "phone",
+      "startSec": 13.92,
+      "endSec": 14.2
+    },
+    {
+      "word": "closer",
+      "startSec": 14.2,
+      "endSec": 14.64
+    },
+    {
+      "word": "and",
+      "startSec": 14.64,
+      "endSec": 15.32
+    },
+    {
+      "word": "watch",
+      "startSec": 15.32,
+      "endSec": 15.56
+    },
+    {
+      "word": "the",
+      "startSec": 15.56,
+      "endSec": 15.9
+    },
+    {
+      "word": "orange",
+      "startSec": 15.9,
+      "endSec": 16.2
+    },
+    {
+      "word": "dot",
+      "startSec": 16.2,
+      "endSec": 16.58
+    },
+    {
+      "word": "vanish.",
+      "startSec": 16.58,
+      "endSec": 16.86
+    },
+    {
+      "word": "Gone?",
+      "startSec": 19.6,
+      "endSec": 20.36
+    },
+    {
+      "word": "Right?",
+      "startSec": 21.02,
+      "endSec": 21.08
+    },
+    {
+      "word": "That's",
+      "startSec": 21.74,
+      "endSec": 21.88
+    },
+    {
+      "word": "your",
+      "startSec": 21.88,
+      "endSec": 21.96
+    },
+    {
+      "word": "blind",
+      "startSec": 21.96,
+      "endSec": 22.18
+    },
+    {
+      "word": "spot.",
+      "startSec": 22.18,
+      "endSec": 22.6
+    },
+    {
+      "word": "Behind",
+      "startSec": 23.3,
+      "endSec": 23.64
+    },
+    {
+      "word": "every",
+      "startSec": 23.64,
+      "endSec": 24.2
+    },
+    {
+      "word": "eye,",
+      "startSec": 24.2,
+      "endSec": 24.8
+    },
+    {
+      "word": "there's",
+      "startSec": 25.34,
+      "endSec": 25.7
+    },
+    {
+      "word": "a",
+      "startSec": 25.7,
+      "endSec": 25.8
+    },
+    {
+      "word": "gap",
+      "startSec": 25.8,
+      "endSec": 26.22
+    },
+    {
+      "word": "where",
+      "startSec": 26.22,
+      "endSec": 26.94
+    },
+    {
+      "word": "the",
+      "startSec": 26.94,
+      "endSec": 27.1
+    },
+    {
+      "word": "optic",
+      "startSec": 27.1,
+      "endSec": 27.48
+    },
+    {
+      "word": "nerve",
+      "startSec": 27.48,
+      "endSec": 27.88
+    },
+    {
+      "word": "plugs",
+      "startSec": 27.88,
+      "endSec": 28.24
+    },
+    {
+      "word": "into",
+      "startSec": 28.24,
+      "endSec": 28.7
+    },
+    {
+      "word": "your",
+      "startSec": 28.7,
+      "endSec": 28.92
+    },
+    {
+      "word": "retina,",
+      "startSec": 28.92,
+      "endSec": 29.32
+    },
+    {
+      "word": "with",
+      "startSec": 29.32,
+      "endSec": 30.0
+    },
+    {
+      "word": "zero",
+      "startSec": 30.0,
+      "endSec": 30.4
+    },
+    {
+      "word": "light",
+      "startSec": 30.4,
+      "endSec": 30.72
+    },
+    {
+      "word": "sensors",
+      "startSec": 30.72,
+      "endSec": 31.26
+    },
+    {
+      "word": "at",
+      "startSec": 31.26,
+      "endSec": 31.62
+    },
+    {
+      "word": "all.",
+      "startSec": 31.62,
+      "endSec": 31.94
+    },
+    {
+      "word": "You",
+      "startSec": 32.42,
+      "endSec": 32.88
+    },
+    {
+      "word": "should",
+      "startSec": 32.88,
+      "endSec": 33.1
+    },
+    {
+      "word": "see",
+      "startSec": 33.1,
+      "endSec": 33.4
+    },
+    {
+      "word": "a",
+      "startSec": 33.4,
+      "endSec": 33.56
+    },
+    {
+      "word": "pitch,",
+      "startSec": 33.56,
+      "endSec": 33.96
+    },
+    {
+      "word": "black",
+      "startSec": 34.7,
+      "endSec": 35.04
+    },
+    {
+      "word": "hole",
+      "startSec": 35.04,
+      "endSec": 35.32
+    },
+    {
+      "word": "right",
+      "startSec": 35.32,
+      "endSec": 35.64
+    },
+    {
+      "word": "there.",
+      "startSec": 35.64,
+      "endSec": 36.0
+    },
+    {
+      "word": "So",
+      "startSec": 36.5,
+      "endSec": 36.8
+    },
+    {
+      "word": "why",
+      "startSec": 36.8,
+      "endSec": 37.18
+    },
+    {
+      "word": "don't",
+      "startSec": 37.18,
+      "endSec": 37.52
+    },
+    {
+      "word": "you?",
+      "startSec": 37.52,
+      "endSec": 37.7
+    },
+    {
+      "word": "Because",
+      "startSec": 38.48,
+      "endSec": 38.98
+    },
+    {
+      "word": "your",
+      "startSec": 38.98,
+      "endSec": 39.18
+    },
+    {
+      "word": "brain",
+      "startSec": 39.18,
+      "endSec": 39.6
+    },
+    {
+      "word": "hates",
+      "startSec": 39.6,
+      "endSec": 40.08
+    },
+    {
+      "word": "missing",
+      "startSec": 40.08,
+      "endSec": 40.48
+    },
+    {
+      "word": "data.",
+      "startSec": 40.48,
+      "endSec": 41.04
+    },
+    {
+      "word": "In",
+      "startSec": 41.68,
+      "endSec": 41.84
+    },
+    {
+      "word": "real",
+      "startSec": 41.84,
+      "endSec": 42.06
+    },
+    {
+      "word": "time,",
+      "startSec": 42.06,
+      "endSec": 42.56
+    },
+    {
+      "word": "it",
+      "startSec": 43.0,
+      "endSec": 43.22
+    },
+    {
+      "word": "runs",
+      "startSec": 43.22,
+      "endSec": 43.42
+    },
+    {
+      "word": "a",
+      "startSec": 43.42,
+      "endSec": 43.58
+    },
+    {
+      "word": "live",
+      "startSec": 43.58,
+      "endSec": 43.78
+    },
+    {
+      "word": "Photoshop",
+      "startSec": 43.78,
+      "endSec": 44.14
+    },
+    {
+      "word": "auto,",
+      "startSec": 44.14,
+      "endSec": 44.78
+    },
+    {
+      "word": "fill,",
+      "startSec": 45.08,
+      "endSec": 45.36
+    },
+    {
+      "word": "copying",
+      "startSec": 46.24,
+      "endSec": 47.0
+    },
+    {
+      "word": "the",
+      "startSec": 47.0,
+      "endSec": 47.22
+    },
+    {
+      "word": "colors",
+      "startSec": 47.22,
+      "endSec": 47.62
+    },
+    {
+      "word": "and",
+      "startSec": 47.62,
+      "endSec": 47.92
+    },
+    {
+      "word": "textures",
+      "startSec": 47.92,
+      "endSec": 48.38
+    },
+    {
+      "word": "around",
+      "startSec": 48.38,
+      "endSec": 49.36
+    },
+    {
+      "word": "the",
+      "startSec": 49.36,
+      "endSec": 49.84
+    },
+    {
+      "word": "hole",
+      "startSec": 49.84,
+      "endSec": 50.02
+    },
+    {
+      "word": "to",
+      "startSec": 50.02,
+      "endSec": 50.28
+    },
+    {
+      "word": "fake",
+      "startSec": 50.28,
+      "endSec": 50.48
+    },
+    {
+      "word": "a",
+      "startSec": 50.48,
+      "endSec": 50.66
+    },
+    {
+      "word": "seamless",
+      "startSec": 50.66,
+      "endSec": 51.04
+    },
+    {
+      "word": "picture.",
+      "startSec": 51.04,
+      "endSec": 51.62
+    },
+    {
+      "word": "You",
+      "startSec": 52.34,
+      "endSec": 53.1
+    },
+    {
+      "word": "aren't",
+      "startSec": 53.1,
+      "endSec": 53.44
+    },
+    {
+      "word": "actually",
+      "startSec": 53.44,
+      "endSec": 53.82
+    },
+    {
+      "word": "seeing",
+      "startSec": 53.82,
+      "endSec": 54.36
+    },
+    {
+      "word": "the",
+      "startSec": 54.36,
+      "endSec": 54.62
+    },
+    {
+      "word": "full",
+      "startSec": 54.62,
+      "endSec": 54.9
+    },
+    {
+      "word": "world.",
+      "startSec": 54.9,
+      "endSec": 55.38
+    },
+    {
+      "word": "Your",
+      "startSec": 55.38,
+      "endSec": 56.74
+    },
+    {
+      "word": "brain",
+      "startSec": 56.74,
+      "endSec": 57.12
+    },
+    {
+      "word": "is",
+      "startSec": 57.12,
+      "endSec": 57.34
+    },
+    {
+      "word": "quietly",
+      "startSec": 57.34,
+      "endSec": 57.72
+    },
+    {
+      "word": "editing",
+      "startSec": 57.72,
+      "endSec": 58.5
+    },
+    {
+      "word": "reality",
+      "startSec": 58.5,
+      "endSec": 58.9
+    },
+    {
+      "word": "right",
+      "startSec": 58.9,
+      "endSec": 59.96
+    },
+    {
+      "word": "in",
+      "startSec": 59.96,
+      "endSec": 60.2
+    },
+    {
+      "word": "front",
+      "startSec": 60.2,
+      "endSec": 60.4
+    },
+    {
+      "word": "of",
+      "startSec": 60.4,
+      "endSec": 60.58
+    },
+    {
+      "word": "your",
+      "startSec": 60.58,
+      "endSec": 60.7
+    },
+    {
+      "word": "eyes.",
+      "startSec": 60.7,
+      "endSec": 61.04
+    }
+  ]
+}

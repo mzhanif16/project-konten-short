@@ -1,0 +1,564 @@
+{
+  "durationSec": 47.676,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_memo",
+      "text": "Play a voice memo of yourself right now, instant cringe, right.",
+      "startSec": 0.1,
+      "endSec": 5.181,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "01b",
+      "scene": "scene1_memo",
+      "text": "That's not your microphone's fault.",
+      "startSec": 5.401,
+      "endSec": 7.878,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_paths",
+      "text": "When you talk, you hear your voice through two paths at once.",
+      "startSec": 8.158,
+      "endSec": 12.994,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "02b",
+      "scene": "scene2_paths",
+      "text": "First, sound waves travel through the air into your ears.",
+      "startSec": 13.214,
+      "endSec": 17.733,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "02c",
+      "scene": "scene2_paths",
+      "text": "Second, vibrations shoot straight through the bones of your skull.",
+      "startSec": 17.933,
+      "endSec": 23.259,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_eq",
+      "text": "Bone conducts deep, low frequencies better than air, giving your voice a secret, built-in bass boost that only you can hear.",
+      "startSec": 23.539,
+      "endSec": 33.434,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_drop",
+      "text": "A recording strips that skull bass away, leaving just the thin air waves.",
+      "startSec": 33.714,
+      "endSec": 39.571,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "05a",
+      "scene": "scene5_payoff",
+      "text": "You don't actually sound weird.",
+      "startSec": 39.851,
+      "endSec": 42.327,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "05b",
+      "scene": "scene5_payoff",
+      "text": "You're just hearing yourself the way everyone else always has.",
+      "startSec": 42.547,
+      "endSec": 47.476,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Play",
+      "startSec": 0.0,
+      "endSec": 0.3
+    },
+    {
+      "word": "a",
+      "startSec": 0.3,
+      "endSec": 0.48
+    },
+    {
+      "word": "voice",
+      "startSec": 0.48,
+      "endSec": 0.78
+    },
+    {
+      "word": "memo",
+      "startSec": 0.78,
+      "endSec": 1.08
+    },
+    {
+      "word": "of",
+      "startSec": 1.08,
+      "endSec": 1.4
+    },
+    {
+      "word": "yourself",
+      "startSec": 1.4,
+      "endSec": 1.74
+    },
+    {
+      "word": "right",
+      "startSec": 1.74,
+      "endSec": 2.06
+    },
+    {
+      "word": "now\u2014",
+      "startSec": 2.06,
+      "endSec": 2.46
+    },
+    {
+      "word": "instant",
+      "startSec": 3.38,
+      "endSec": 3.38
+    },
+    {
+      "word": "cringe,",
+      "startSec": 3.38,
+      "endSec": 3.66
+    },
+    {
+      "word": "right?",
+      "startSec": 4.6,
+      "endSec": 4.86
+    },
+    {
+      "word": "That's",
+      "startSec": 5.4,
+      "endSec": 5.8
+    },
+    {
+      "word": "not",
+      "startSec": 5.8,
+      "endSec": 6.0
+    },
+    {
+      "word": "your",
+      "startSec": 6.0,
+      "endSec": 6.2
+    },
+    {
+      "word": "microphone's",
+      "startSec": 6.2,
+      "endSec": 7.2
+    },
+    {
+      "word": "fault.",
+      "startSec": 7.2,
+      "endSec": 7.44
+    },
+    {
+      "word": "When",
+      "startSec": 8.16,
+      "endSec": 8.36
+    },
+    {
+      "word": "you",
+      "startSec": 8.36,
+      "endSec": 8.5
+    },
+    {
+      "word": "talk,",
+      "startSec": 8.5,
+      "endSec": 8.82
+    },
+    {
+      "word": "you",
+      "startSec": 9.34,
+      "endSec": 9.64
+    },
+    {
+      "word": "hear",
+      "startSec": 9.64,
+      "endSec": 9.92
+    },
+    {
+      "word": "your",
+      "startSec": 9.92,
+      "endSec": 10.16
+    },
+    {
+      "word": "voice",
+      "startSec": 10.16,
+      "endSec": 10.54
+    },
+    {
+      "word": "through",
+      "startSec": 10.54,
+      "endSec": 11.1
+    },
+    {
+      "word": "two",
+      "startSec": 11.1,
+      "endSec": 11.48
+    },
+    {
+      "word": "paths",
+      "startSec": 11.48,
+      "endSec": 11.92
+    },
+    {
+      "word": "at",
+      "startSec": 11.92,
+      "endSec": 12.32
+    },
+    {
+      "word": "once.",
+      "startSec": 12.32,
+      "endSec": 12.58
+    },
+    {
+      "word": "First,",
+      "startSec": 13.56,
+      "endSec": 13.56
+    },
+    {
+      "word": "sound",
+      "startSec": 13.94,
+      "endSec": 14.48
+    },
+    {
+      "word": "waves",
+      "startSec": 14.48,
+      "endSec": 14.86
+    },
+    {
+      "word": "travel",
+      "startSec": 14.86,
+      "endSec": 15.34
+    },
+    {
+      "word": "through",
+      "startSec": 15.34,
+      "endSec": 15.8
+    },
+    {
+      "word": "the",
+      "startSec": 15.8,
+      "endSec": 15.94
+    },
+    {
+      "word": "air",
+      "startSec": 15.94,
+      "endSec": 16.3
+    },
+    {
+      "word": "into",
+      "startSec": 16.3,
+      "endSec": 16.62
+    },
+    {
+      "word": "your",
+      "startSec": 16.62,
+      "endSec": 16.9
+    },
+    {
+      "word": "ears.",
+      "startSec": 16.9,
+      "endSec": 17.2
+    },
+    {
+      "word": "Second,",
+      "startSec": 18.02,
+      "endSec": 18.28
+    },
+    {
+      "word": "vibrations",
+      "startSec": 18.74,
+      "endSec": 19.32
+    },
+    {
+      "word": "shoot",
+      "startSec": 19.32,
+      "endSec": 20.2
+    },
+    {
+      "word": "straight",
+      "startSec": 20.2,
+      "endSec": 20.88
+    },
+    {
+      "word": "through",
+      "startSec": 20.88,
+      "endSec": 21.44
+    },
+    {
+      "word": "the",
+      "startSec": 21.44,
+      "endSec": 21.62
+    },
+    {
+      "word": "bones",
+      "startSec": 21.62,
+      "endSec": 22.02
+    },
+    {
+      "word": "of",
+      "startSec": 22.02,
+      "endSec": 22.38
+    },
+    {
+      "word": "your",
+      "startSec": 22.38,
+      "endSec": 22.54
+    },
+    {
+      "word": "skull.",
+      "startSec": 22.54,
+      "endSec": 22.92
+    },
+    {
+      "word": "Bone",
+      "startSec": 23.92,
+      "endSec": 23.92
+    },
+    {
+      "word": "conducts",
+      "startSec": 23.92,
+      "endSec": 24.38
+    },
+    {
+      "word": "deep,",
+      "startSec": 24.38,
+      "endSec": 24.88
+    },
+    {
+      "word": "low",
+      "startSec": 25.32,
+      "endSec": 25.76
+    },
+    {
+      "word": "frequencies",
+      "startSec": 25.76,
+      "endSec": 26.46
+    },
+    {
+      "word": "better",
+      "startSec": 26.46,
+      "endSec": 26.88
+    },
+    {
+      "word": "than",
+      "startSec": 26.88,
+      "endSec": 27.18
+    },
+    {
+      "word": "air\u2014",
+      "startSec": 27.18,
+      "endSec": 27.42
+    },
+    {
+      "word": "giving",
+      "startSec": 27.42,
+      "endSec": 28.2
+    },
+    {
+      "word": "your",
+      "startSec": 28.2,
+      "endSec": 28.48
+    },
+    {
+      "word": "voice",
+      "startSec": 28.48,
+      "endSec": 28.7
+    },
+    {
+      "word": "a",
+      "startSec": 28.7,
+      "endSec": 28.9
+    },
+    {
+      "word": "secret,",
+      "startSec": 28.9,
+      "endSec": 29.24
+    },
+    {
+      "word": "built-in",
+      "startSec": 29.84,
+      "endSec": 30.96
+    },
+    {
+      "word": "bass",
+      "startSec": 30.96,
+      "endSec": 31.18
+    },
+    {
+      "word": "boost",
+      "startSec": 31.18,
+      "endSec": 31.68
+    },
+    {
+      "word": "that",
+      "startSec": 31.68,
+      "endSec": 32.2
+    },
+    {
+      "word": "only",
+      "startSec": 32.2,
+      "endSec": 32.42
+    },
+    {
+      "word": "you",
+      "startSec": 32.42,
+      "endSec": 32.74
+    },
+    {
+      "word": "can",
+      "startSec": 32.74,
+      "endSec": 32.88
+    },
+    {
+      "word": "hear.",
+      "startSec": 32.88,
+      "endSec": 33.16
+    },
+    {
+      "word": "A",
+      "startSec": 33.72,
+      "endSec": 33.78
+    },
+    {
+      "word": "recording",
+      "startSec": 33.78,
+      "endSec": 34.32
+    },
+    {
+      "word": "strips",
+      "startSec": 34.32,
+      "endSec": 34.78
+    },
+    {
+      "word": "that",
+      "startSec": 34.78,
+      "endSec": 35.1
+    },
+    {
+      "word": "skull",
+      "startSec": 35.1,
+      "endSec": 35.46
+    },
+    {
+      "word": "bass",
+      "startSec": 35.46,
+      "endSec": 35.94
+    },
+    {
+      "word": "away,",
+      "startSec": 35.94,
+      "endSec": 36.42
+    },
+    {
+      "word": "leaving",
+      "startSec": 37.28,
+      "endSec": 37.46
+    },
+    {
+      "word": "just",
+      "startSec": 37.46,
+      "endSec": 37.84
+    },
+    {
+      "word": "the",
+      "startSec": 37.84,
+      "endSec": 38.12
+    },
+    {
+      "word": "thin",
+      "startSec": 38.12,
+      "endSec": 38.36
+    },
+    {
+      "word": "air",
+      "startSec": 38.36,
+      "endSec": 38.7
+    },
+    {
+      "word": "waves.",
+      "startSec": 38.7,
+      "endSec": 39.0
+    },
+    {
+      "word": "You",
+      "startSec": 40.24,
+      "endSec": 40.36
+    },
+    {
+      "word": "don't",
+      "startSec": 40.36,
+      "endSec": 40.66
+    },
+    {
+      "word": "actually",
+      "startSec": 40.66,
+      "endSec": 41.04
+    },
+    {
+      "word": "sound",
+      "startSec": 41.04,
+      "endSec": 41.58
+    },
+    {
+      "word": "weird.",
+      "startSec": 41.58,
+      "endSec": 41.9
+    },
+    {
+      "word": "You're",
+      "startSec": 42.66,
+      "endSec": 42.86
+    },
+    {
+      "word": "just",
+      "startSec": 42.86,
+      "endSec": 43.04
+    },
+    {
+      "word": "hearing",
+      "startSec": 43.04,
+      "endSec": 43.36
+    },
+    {
+      "word": "yourself",
+      "startSec": 43.36,
+      "endSec": 43.9
+    },
+    {
+      "word": "the",
+      "startSec": 43.9,
+      "endSec": 44.2
+    },
+    {
+      "word": "way",
+      "startSec": 44.2,
+      "endSec": 44.38
+    },
+    {
+      "word": "everyone",
+      "startSec": 44.38,
+      "endSec": 45.02
+    },
+    {
+      "word": "else",
+      "startSec": 45.02,
+      "endSec": 45.78
+    },
+    {
+      "word": "always",
+      "startSec": 45.78,
+      "endSec": 46.48
+    },
+    {
+      "word": "has.",
+      "startSec": 46.48,
+      "endSec": 47.06
+    }
+  ]
+}

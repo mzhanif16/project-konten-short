@@ -1,0 +1,605 @@
+{
+  "durationSec": 51.827,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_hook",
+      "text": "Remember how summer break used to feel endless.",
+      "startSec": 0.1,
+      "endSec": 3.831,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "01b",
+      "scene": "scene1_hook",
+      "text": "Yet now, an entire year vanishes in a blink.",
+      "startSec": 4.051,
+      "endSec": 7.596,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_math",
+      "text": "Part of it is simple math.",
+      "startSec": 7.876,
+      "endSec": 9.81,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "02b",
+      "scene": "scene2_math",
+      "text": "When you're five, one year is twenty percent of your entire life.",
+      "startSec": 10.01,
+      "endSec": 15.196,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "02c",
+      "scene": "scene2_math",
+      "text": "By forty, that same year is just two point five percent.",
+      "startSec": 15.396,
+      "endSec": 19.922,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "02d",
+      "scene": "scene2_zip",
+      "text": "But there's a deeper reason, your brain compresses routine.",
+      "startSec": 20.182,
+      "endSec": 24.944,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_3d_a",
+      "text": "When everything is new, your brain records rich, detailed memories, stretching time out.",
+      "startSec": 25.224,
+      "endSec": 32.165,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "03b",
+      "scene": "scene3_3d_b",
+      "text": "Once life becomes autopilot, your brain stops recording the details and zips whole months into a single tiny file.",
+      "startSec": 32.385,
+      "endSec": 41.519,
+      "pauseAfter": 0.28
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_c",
+      "text": "Time isn't actually speeding up.",
+      "startSec": 41.799,
+      "endSec": 44.395,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "04b",
+      "scene": "scene4_reframe",
+      "text": "You're just experiencing fewer new things.",
+      "startSec": 44.615,
+      "endSec": 48.011,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "04c",
+      "scene": "scene4_reframe",
+      "text": "Want to slow life down, break the routine.",
+      "startSec": 48.231,
+      "endSec": 51.627,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Remember",
+      "startSec": 0.0,
+      "endSec": 0.4
+    },
+    {
+      "word": "how",
+      "startSec": 0.4,
+      "endSec": 0.8
+    },
+    {
+      "word": "summer",
+      "startSec": 0.8,
+      "endSec": 1.1
+    },
+    {
+      "word": "break",
+      "startSec": 1.1,
+      "endSec": 1.56
+    },
+    {
+      "word": "used",
+      "startSec": 1.56,
+      "endSec": 2.24
+    },
+    {
+      "word": "to",
+      "startSec": 2.24,
+      "endSec": 2.58
+    },
+    {
+      "word": "feel",
+      "startSec": 2.58,
+      "endSec": 2.84
+    },
+    {
+      "word": "endless.",
+      "startSec": 2.84,
+      "endSec": 3.3
+    },
+    {
+      "word": "Yet",
+      "startSec": 4.2,
+      "endSec": 4.32
+    },
+    {
+      "word": "now,",
+      "startSec": 4.32,
+      "endSec": 4.66
+    },
+    {
+      "word": "an",
+      "startSec": 5.08,
+      "endSec": 5.24
+    },
+    {
+      "word": "entire",
+      "startSec": 5.24,
+      "endSec": 5.6
+    },
+    {
+      "word": "year",
+      "startSec": 5.6,
+      "endSec": 6.04
+    },
+    {
+      "word": "vanishes",
+      "startSec": 6.04,
+      "endSec": 6.56
+    },
+    {
+      "word": "in",
+      "startSec": 6.56,
+      "endSec": 6.88
+    },
+    {
+      "word": "a",
+      "startSec": 6.88,
+      "endSec": 6.94
+    },
+    {
+      "word": "blink.",
+      "startSec": 6.94,
+      "endSec": 7.22
+    },
+    {
+      "word": "Part",
+      "startSec": 8.14,
+      "endSec": 8.44
+    },
+    {
+      "word": "of",
+      "startSec": 8.44,
+      "endSec": 8.62
+    },
+    {
+      "word": "it",
+      "startSec": 8.62,
+      "endSec": 8.74
+    },
+    {
+      "word": "is",
+      "startSec": 8.74,
+      "endSec": 8.86
+    },
+    {
+      "word": "simple",
+      "startSec": 8.86,
+      "endSec": 9.16
+    },
+    {
+      "word": "math.",
+      "startSec": 9.16,
+      "endSec": 9.62
+    },
+    {
+      "word": "When",
+      "startSec": 10.14,
+      "endSec": 10.22
+    },
+    {
+      "word": "you're",
+      "startSec": 10.22,
+      "endSec": 10.4
+    },
+    {
+      "word": "five,",
+      "startSec": 10.4,
+      "endSec": 10.84
+    },
+    {
+      "word": "one",
+      "startSec": 11.34,
+      "endSec": 11.6
+    },
+    {
+      "word": "year",
+      "startSec": 11.6,
+      "endSec": 11.96
+    },
+    {
+      "word": "is",
+      "startSec": 11.96,
+      "endSec": 12.22
+    },
+    {
+      "word": "twenty percent",
+      "startSec": 12.22,
+      "endSec": 13.28
+    },
+    {
+      "word": "of",
+      "startSec": 13.28,
+      "endSec": 13.64
+    },
+    {
+      "word": "your",
+      "startSec": 13.64,
+      "endSec": 13.78
+    },
+    {
+      "word": "entire",
+      "startSec": 13.78,
+      "endSec": 13.98
+    },
+    {
+      "word": "life.",
+      "startSec": 13.98,
+      "endSec": 14.88
+    },
+    {
+      "word": "By",
+      "startSec": 15.5,
+      "endSec": 15.7
+    },
+    {
+      "word": "forty,",
+      "startSec": 15.7,
+      "endSec": 15.96
+    },
+    {
+      "word": "that",
+      "startSec": 16.54,
+      "endSec": 16.72
+    },
+    {
+      "word": "same",
+      "startSec": 16.72,
+      "endSec": 17.06
+    },
+    {
+      "word": "year",
+      "startSec": 17.06,
+      "endSec": 17.32
+    },
+    {
+      "word": "is",
+      "startSec": 17.32,
+      "endSec": 17.52
+    },
+    {
+      "word": "just",
+      "startSec": 17.52,
+      "endSec": 17.72
+    },
+    {
+      "word": "two-point-five percent.",
+      "startSec": 17.72,
+      "endSec": 19.48
+    },
+    {
+      "word": "But",
+      "startSec": 20.0,
+      "endSec": 20.82
+    },
+    {
+      "word": "there's",
+      "startSec": 20.82,
+      "endSec": 21.08
+    },
+    {
+      "word": "a",
+      "startSec": 21.08,
+      "endSec": 21.16
+    },
+    {
+      "word": "deeper",
+      "startSec": 21.16,
+      "endSec": 21.54
+    },
+    {
+      "word": "reason",
+      "startSec": 21.54,
+      "endSec": 22.12
+    },
+    {
+      "word": "your",
+      "startSec": 22.12,
+      "endSec": 22.92
+    },
+    {
+      "word": "brain",
+      "startSec": 22.92,
+      "endSec": 23.32
+    },
+    {
+      "word": "compresses",
+      "startSec": 23.32,
+      "endSec": 24.0
+    },
+    {
+      "word": "routine.",
+      "startSec": 24.0,
+      "endSec": 24.36
+    },
+    {
+      "word": "When",
+      "startSec": 25.22,
+      "endSec": 25.78
+    },
+    {
+      "word": "everything",
+      "startSec": 25.78,
+      "endSec": 26.1
+    },
+    {
+      "word": "is",
+      "startSec": 26.1,
+      "endSec": 26.42
+    },
+    {
+      "word": "new,",
+      "startSec": 26.42,
+      "endSec": 26.72
+    },
+    {
+      "word": "your",
+      "startSec": 27.14,
+      "endSec": 27.34
+    },
+    {
+      "word": "brain",
+      "startSec": 27.34,
+      "endSec": 27.64
+    },
+    {
+      "word": "records",
+      "startSec": 27.64,
+      "endSec": 28.02
+    },
+    {
+      "word": "rich,",
+      "startSec": 28.02,
+      "endSec": 28.54
+    },
+    {
+      "word": "detailed",
+      "startSec": 28.54,
+      "endSec": 29.4
+    },
+    {
+      "word": "memories\u2014",
+      "startSec": 29.4,
+      "endSec": 29.96
+    },
+    {
+      "word": "stretching",
+      "startSec": 30.42,
+      "endSec": 31.24
+    },
+    {
+      "word": "time",
+      "startSec": 31.24,
+      "endSec": 31.58
+    },
+    {
+      "word": "out.",
+      "startSec": 31.58,
+      "endSec": 31.88
+    },
+    {
+      "word": "Once",
+      "startSec": 32.5,
+      "endSec": 32.9
+    },
+    {
+      "word": "life",
+      "startSec": 32.9,
+      "endSec": 33.24
+    },
+    {
+      "word": "becomes",
+      "startSec": 33.24,
+      "endSec": 33.66
+    },
+    {
+      "word": "autopilot,",
+      "startSec": 33.66,
+      "endSec": 34.5
+    },
+    {
+      "word": "your",
+      "startSec": 35.02,
+      "endSec": 35.16
+    },
+    {
+      "word": "brain",
+      "startSec": 35.16,
+      "endSec": 35.46
+    },
+    {
+      "word": "stops",
+      "startSec": 35.46,
+      "endSec": 35.88
+    },
+    {
+      "word": "recording",
+      "startSec": 35.88,
+      "endSec": 36.36
+    },
+    {
+      "word": "the",
+      "startSec": 36.36,
+      "endSec": 36.7
+    },
+    {
+      "word": "details",
+      "startSec": 36.7,
+      "endSec": 37.18
+    },
+    {
+      "word": "and",
+      "startSec": 37.18,
+      "endSec": 37.68
+    },
+    {
+      "word": "zips",
+      "startSec": 37.68,
+      "endSec": 38.18
+    },
+    {
+      "word": "whole",
+      "startSec": 38.18,
+      "endSec": 38.76
+    },
+    {
+      "word": "months",
+      "startSec": 38.76,
+      "endSec": 39.1
+    },
+    {
+      "word": "into",
+      "startSec": 39.1,
+      "endSec": 39.68
+    },
+    {
+      "word": "a",
+      "startSec": 39.68,
+      "endSec": 39.9
+    },
+    {
+      "word": "single",
+      "startSec": 39.9,
+      "endSec": 40.28
+    },
+    {
+      "word": "tiny",
+      "startSec": 40.28,
+      "endSec": 40.68
+    },
+    {
+      "word": "file.",
+      "startSec": 40.68,
+      "endSec": 41.26
+    },
+    {
+      "word": "Time",
+      "startSec": 41.78,
+      "endSec": 42.12
+    },
+    {
+      "word": "isn't",
+      "startSec": 42.12,
+      "endSec": 42.62
+    },
+    {
+      "word": "actually",
+      "startSec": 42.62,
+      "endSec": 43.08
+    },
+    {
+      "word": "speeding",
+      "startSec": 43.08,
+      "endSec": 43.64
+    },
+    {
+      "word": "up.",
+      "startSec": 43.64,
+      "endSec": 44.14
+    },
+    {
+      "word": "You're",
+      "startSec": 44.78,
+      "endSec": 45.04
+    },
+    {
+      "word": "just",
+      "startSec": 45.04,
+      "endSec": 45.22
+    },
+    {
+      "word": "experiencing",
+      "startSec": 45.22,
+      "endSec": 46.0
+    },
+    {
+      "word": "fewer",
+      "startSec": 46.0,
+      "endSec": 46.54
+    },
+    {
+      "word": "new",
+      "startSec": 46.54,
+      "endSec": 47.0
+    },
+    {
+      "word": "things.",
+      "startSec": 47.0,
+      "endSec": 47.52
+    },
+    {
+      "word": "Want",
+      "startSec": 48.46,
+      "endSec": 48.64
+    },
+    {
+      "word": "to",
+      "startSec": 48.64,
+      "endSec": 48.84
+    },
+    {
+      "word": "slow",
+      "startSec": 48.84,
+      "endSec": 49.04
+    },
+    {
+      "word": "life",
+      "startSec": 49.04,
+      "endSec": 49.32
+    },
+    {
+      "word": "down?",
+      "startSec": 49.32,
+      "endSec": 49.7
+    },
+    {
+      "word": "Break",
+      "startSec": 50.54,
+      "endSec": 50.6
+    },
+    {
+      "word": "the",
+      "startSec": 50.6,
+      "endSec": 50.9
+    },
+    {
+      "word": "routine.",
+      "startSec": 50.9,
+      "endSec": 51.1
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "durationSec": 49.353,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_hook",
+      "text": "Ever walk into a room with a clear mission, and the second you cross the doorway, your mind goes completely blank?",
+      "startSec": 0.1,
+      "endSec": 9.398,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_boundary",
+      "text": "You're not losing your memory.",
+      "startSec": 9.638,
+      "endSec": 12.117,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "02b",
+      "scene": "scene2_boundary",
+      "text": "You just hit an event boundary.",
+      "startSec": 12.317,
+      "endSec": 14.881,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_chapters",
+      "text": "Psychologists call it the doorway effect.",
+      "startSec": 15.141,
+      "endSec": 18.456,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "03b",
+      "scene": "scene3_chapters",
+      "text": "Your brain organizes life into chapters, and every doorway acts like a save and close button, archiving the old room to clear mental RAM for the new one.",
+      "startSec": 18.656,
+      "endSec": 31.217,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_fridge",
+      "text": "That's why standing there staring at the fridge won't help.",
+      "startSec": 31.477,
+      "endSec": 36.335,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "05a",
+      "scene": "scene5_payoff",
+      "text": "Want the memory back instantly?",
+      "startSec": 36.595,
+      "endSec": 39.159,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "05b",
+      "scene": "scene5_payoff",
+      "text": "Step back through the doorway, or just picture the room you left, and your brain reopens the exact file it just closed.",
+      "startSec": 39.379,
+      "endSec": 49.153,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Ever",
+      "startSec": 0.0,
+      "endSec": 1.52
+    },
+    {
+      "word": "walk",
+      "startSec": 1.52,
+      "endSec": 1.8
+    },
+    {
+      "word": "into",
+      "startSec": 1.8,
+      "endSec": 2.14
+    },
+    {
+      "word": "a",
+      "startSec": 2.14,
+      "endSec": 2.34
+    },
+    {
+      "word": "room",
+      "startSec": 2.34,
+      "endSec": 2.66
+    },
+    {
+      "word": "with",
+      "startSec": 2.66,
+      "endSec": 2.94
+    },
+    {
+      "word": "a",
+      "startSec": 2.94,
+      "endSec": 3.02
+    },
+    {
+      "word": "clear",
+      "startSec": 3.02,
+      "endSec": 3.34
+    },
+    {
+      "word": "mission\u2014and",
+      "startSec": 3.34,
+      "endSec": 4.76
+    },
+    {
+      "word": "the",
+      "startSec": 4.76,
+      "endSec": 4.9
+    },
+    {
+      "word": "second",
+      "startSec": 4.9,
+      "endSec": 5.32
+    },
+    {
+      "word": "you",
+      "startSec": 5.32,
+      "endSec": 5.58
+    },
+    {
+      "word": "cross",
+      "startSec": 5.58,
+      "endSec": 5.88
+    },
+    {
+      "word": "the",
+      "startSec": 5.88,
+      "endSec": 6.16
+    },
+    {
+      "word": "doorway,",
+      "startSec": 6.16,
+      "endSec": 6.52
+    },
+    {
+      "word": "your",
+      "startSec": 6.96,
+      "endSec": 7.38
+    },
+    {
+      "word": "mind",
+      "startSec": 7.38,
+      "endSec": 7.74
+    },
+    {
+      "word": "goes",
+      "startSec": 7.74,
+      "endSec": 8.0
+    },
+    {
+      "word": "completely",
+      "startSec": 8.0,
+      "endSec": 8.58
+    },
+    {
+      "word": "blank?",
+      "startSec": 8.58,
+      "endSec": 9.04
+    },
+    {
+      "word": "You're",
+      "startSec": 9.78,
+      "endSec": 10.0
+    },
+    {
+      "word": "not",
+      "startSec": 10.0,
+      "endSec": 10.2
+    },
+    {
+      "word": "losing",
+      "startSec": 10.2,
+      "endSec": 10.86
+    },
+    {
+      "word": "your",
+      "startSec": 10.86,
+      "endSec": 11.3
+    },
+    {
+      "word": "memory.",
+      "startSec": 11.3,
+      "endSec": 11.76
+    },
+    {
+      "word": "You",
+      "startSec": 12.44,
+      "endSec": 12.58
+    },
+    {
+      "word": "just",
+      "startSec": 12.58,
+      "endSec": 12.88
+    },
+    {
+      "word": "hit",
+      "startSec": 12.88,
+      "endSec": 13.34
+    },
+    {
+      "word": "an",
+      "startSec": 13.34,
+      "endSec": 13.54
+    },
+    {
+      "word": "event",
+      "startSec": 13.54,
+      "endSec": 13.8
+    },
+    {
+      "word": "boundary.",
+      "startSec": 13.8,
+      "endSec": 14.52
+    },
+    {
+      "word": "Psychologists",
+      "startSec": 15.28,
+      "endSec": 15.88
+    },
+    {
+      "word": "call",
+      "startSec": 15.88,
+      "endSec": 16.4
+    },
+    {
+      "word": "it",
+      "startSec": 16.4,
+      "endSec": 16.64
+    },
+    {
+      "word": "the",
+      "startSec": 16.64,
+      "endSec": 16.82
+    },
+    {
+      "word": "doorway",
+      "startSec": 16.82,
+      "endSec": 17.26
+    },
+    {
+      "word": "effect.",
+      "startSec": 17.26,
+      "endSec": 17.9
+    },
+    {
+      "word": "Your",
+      "startSec": 18.88,
+      "endSec": 19.0
+    },
+    {
+      "word": "brain",
+      "startSec": 19.0,
+      "endSec": 19.44
+    },
+    {
+      "word": "organizes",
+      "startSec": 19.44,
+      "endSec": 20.2
+    },
+    {
+      "word": "life",
+      "startSec": 20.2,
+      "endSec": 20.5
+    },
+    {
+      "word": "into",
+      "startSec": 20.5,
+      "endSec": 20.82
+    },
+    {
+      "word": "chapters,",
+      "startSec": 20.82,
+      "endSec": 21.24
+    },
+    {
+      "word": "and",
+      "startSec": 21.78,
+      "endSec": 22.06
+    },
+    {
+      "word": "every",
+      "startSec": 22.06,
+      "endSec": 22.4
+    },
+    {
+      "word": "doorway",
+      "startSec": 22.4,
+      "endSec": 22.86
+    },
+    {
+      "word": "acts",
+      "startSec": 22.86,
+      "endSec": 23.64
+    },
+    {
+      "word": "like",
+      "startSec": 23.64,
+      "endSec": 24.08
+    },
+    {
+      "word": "a",
+      "startSec": 24.08,
+      "endSec": 24.22
+    },
+    {
+      "word": "\"save",
+      "startSec": 24.22,
+      "endSec": 24.7
+    },
+    {
+      "word": "and",
+      "startSec": 24.7,
+      "endSec": 25.24
+    },
+    {
+      "word": "close\"",
+      "startSec": 25.24,
+      "endSec": 25.68
+    },
+    {
+      "word": "button\u2014archiving",
+      "startSec": 25.68,
+      "endSec": 27.26
+    },
+    {
+      "word": "the",
+      "startSec": 27.26,
+      "endSec": 27.5
+    },
+    {
+      "word": "old",
+      "startSec": 27.5,
+      "endSec": 27.76
+    },
+    {
+      "word": "room",
+      "startSec": 27.76,
+      "endSec": 28.16
+    },
+    {
+      "word": "to",
+      "startSec": 28.16,
+      "endSec": 28.44
+    },
+    {
+      "word": "clear",
+      "startSec": 28.44,
+      "endSec": 28.74
+    },
+    {
+      "word": "mental",
+      "startSec": 28.74,
+      "endSec": 29.36
+    },
+    {
+      "word": "RAM",
+      "startSec": 29.36,
+      "endSec": 29.74
+    },
+    {
+      "word": "for",
+      "startSec": 29.74,
+      "endSec": 30.3
+    },
+    {
+      "word": "the",
+      "startSec": 30.3,
+      "endSec": 30.46
+    },
+    {
+      "word": "new",
+      "startSec": 30.46,
+      "endSec": 30.66
+    },
+    {
+      "word": "one.",
+      "startSec": 30.66,
+      "endSec": 30.96
+    },
+    {
+      "word": "That's",
+      "startSec": 31.46,
+      "endSec": 31.88
+    },
+    {
+      "word": "why",
+      "startSec": 31.88,
+      "endSec": 32.02
+    },
+    {
+      "word": "standing",
+      "startSec": 32.02,
+      "endSec": 32.56
+    },
+    {
+      "word": "there",
+      "startSec": 32.56,
+      "endSec": 33.08
+    },
+    {
+      "word": "staring",
+      "startSec": 34.2,
+      "endSec": 34.58
+    },
+    {
+      "word": "at",
+      "startSec": 34.58,
+      "endSec": 34.74
+    },
+    {
+      "word": "the",
+      "startSec": 34.74,
+      "endSec": 34.84
+    },
+    {
+      "word": "fridge",
+      "startSec": 34.84,
+      "endSec": 35.08
+    },
+    {
+      "word": "won't",
+      "startSec": 35.08,
+      "endSec": 35.74
+    },
+    {
+      "word": "help.",
+      "startSec": 35.74,
+      "endSec": 36.12
+    },
+    {
+      "word": "Want",
+      "startSec": 36.96,
+      "endSec": 37.22
+    },
+    {
+      "word": "the",
+      "startSec": 37.22,
+      "endSec": 37.44
+    },
+    {
+      "word": "memory",
+      "startSec": 37.44,
+      "endSec": 37.82
+    },
+    {
+      "word": "back",
+      "startSec": 37.82,
+      "endSec": 38.12
+    },
+    {
+      "word": "instantly?",
+      "startSec": 38.12,
+      "endSec": 38.72
+    },
+    {
+      "word": "Step",
+      "startSec": 39.44,
+      "endSec": 39.78
+    },
+    {
+      "word": "back",
+      "startSec": 39.78,
+      "endSec": 40.12
+    },
+    {
+      "word": "through",
+      "startSec": 40.12,
+      "endSec": 40.38
+    },
+    {
+      "word": "the",
+      "startSec": 40.38,
+      "endSec": 40.52
+    },
+    {
+      "word": "doorway\u2014or",
+      "startSec": 40.52,
+      "endSec": 41.76
+    },
+    {
+      "word": "just",
+      "startSec": 41.76,
+      "endSec": 41.98
+    },
+    {
+      "word": "picture",
+      "startSec": 41.98,
+      "endSec": 42.28
+    },
+    {
+      "word": "the",
+      "startSec": 42.28,
+      "endSec": 42.64
+    },
+    {
+      "word": "room",
+      "startSec": 42.64,
+      "endSec": 42.92
+    },
+    {
+      "word": "you",
+      "startSec": 42.92,
+      "endSec": 43.12
+    },
+    {
+      "word": "left\u2014and",
+      "startSec": 43.12,
+      "endSec": 44.32
+    },
+    {
+      "word": "your",
+      "startSec": 44.32,
+      "endSec": 44.72
+    },
+    {
+      "word": "brain",
+      "startSec": 44.72,
+      "endSec": 45.2
+    },
+    {
+      "word": "reopens",
+      "startSec": 45.2,
+      "endSec": 45.78
+    },
+    {
+      "word": "the",
+      "startSec": 45.78,
+      "endSec": 46.12
+    },
+    {
+      "word": "exact",
+      "startSec": 46.12,
+      "endSec": 46.3
+    },
+    {
+      "word": "file",
+      "startSec": 46.3,
+      "endSec": 46.86
+    },
+    {
+      "word": "it",
+      "startSec": 46.86,
+      "endSec": 47.22
+    },
+    {
+      "word": "just",
+      "startSec": 47.22,
+      "endSec": 47.62
+    },
+    {
+      "word": "closed.",
+      "startSec": 47.62,
+      "endSec": 48.32
+    }
+  ]
+}

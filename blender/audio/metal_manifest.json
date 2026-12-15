@@ -1,0 +1,686 @@
+{
+  "audioFile": "vo-metal.mp3",
+  "videoFile": "PlainSight_EP06_Clean3D.mp4",
+  "durationSec": 54.034,
+  "scenes": {
+    "scene1": {
+      "startSec": 0.25,
+      "endSec": 11.497
+    },
+    "scene2": {
+      "startSec": 11.897,
+      "endSec": 19.367
+    },
+    "scene3": {
+      "startSec": 19.767,
+      "endSec": 27.045
+    },
+    "scene4a": {
+      "startSec": 27.445,
+      "endSec": 32.684
+    },
+    "scene4b": {
+      "startSec": 33.034,
+      "endSec": 42.176
+    },
+    "scene5": {
+      "startSec": 42.576,
+      "endSec": 53.684
+    }
+  },
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1",
+      "text": "Touch a wooden table and a metal leg right now.",
+      "startSec": 0.25,
+      "endSec": 4.051
+    },
+    {
+      "id": "01b",
+      "scene": "scene1",
+      "text": "The metal feels freezing, the wood feels warm.",
+      "startSec": 4.351,
+      "endSec": 8.057
+    },
+    {
+      "id": "01c",
+      "scene": "scene1",
+      "text": "Yet they're the exact same temperature.",
+      "startSec": 8.357,
+      "endSec": 11.497
+    },
+    {
+      "id": "02a",
+      "scene": "scene2",
+      "text": "Put a thermometer on both, and it reads seventy degrees.",
+      "startSec": 11.897,
+      "endSec": 16.396
+    },
+    {
+      "id": "02b",
+      "scene": "scene2",
+      "text": "So why is your skin lying to you?",
+      "startSec": 16.696,
+      "endSec": 19.367
+    },
+    {
+      "id": "03a",
+      "scene": "scene3",
+      "text": "Because human skin can't actually feel temperature.",
+      "startSec": 19.767,
+      "endSec": 23.808
+    },
+    {
+      "id": "03b",
+      "scene": "scene3",
+      "text": "You only feel heat leaving your body.",
+      "startSec": 24.108,
+      "endSec": 27.045
+    },
+    {
+      "id": "04a",
+      "scene": "scene4a",
+      "text": "Wood is an insulator, it steals warmth from your skin very slowly.",
+      "startSec": 27.445,
+      "endSec": 32.684
+    },
+    {
+      "id": "04b_1",
+      "scene": "scene4b",
+      "text": "Metal is a conductor.",
+      "startSec": 33.034,
+      "endSec": 34.741
+    },
+    {
+      "id": "04b_2",
+      "scene": "scene4b",
+      "text": "Its electrons act like a thermal highway, ripping heat straight out of you in an instant.",
+      "startSec": 35.041,
+      "endSec": 42.176
+    },
+    {
+      "id": "05a",
+      "scene": "scene5",
+      "text": "Metal isn't colder than wood at all.",
+      "startSec": 42.576,
+      "endSec": 45.492
+    },
+    {
+      "id": "05b",
+      "scene": "scene5",
+      "text": "It's just a faster thief.",
+      "startSec": 45.792,
+      "endSec": 47.823
+    },
+    {
+      "id": "05c",
+      "scene": "scene5",
+      "text": "You've never actually felt cold, only the speed of heat escaping you.",
+      "startSec": 48.123,
+      "endSec": 53.684
+    }
+  ],
+  "words": [
+    {
+      "word": "Touch",
+      "start": 0.22,
+      "end": 0.46
+    },
+    {
+      "word": "a",
+      "start": 0.46,
+      "end": 0.66
+    },
+    {
+      "word": "wooden",
+      "start": 0.66,
+      "end": 0.86
+    },
+    {
+      "word": "table",
+      "start": 0.86,
+      "end": 1.34
+    },
+    {
+      "word": "and",
+      "start": 1.34,
+      "end": 1.94
+    },
+    {
+      "word": "a",
+      "start": 1.94,
+      "end": 2.04
+    },
+    {
+      "word": "metal",
+      "start": 2.04,
+      "end": 2.4
+    },
+    {
+      "word": "leg",
+      "start": 2.4,
+      "end": 2.78
+    },
+    {
+      "word": "right",
+      "start": 2.78,
+      "end": 3.36
+    },
+    {
+      "word": "now.",
+      "start": 3.36,
+      "end": 3.82
+    },
+    {
+      "word": "The",
+      "start": 4.44,
+      "end": 4.58
+    },
+    {
+      "word": "metal",
+      "start": 4.58,
+      "end": 4.86
+    },
+    {
+      "word": "feels",
+      "start": 4.86,
+      "end": 5.24
+    },
+    {
+      "word": "freezing,",
+      "start": 5.24,
+      "end": 5.66
+    },
+    {
+      "word": "the",
+      "start": 6.4,
+      "end": 6.6
+    },
+    {
+      "word": "wood",
+      "start": 6.6,
+      "end": 6.84
+    },
+    {
+      "word": "feels",
+      "start": 6.84,
+      "end": 7.26
+    },
+    {
+      "word": "warm,",
+      "start": 7.26,
+      "end": 7.7
+    },
+    {
+      "word": "yet",
+      "start": 8.24,
+      "end": 8.68
+    },
+    {
+      "word": "they're",
+      "start": 8.68,
+      "end": 9.2
+    },
+    {
+      "word": "the",
+      "start": 9.2,
+      "end": 9.34
+    },
+    {
+      "word": "exact",
+      "start": 9.34,
+      "end": 9.72
+    },
+    {
+      "word": "same",
+      "start": 9.72,
+      "end": 10.46
+    },
+    {
+      "word": "temperature.",
+      "start": 10.46,
+      "end": 11.0
+    },
+    {
+      "word": "Put",
+      "start": 11.7,
+      "end": 12.22
+    },
+    {
+      "word": "a",
+      "start": 12.22,
+      "end": 12.32
+    },
+    {
+      "word": "thermometer",
+      "start": 12.32,
+      "end": 12.9
+    },
+    {
+      "word": "on",
+      "start": 12.9,
+      "end": 13.32
+    },
+    {
+      "word": "both",
+      "start": 13.32,
+      "end": 13.64
+    },
+    {
+      "word": "and",
+      "start": 13.64,
+      "end": 14.48
+    },
+    {
+      "word": "it",
+      "start": 14.48,
+      "end": 14.62
+    },
+    {
+      "word": "reads",
+      "start": 14.62,
+      "end": 14.84
+    },
+    {
+      "word": "70",
+      "start": 14.84,
+      "end": 15.46
+    },
+    {
+      "word": "degrees.",
+      "start": 15.46,
+      "end": 15.88
+    },
+    {
+      "word": "So",
+      "start": 16.62,
+      "end": 16.86
+    },
+    {
+      "word": "why",
+      "start": 16.86,
+      "end": 17.32
+    },
+    {
+      "word": "is",
+      "start": 17.32,
+      "end": 17.62
+    },
+    {
+      "word": "your",
+      "start": 17.62,
+      "end": 17.76
+    },
+    {
+      "word": "skin",
+      "start": 17.76,
+      "end": 18.2
+    },
+    {
+      "word": "lying",
+      "start": 18.2,
+      "end": 18.54
+    },
+    {
+      "word": "to",
+      "start": 18.54,
+      "end": 18.86
+    },
+    {
+      "word": "you?",
+      "start": 18.86,
+      "end": 19.1
+    },
+    {
+      "word": "Because",
+      "start": 19.66,
+      "end": 20.12
+    },
+    {
+      "word": "human",
+      "start": 20.12,
+      "end": 20.46
+    },
+    {
+      "word": "skin",
+      "start": 20.46,
+      "end": 21.0
+    },
+    {
+      "word": "can't",
+      "start": 21.0,
+      "end": 21.8
+    },
+    {
+      "word": "actually",
+      "start": 21.8,
+      "end": 22.34
+    },
+    {
+      "word": "feel",
+      "start": 22.34,
+      "end": 22.9
+    },
+    {
+      "word": "temperature.",
+      "start": 22.9,
+      "end": 23.32
+    },
+    {
+      "word": "You",
+      "start": 24.04,
+      "end": 24.56
+    },
+    {
+      "word": "only",
+      "start": 24.56,
+      "end": 24.74
+    },
+    {
+      "word": "feel",
+      "start": 24.74,
+      "end": 25.2
+    },
+    {
+      "word": "heat",
+      "start": 25.2,
+      "end": 25.56
+    },
+    {
+      "word": "leaving",
+      "start": 25.56,
+      "end": 26.12
+    },
+    {
+      "word": "your",
+      "start": 26.12,
+      "end": 26.44
+    },
+    {
+      "word": "body.",
+      "start": 26.44,
+      "end": 26.84
+    },
+    {
+      "word": "Wood",
+      "start": 26.84,
+      "end": 27.96
+    },
+    {
+      "word": "is",
+      "start": 27.96,
+      "end": 28.14
+    },
+    {
+      "word": "an",
+      "start": 28.14,
+      "end": 28.26
+    },
+    {
+      "word": "insulator.",
+      "start": 28.26,
+      "end": 28.88
+    },
+    {
+      "word": "It",
+      "start": 29.7,
+      "end": 29.74
+    },
+    {
+      "word": "steals",
+      "start": 29.74,
+      "end": 29.98
+    },
+    {
+      "word": "warmth",
+      "start": 29.98,
+      "end": 30.48
+    },
+    {
+      "word": "from",
+      "start": 30.48,
+      "end": 30.78
+    },
+    {
+      "word": "your",
+      "start": 30.78,
+      "end": 30.9
+    },
+    {
+      "word": "skin",
+      "start": 30.9,
+      "end": 31.3
+    },
+    {
+      "word": "very",
+      "start": 31.3,
+      "end": 31.76
+    },
+    {
+      "word": "slowly.",
+      "start": 31.76,
+      "end": 32.28
+    },
+    {
+      "word": "Metal",
+      "start": 33.02,
+      "end": 33.44
+    },
+    {
+      "word": "is",
+      "start": 33.44,
+      "end": 33.76
+    },
+    {
+      "word": "a",
+      "start": 33.76,
+      "end": 33.88
+    },
+    {
+      "word": "conductor.",
+      "start": 33.88,
+      "end": 34.22
+    },
+    {
+      "word": "Its",
+      "start": 35.18,
+      "end": 35.22
+    },
+    {
+      "word": "electrons",
+      "start": 35.22,
+      "end": 35.5
+    },
+    {
+      "word": "act",
+      "start": 35.5,
+      "end": 36.08
+    },
+    {
+      "word": "like",
+      "start": 36.08,
+      "end": 36.34
+    },
+    {
+      "word": "a",
+      "start": 36.34,
+      "end": 36.44
+    },
+    {
+      "word": "thermal",
+      "start": 36.44,
+      "end": 36.76
+    },
+    {
+      "word": "highway,",
+      "start": 36.76,
+      "end": 37.22
+    },
+    {
+      "word": "ripping",
+      "start": 37.88,
+      "end": 38.26
+    },
+    {
+      "word": "heat.",
+      "start": 38.26,
+      "end": 38.66
+    },
+    {
+      "word": "Straight",
+      "start": 39.76,
+      "end": 39.88
+    },
+    {
+      "word": "out",
+      "start": 39.88,
+      "end": 40.34
+    },
+    {
+      "word": "of",
+      "start": 40.34,
+      "end": 40.46
+    },
+    {
+      "word": "you",
+      "start": 40.46,
+      "end": 40.7
+    },
+    {
+      "word": "in",
+      "start": 40.7,
+      "end": 41.06
+    },
+    {
+      "word": "an",
+      "start": 41.06,
+      "end": 41.18
+    },
+    {
+      "word": "instant.",
+      "start": 41.18,
+      "end": 41.68
+    },
+    {
+      "word": "Metal",
+      "start": 42.66,
+      "end": 42.98
+    },
+    {
+      "word": "isn't",
+      "start": 42.98,
+      "end": 43.7
+    },
+    {
+      "word": "colder",
+      "start": 43.7,
+      "end": 43.92
+    },
+    {
+      "word": "than",
+      "start": 43.92,
+      "end": 44.28
+    },
+    {
+      "word": "wood",
+      "start": 44.28,
+      "end": 44.6
+    },
+    {
+      "word": "at",
+      "start": 44.6,
+      "end": 44.9
+    },
+    {
+      "word": "all.",
+      "start": 44.9,
+      "end": 45.2
+    },
+    {
+      "word": "It's",
+      "start": 45.78,
+      "end": 46.06
+    },
+    {
+      "word": "just",
+      "start": 46.06,
+      "end": 46.2
+    },
+    {
+      "word": "a",
+      "start": 46.2,
+      "end": 46.42
+    },
+    {
+      "word": "faster",
+      "start": 46.42,
+      "end": 46.82
+    },
+    {
+      "word": "thief.",
+      "start": 46.82,
+      "end": 47.4
+    },
+    {
+      "word": "You've",
+      "start": 48.26,
+      "end": 48.5
+    },
+    {
+      "word": "never",
+      "start": 48.5,
+      "end": 48.9
+    },
+    {
+      "word": "actually",
+      "start": 48.9,
+      "end": 49.38
+    },
+    {
+      "word": "felt",
+      "start": 49.38,
+      "end": 49.82
+    },
+    {
+      "word": "cold.",
+      "start": 49.82,
+      "end": 50.22
+    },
+    {
+      "word": "Only",
+      "start": 51.02,
+      "end": 51.26
+    },
+    {
+      "word": "the",
+      "start": 51.26,
+      "end": 51.44
+    },
+    {
+      "word": "speed",
+      "start": 51.44,
+      "end": 51.78
+    },
+    {
+      "word": "of",
+      "start": 51.78,
+      "end": 52.04
+    },
+    {
+      "word": "heat",
+      "start": 52.04,
+      "end": 52.38
+    },
+    {
+      "word": "escaping",
+      "start": 52.38,
+      "end": 52.9
+    },
+    {
+      "word": "you.",
+      "start": 52.9,
+      "end": 53.44
+    }
+  ]
+}

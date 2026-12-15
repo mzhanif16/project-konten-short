@@ -1,0 +1,61 @@
+[Script Info]
+Title: PlainSight EP04 Gravity
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapPeach,Helvetica Neue,66,&H0035383D,&H000000FF,&H00E0EAF5,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,80,80,430,1
+Style: CapNavy,Helvetica Neue,66,&H00F5F8FA,&H000000FF,&H002B130B,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,80,80,430,1
+Style: TitlePeach,Helvetica Neue,56,&H0035383D,&H000000FF,&H00E0EAF5,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,90,90,190,1
+Style: OutroNavy,Georgia,78,&H00F5F8FA,&H000000FF,&H002B130B,&H00000000,-1,1,0,0,100,100,1,0,1,2,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:04.35,TitlePeach,,0,0,0,,{\fad(180,200)}Gravity Isn't Actually {\c&H336AE8&\i1}Pulling{\i0\c&H35383D&} You Down
+Dialogue: 1,0:00:48.00,0:00:50.00,OutroNavy,,0,0,0,,{\fad(300,300)}Plain{\c&H336AE8&}Sight
+Dialogue: 0,0:00:00.00,0:00:01.00,CapPeach,,0,0,0,,{\c&H336AE8&}Drop{\c&H35383D&} your {\c&H336AE8&}phone{\c&H35383D&}
+Dialogue: 0,0:00:01.00,0:00:02.12,CapPeach,,0,0,0,,right now. {\c&H336AE8&}Gravity{\c&H35383D&}
+Dialogue: 0,0:00:02.12,0:00:03.12,CapPeach,,0,0,0,,isn't actually a
+Dialogue: 0,0:00:03.12,0:00:03.98,CapPeach,,0,0,0,,{\c&H336AE8&}force{\c&H35383D&} {\c&H336AE8&}pulling{\c&H35383D&} anything.
+Dialogue: 0,0:00:04.74,0:00:05.80,CapPeach,,0,0,0,,For {\c&H336AE8&}centuries,{\c&H35383D&} we
+Dialogue: 0,0:00:05.80,0:00:06.68,CapPeach,,0,0,0,,pictured {\c&H336AE8&}gravity{\c&H35383D&} like
+Dialogue: 0,0:00:06.68,0:00:07.48,CapPeach,,0,0,0,,an {\c&H336AE8&}invisible{\c&H35383D&} {\c&H336AE8&}rope.{\c&H35383D&}
+Dialogue: 0,0:00:08.08,0:00:08.60,CapPeach,,0,0,0,,The earth grabbing
+Dialogue: 0,0:00:08.60,0:00:09.52,CapPeach,,0,0,0,,objects and yanking
+Dialogue: 0,0:00:09.52,0:00:10.66,CapPeach,,0,0,0,,them down. It
+Dialogue: 0,0:00:10.66,0:00:11.56,CapPeach,,0,0,0,,makes total sense,
+Dialogue: 0,0:00:11.74,0:00:12.72,CapPeach,,0,0,0,,until {\c&H336AE8&}Einstein{\c&H35383D&} {\c&H336AE8&}shattered{\c&H35383D&}
+Dialogue: 0,0:00:12.72,0:00:13.48,CapPeach,,0,0,0,,it. He realized
+Dialogue: 0,0:00:13.48,0:00:14.68,CapNavy,,0,0,0,,space isn't empty.
+Dialogue: 0,0:00:15.02,0:00:15.50,CapNavy,,0,0,0,,It's a {\c&H336AE8&}flexible{\c&HF5F8FA&}
+Dialogue: 0,0:00:15.50,0:00:17.22,CapNavy,,0,0,0,,{\c&H336AE8&}fabric.{\c&HF5F8FA&} Massive objects
+Dialogue: 0,0:00:17.22,0:00:18.04,CapNavy,,0,0,0,,like earth {\c&H336AE8&}bend{\c&HF5F8FA&}
+Dialogue: 0,0:00:18.04,0:00:18.98,CapNavy,,0,0,0,,that {\c&H336AE8&}fabric{\c&HF5F8FA&} inward.
+Dialogue: 0,0:00:19.52,0:00:20.00,CapNavy,,0,0,0,,So when you
+Dialogue: 0,0:00:20.00,0:00:21.14,CapNavy,,0,0,0,,{\c&H336AE8&}drop{\c&HF5F8FA&} something, nothing
+Dialogue: 0,0:00:21.14,0:00:21.88,CapNavy,,0,0,0,,is {\c&H336AE8&}pulling{\c&HF5F8FA&} it.
+Dialogue: 0,0:00:22.06,0:00:22.58,CapNavy,,0,0,0,,It is simply
+Dialogue: 0,0:00:22.58,0:00:23.54,CapNavy,,0,0,0,,{\c&H336AE8&}sliding{\c&HF5F8FA&} along curved
+Dialogue: 0,0:00:23.54,0:00:25.48,CapNavy,,0,0,0,,space. Time. Wait.
+Dialogue: 0,0:00:25.82,0:00:26.62,CapNavy,,0,0,0,,If falling is
+Dialogue: 0,0:00:26.62,0:00:27.78,CapNavy,,0,0,0,,natural, why do
+Dialogue: 0,0:00:27.78,0:00:28.42,CapNavy,,0,0,0,,you feel {\c&H336AE8&}heavy?{\c&HF5F8FA&}
+Dialogue: 0,0:00:28.42,0:00:29.78,CapNavy,,0,0,0,,Because the {\c&H336AE8&}ground{\c&HF5F8FA&}
+Dialogue: 0,0:00:29.78,0:00:30.68,CapNavy,,0,0,0,,is getting in
+Dialogue: 0,0:00:30.68,0:00:31.88,CapNavy,,0,0,0,,your way. Earth's
+Dialogue: 0,0:00:31.88,0:00:32.76,CapNavy,,0,0,0,,surface is constantly
+Dialogue: 0,0:00:32.76,0:00:34.10,CapNavy,,0,0,0,,{\c&H336AE8&}accelerating{\c&HF5F8FA&} {\c&H336AE8&}upward{\c&HF5F8FA&} into
+Dialogue: 0,0:00:34.10,0:00:35.16,CapNavy,,0,0,0,,your {\c&H336AE8&}feet,{\c&HF5F8FA&} {\c&H336AE8&}pushing{\c&HF5F8FA&}
+Dialogue: 0,0:00:35.16,0:00:35.66,CapNavy,,0,0,0,,you off your
+Dialogue: 0,0:00:35.66,0:00:36.60,CapNavy,,0,0,0,,natural path through
+Dialogue: 0,0:00:36.60,0:00:38.40,CapNavy,,0,0,0,,space. Time. Right
+Dialogue: 0,0:00:38.40,0:00:40.06,CapNavy,,0,0,0,,now, {\c&H336AE8&}gravity{\c&HF5F8FA&} isn't
+Dialogue: 0,0:00:40.06,0:00:40.64,CapNavy,,0,0,0,,holding you in
+Dialogue: 0,0:00:40.64,0:00:41.66,CapNavy,,0,0,0,,your {\c&H336AE8&}chair.{\c&HF5F8FA&} The
+Dialogue: 0,0:00:41.66,0:00:42.54,CapNavy,,0,0,0,,{\c&H336AE8&}chair{\c&HF5F8FA&} is literally
+Dialogue: 0,0:00:42.54,0:00:43.54,CapNavy,,0,0,0,,{\c&H336AE8&}pushing{\c&HF5F8FA&} you {\c&H336AE8&}upward{\c&HF5F8FA&}
+Dialogue: 0,0:00:43.54,0:00:44.72,CapNavy,,0,0,0,,through the {\c&H336AE8&}universe.{\c&HF5F8FA&}
+Dialogue: 0,0:00:45.24,0:00:46.72,CapNavy,,0,0,0,,Every single {\c&H336AE8&}second.{\c&HF5F8FA&}
