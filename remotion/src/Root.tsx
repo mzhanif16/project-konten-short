@@ -20,6 +20,9 @@ import { Day14Short } from "./Shorts/Day14Short";
 import { ScrollTiredShort } from "./Shorts/ScrollTiredShort";
 import { SleepParadoxShort } from "./Shorts/SleepParadoxShort";
 import { DoorwayEffectShort } from "./Shorts/DoorwayEffectShort";
+import { SidewalkDanceShort } from "./Shorts/SidewalkDanceShort";
+import { ForgetNamesShort } from "./Shorts/ForgetNamesShort";
+import { DisciplineReplicaShort } from "./Shorts/DisciplineReplicaShort";
 import narrationManifest from "./Shorts/data/narrationManifest.json";
 import stardustManifest from "./Shorts/data/stardustManifest.json";
 import sunPastManifest from "./Shorts/data/sunPastManifest.json";
@@ -34,6 +37,8 @@ import day14Manifest from "./Shorts/data/day14Manifest.json";
 import scrollManifest from "./Shorts/data/scrollManifest.json";
 import sleepManifest from "./Shorts/data/sleepManifest.json";
 import doorwayManifest from "./Shorts/data/doorwayManifest.json";
+import sidewalkManifest from "./Shorts/data/sidewalkManifest.json";
+import nameManifest from "./Shorts/data/nameManifest.json";
 
 const SHORTS_FPS = 60;
 const SHORTS_DURATION_FRAMES = Math.ceil(
@@ -68,6 +73,10 @@ const SLEEP_DURATION_FRAMES =
   Math.ceil(sleepManifest.durationSec * SHORTS_FPS) + 12;
 const DOORWAY_DURATION_FRAMES =
   Math.ceil(doorwayManifest.durationSec * SHORTS_FPS) + 12;
+const SIDEWALK_DURATION_FRAMES =
+  Math.ceil(sidewalkManifest.durationSec * SHORTS_FPS) + 12;
+const NAME_DURATION_FRAMES =
+  Math.ceil(nameManifest.durationSec * SHORTS_FPS) + 12;
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -112,6 +121,30 @@ export const RemotionRoot: React.FC = () => {
           component={DoorwayEffectShort}
           durationInFrames={DOORWAY_DURATION_FRAMES}
           fps={60}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SidewalkDanceShort"
+          component={SidewalkDanceShort}
+          durationInFrames={SIDEWALK_DURATION_FRAMES}
+          fps={60}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="ForgetNamesShort"
+          component={ForgetNamesShort}
+          durationInFrames={NAME_DURATION_FRAMES}
+          fps={60}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="DisciplineReplicaShort"
+          component={DisciplineReplicaShort}
+          durationInFrames={1107}
+          fps={30}
           width={1080}
           height={1920}
         />

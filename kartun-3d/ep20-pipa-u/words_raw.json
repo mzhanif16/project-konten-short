@@ -1,0 +1,997 @@
+[
+  {
+    "word": "Imagine",
+    "start": 0.0,
+    "end": 0.66
+  },
+  {
+    "word": "installing",
+    "start": 0.66,
+    "end": 1.04
+  },
+  {
+    "word": "a",
+    "start": 1.04,
+    "end": 1.42
+  },
+  {
+    "word": "brand.",
+    "start": 1.42,
+    "end": 1.76
+  },
+  {
+    "word": "New",
+    "start": 2.54,
+    "end": 2.86
+  },
+  {
+    "word": "sink",
+    "start": 2.86,
+    "end": 3.18
+  },
+  {
+    "word": "with",
+    "start": 3.18,
+    "end": 3.46
+  },
+  {
+    "word": "a",
+    "start": 3.46,
+    "end": 3.58
+  },
+  {
+    "word": "straight",
+    "start": 3.58,
+    "end": 3.92
+  },
+  {
+    "word": "pipe",
+    "start": 3.92,
+    "end": 4.28
+  },
+  {
+    "word": "straight",
+    "start": 4.28,
+    "end": 4.88
+  },
+  {
+    "word": "into",
+    "start": 4.88,
+    "end": 5.44
+  },
+  {
+    "word": "the",
+    "start": 5.44,
+    "end": 5.6
+  },
+  {
+    "word": "sewer,",
+    "start": 5.6,
+    "end": 5.86
+  },
+  {
+    "word": "and",
+    "start": 6.42,
+    "end": 6.54
+  },
+  {
+    "word": "five",
+    "start": 6.54,
+    "end": 6.96
+  },
+  {
+    "word": "minutes",
+    "start": 6.96,
+    "end": 7.28
+  },
+  {
+    "word": "later",
+    "start": 7.28,
+    "end": 7.7
+  },
+  {
+    "word": "your",
+    "start": 7.7,
+    "end": 8.02
+  },
+  {
+    "word": "whole",
+    "start": 8.02,
+    "end": 8.32
+  },
+  {
+    "word": "house",
+    "start": 8.32,
+    "end": 8.8
+  },
+  {
+    "word": "smells",
+    "start": 8.8,
+    "end": 9.32
+  },
+  {
+    "word": "like",
+    "start": 9.32,
+    "end": 9.86
+  },
+  {
+    "word": "a",
+    "start": 9.86,
+    "end": 9.98
+  },
+  {
+    "word": "swamp.",
+    "start": 9.98,
+    "end": 10.28
+  },
+  {
+    "word": "Because",
+    "start": 10.92,
+    "end": 11.14
+  },
+  {
+    "word": "toxic",
+    "start": 11.14,
+    "end": 11.52
+  },
+  {
+    "word": "sewer",
+    "start": 11.52,
+    "end": 12.18
+  },
+  {
+    "word": "gas",
+    "start": 12.18,
+    "end": 12.56
+  },
+  {
+    "word": "rises",
+    "start": 12.56,
+    "end": 13.28
+  },
+  {
+    "word": "freely",
+    "start": 13.28,
+    "end": 13.7
+  },
+  {
+    "word": "right",
+    "start": 13.7,
+    "end": 14.32
+  },
+  {
+    "word": "up",
+    "start": 14.32,
+    "end": 14.54
+  },
+  {
+    "word": "that",
+    "start": 14.54,
+    "end": 14.74
+  },
+  {
+    "word": "straight",
+    "start": 14.74,
+    "end": 15.1
+  },
+  {
+    "word": "pipe.",
+    "start": 15.1,
+    "end": 15.46
+  },
+  {
+    "word": "So",
+    "start": 15.92,
+    "end": 16.18
+  },
+  {
+    "word": "you",
+    "start": 16.18,
+    "end": 16.5
+  },
+  {
+    "word": "cut",
+    "start": 16.5,
+    "end": 16.7
+  },
+  {
+    "word": "the",
+    "start": 16.7,
+    "end": 16.84
+  },
+  {
+    "word": "pipe",
+    "start": 16.84,
+    "end": 17.08
+  },
+  {
+    "word": "and",
+    "start": 17.08,
+    "end": 17.34
+  },
+  {
+    "word": "bend",
+    "start": 17.34,
+    "end": 17.6
+  },
+  {
+    "word": "it",
+    "start": 17.6,
+    "end": 17.82
+  },
+  {
+    "word": "into",
+    "start": 17.82,
+    "end": 18.18
+  },
+  {
+    "word": "a",
+    "start": 18.18,
+    "end": 18.36
+  },
+  {
+    "word": "u",
+    "start": 18.36,
+    "end": 18.66
+  },
+  {
+    "word": "-shape,",
+    "start": 18.66,
+    "end": 19.06
+  },
+  {
+    "word": "five",
+    "start": 19.06,
+    "end": 19.96
+  },
+  {
+    "word": "centimeters",
+    "start": 19.96,
+    "end": 20.36
+  },
+  {
+    "word": "deep",
+    "start": 20.36,
+    "end": 21.18
+  },
+  {
+    "word": "under",
+    "start": 21.18,
+    "end": 21.46
+  },
+  {
+    "word": "the",
+    "start": 21.46,
+    "end": 21.7
+  },
+  {
+    "word": "sink.",
+    "start": 21.7,
+    "end": 21.96
+  },
+  {
+    "word": "This",
+    "start": 22.34,
+    "end": 22.56
+  },
+  {
+    "word": "is",
+    "start": 22.56,
+    "end": 22.68
+  },
+  {
+    "word": "called",
+    "start": 22.68,
+    "end": 22.96
+  },
+  {
+    "word": "a",
+    "start": 22.96,
+    "end": 23.1
+  },
+  {
+    "word": "P",
+    "start": 23.1,
+    "end": 23.38
+  },
+  {
+    "word": "-trap,",
+    "start": 23.38,
+    "end": 23.82
+  },
+  {
+    "word": "but",
+    "start": 24.26,
+    "end": 24.52
+  },
+  {
+    "word": "an",
+    "start": 24.52,
+    "end": 24.64
+  },
+  {
+    "word": "empty",
+    "start": 24.64,
+    "end": 25.18
+  },
+  {
+    "word": "bent",
+    "start": 25.18,
+    "end": 25.56
+  },
+  {
+    "word": "pipe",
+    "start": 25.56,
+    "end": 25.98
+  },
+  {
+    "word": "still",
+    "start": 25.98,
+    "end": 26.4
+  },
+  {
+    "word": "lets",
+    "start": 26.4,
+    "end": 26.76
+  },
+  {
+    "word": "foul",
+    "start": 26.76,
+    "end": 27.08
+  },
+  {
+    "word": "gas",
+    "start": 27.08,
+    "end": 27.42
+  },
+  {
+    "word": "sneak",
+    "start": 27.42,
+    "end": 27.96
+  },
+  {
+    "word": "right",
+    "start": 27.96,
+    "end": 28.42
+  },
+  {
+    "word": "through.",
+    "start": 28.42,
+    "end": 28.76
+  },
+  {
+    "word": "So",
+    "start": 28.76,
+    "end": 29.4
+  },
+  {
+    "word": "you",
+    "start": 29.4,
+    "end": 29.68
+  },
+  {
+    "word": "turn",
+    "start": 29.68,
+    "end": 30.08
+  },
+  {
+    "word": "on",
+    "start": 30.08,
+    "end": 30.38
+  },
+  {
+    "word": "the",
+    "start": 30.38,
+    "end": 30.54
+  },
+  {
+    "word": "tap",
+    "start": 30.54,
+    "end": 30.8
+  },
+  {
+    "word": "and",
+    "start": 30.8,
+    "end": 31.06
+  },
+  {
+    "word": "pour",
+    "start": 31.06,
+    "end": 31.36
+  },
+  {
+    "word": "half",
+    "start": 31.36,
+    "end": 31.74
+  },
+  {
+    "word": "a",
+    "start": 31.74,
+    "end": 31.9
+  },
+  {
+    "word": "liter",
+    "start": 31.9,
+    "end": 32.2
+  },
+  {
+    "word": "of",
+    "start": 32.2,
+    "end": 32.4
+  },
+  {
+    "word": "clean",
+    "start": 32.4,
+    "end": 32.66
+  },
+  {
+    "word": "water",
+    "start": 32.66,
+    "end": 33.14
+  },
+  {
+    "word": "until",
+    "start": 33.55,
+    "end": 33.86
+  },
+  {
+    "word": "it",
+    "start": 33.86,
+    "end": 34.28
+  },
+  {
+    "word": "fills",
+    "start": 34.28,
+    "end": 34.54
+  },
+  {
+    "word": "the",
+    "start": 34.54,
+    "end": 34.88
+  },
+  {
+    "word": "bottom",
+    "start": 34.88,
+    "end": 35.28
+  },
+  {
+    "word": "curve.",
+    "start": 35.28,
+    "end": 35.64
+  },
+  {
+    "word": "This",
+    "start": 36.3,
+    "end": 36.52
+  },
+  {
+    "word": "is",
+    "start": 36.52,
+    "end": 36.66
+  },
+  {
+    "word": "called",
+    "start": 36.66,
+    "end": 36.94
+  },
+  {
+    "word": "a",
+    "start": 36.94,
+    "end": 37.12
+  },
+  {
+    "word": "water",
+    "start": 37.12,
+    "end": 37.42
+  },
+  {
+    "word": "seal,",
+    "start": 37.42,
+    "end": 37.96
+  },
+  {
+    "word": "but",
+    "start": 38.4,
+    "end": 38.76
+  },
+  {
+    "word": "when",
+    "start": 38.76,
+    "end": 38.98
+  },
+  {
+    "word": "you",
+    "start": 38.98,
+    "end": 39.18
+  },
+  {
+    "word": "dump",
+    "start": 39.18,
+    "end": 39.52
+  },
+  {
+    "word": "20",
+    "start": 39.52,
+    "end": 40.04
+  },
+  {
+    "word": "liters",
+    "start": 40.04,
+    "end": 40.64
+  },
+  {
+    "word": "of",
+    "start": 40.64,
+    "end": 40.78
+  },
+  {
+    "word": "water",
+    "start": 40.78,
+    "end": 41.2
+  },
+  {
+    "word": "at",
+    "start": 41.2,
+    "end": 41.42
+  },
+  {
+    "word": "once,",
+    "start": 41.42,
+    "end": 41.7
+  },
+  {
+    "word": "the",
+    "start": 42.3,
+    "end": 42.42
+  },
+  {
+    "word": "heavy",
+    "start": 42.42,
+    "end": 42.7
+  },
+  {
+    "word": "suction",
+    "start": 42.7,
+    "end": 43.24
+  },
+  {
+    "word": "actually",
+    "start": 43.24,
+    "end": 43.9
+  },
+  {
+    "word": "siphons",
+    "start": 43.9,
+    "end": 44.58
+  },
+  {
+    "word": "the",
+    "start": 44.58,
+    "end": 44.74
+  },
+  {
+    "word": "curve",
+    "start": 44.74,
+    "end": 45.1
+  },
+  {
+    "word": "completely",
+    "start": 45.1,
+    "end": 45.72
+  },
+  {
+    "word": "dry.",
+    "start": 45.72,
+    "end": 46.28
+  },
+  {
+    "word": "So",
+    "start": 46.76,
+    "end": 47.0
+  },
+  {
+    "word": "you",
+    "start": 47.0,
+    "end": 47.32
+  },
+  {
+    "word": "add",
+    "start": 47.32,
+    "end": 47.7
+  },
+  {
+    "word": "a",
+    "start": 47.7,
+    "end": 47.86
+  },
+  {
+    "word": "two",
+    "start": 47.86,
+    "end": 48.26
+  },
+  {
+    "word": "meter",
+    "start": 48.26,
+    "end": 49.14
+  },
+  {
+    "word": "vertical",
+    "start": 49.14,
+    "end": 49.46
+  },
+  {
+    "word": "air",
+    "start": 49.46,
+    "end": 50.02
+  },
+  {
+    "word": "pipe",
+    "start": 50.02,
+    "end": 50.32
+  },
+  {
+    "word": "up",
+    "start": 50.32,
+    "end": 50.58
+  },
+  {
+    "word": "toward",
+    "start": 50.58,
+    "end": 50.82
+  },
+  {
+    "word": "the",
+    "start": 50.82,
+    "end": 51.04
+  },
+  {
+    "word": "roof",
+    "start": 51.04,
+    "end": 51.32
+  },
+  {
+    "word": "to",
+    "start": 51.32,
+    "end": 51.72
+  },
+  {
+    "word": "balance",
+    "start": 51.72,
+    "end": 52.0
+  },
+  {
+    "word": "the",
+    "start": 52.0,
+    "end": 52.36
+  },
+  {
+    "word": "pressure.",
+    "start": 52.36,
+    "end": 52.62
+  },
+  {
+    "word": "This",
+    "start": 53.16,
+    "end": 53.42
+  },
+  {
+    "word": "is",
+    "start": 53.42,
+    "end": 53.6
+  },
+  {
+    "word": "called",
+    "start": 53.6,
+    "end": 54.0
+  },
+  {
+    "word": "a",
+    "start": 54.0,
+    "end": 54.24
+  },
+  {
+    "word": "vent",
+    "start": 54.24,
+    "end": 54.54
+  },
+  {
+    "word": "pipe.",
+    "start": 54.54,
+    "end": 54.94
+  },
+  {
+    "word": "Then",
+    "start": 54.94,
+    "end": 55.62
+  },
+  {
+    "word": "you",
+    "start": 55.62,
+    "end": 56.16
+  },
+  {
+    "word": "leave",
+    "start": 56.16,
+    "end": 56.4
+  },
+  {
+    "word": "your",
+    "start": 56.4,
+    "end": 56.66
+  },
+  {
+    "word": "house",
+    "start": 56.66,
+    "end": 57.02
+  },
+  {
+    "word": "empty",
+    "start": 57.02,
+    "end": 57.5
+  },
+  {
+    "word": "for",
+    "start": 57.5,
+    "end": 57.88
+  },
+  {
+    "word": "three",
+    "start": 57.88,
+    "end": 58.16
+  },
+  {
+    "word": "weeks",
+    "start": 58.16,
+    "end": 58.58
+  },
+  {
+    "word": "of",
+    "start": 58.58,
+    "end": 58.8
+  },
+  {
+    "word": "scorching",
+    "start": 58.8,
+    "end": 59.36
+  },
+  {
+    "word": "heat,",
+    "start": 59.36,
+    "end": 59.72
+  },
+  {
+    "word": "nearly",
+    "start": 60.2,
+    "end": 60.58
+  },
+  {
+    "word": "drying",
+    "start": 60.58,
+    "end": 61.06
+  },
+  {
+    "word": "the",
+    "start": 61.06,
+    "end": 61.3
+  },
+  {
+    "word": "curve",
+    "start": 61.3,
+    "end": 61.54
+  },
+  {
+    "word": "out,",
+    "start": 61.54,
+    "end": 61.82
+  },
+  {
+    "word": "yet",
+    "start": 62.22,
+    "end": 62.54
+  },
+  {
+    "word": "that",
+    "start": 62.54,
+    "end": 62.86
+  },
+  {
+    "word": "five.",
+    "start": 62.86,
+    "end": 63.38
+  },
+  {
+    "word": "Centimeter",
+    "start": 64.1,
+    "end": 64.68
+  },
+  {
+    "word": "water",
+    "start": 64.68,
+    "end": 65.12
+  },
+  {
+    "word": "seal",
+    "start": 65.12,
+    "end": 65.58
+  },
+  {
+    "word": "still",
+    "start": 65.58,
+    "end": 65.98
+  },
+  {
+    "word": "blocks",
+    "start": 65.98,
+    "end": 66.3
+  },
+  {
+    "word": "100",
+    "start": 66.3,
+    "end": 66.88
+  },
+  {
+    "word": "%",
+    "start": 66.88,
+    "end": 67.62
+  },
+  {
+    "word": "of",
+    "start": 67.62,
+    "end": 67.92
+  },
+  {
+    "word": "the",
+    "start": 67.92,
+    "end": 68.02
+  },
+  {
+    "word": "smell.",
+    "start": 68.02,
+    "end": 68.32
+  },
+  {
+    "word": "Congrats,",
+    "start": 68.92,
+    "end": 69.24
+  },
+  {
+    "word": "you",
+    "start": 69.82,
+    "end": 70.12
+  },
+  {
+    "word": "just",
+    "start": 70.12,
+    "end": 70.34
+  },
+  {
+    "word": "built",
+    "start": 70.34,
+    "end": 70.66
+  },
+  {
+    "word": "an",
+    "start": 70.66,
+    "end": 70.88
+  },
+  {
+    "word": "odor",
+    "start": 70.88,
+    "end": 71.12
+  },
+  {
+    "word": "proof",
+    "start": 71.12,
+    "end": 71.52
+  },
+  {
+    "word": "sink.",
+    "start": 71.52,
+    "end": 71.92
+  },
+  {
+    "word": "Sometimes",
+    "start": 72.34,
+    "end": 72.7
+  },
+  {
+    "word": "a",
+    "start": 72.7,
+    "end": 73.02
+  },
+  {
+    "word": "detour",
+    "start": 73.02,
+    "end": 73.62
+  },
+  {
+    "word": "isn't",
+    "start": 73.62,
+    "end": 74.2
+  },
+  {
+    "word": "slowing",
+    "start": 74.2,
+    "end": 74.56
+  },
+  {
+    "word": "you",
+    "start": 74.56,
+    "end": 74.96
+  },
+  {
+    "word": "down.",
+    "start": 74.96,
+    "end": 75.3
+  },
+  {
+    "word": "It's",
+    "start": 75.92,
+    "end": 76.12
+  },
+  {
+    "word": "protecting",
+    "start": 76.12,
+    "end": 76.54
+  },
+  {
+    "word": "you",
+    "start": 76.54,
+    "end": 77.04
+  },
+  {
+    "word": "from",
+    "start": 77.04,
+    "end": 77.26
+  },
+  {
+    "word": "the",
+    "start": 77.26,
+    "end": 77.42
+  },
+  {
+    "word": "mess",
+    "start": 77.42,
+    "end": 77.62
+  },
+  {
+    "word": "behind.",
+    "start": 77.62,
+    "end": 77.94
+  },
+  {
+    "word": "What",
+    "start": 78.82,
+    "end": 79.12
+  },
+  {
+    "word": "should",
+    "start": 79.12,
+    "end": 79.32
+  },
+  {
+    "word": "we",
+    "start": 79.32,
+    "end": 79.48
+  },
+  {
+    "word": "build",
+    "start": 79.48,
+    "end": 79.7
+  },
+  {
+    "word": "next?",
+    "start": 79.7,
+    "end": 80.1
+  },
+  {
+    "word": "Comment",
+    "start": 80.9,
+    "end": 80.9
+  },
+  {
+    "word": "below.",
+    "start": 80.9,
+    "end": 81.38
+  }
+]

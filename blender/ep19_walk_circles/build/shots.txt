@@ -1,0 +1,12 @@
+  1    0.00-  3.24  overcast wide         milo           In this town, / when the / fog / rolls in,
+  2    3.24-  5.34  overcast medium       mayor          nobody can / walk / straight.
+  3    5.34-  6.88  overcast medium       mayor+trash_can Not even / the / mayor.
+  4    6.88- 10.12  overcast establishing pos            Every morning, / people leave / for / work...
+  5   10.12- 13.51  overcast medium       baker          and somehow / arrive back / at their / own / front door.
+  6   13.51- 15.61  overcast close        milo           Everyone blamed / a / curse.
+  7   15.61- 17.35  overcast full         milo           But here's / the / secret.
+  8   17.35- 21.26  overcast wide         pos            Without a / visible / landmark, / your legs / never match.
+  9   21.26- 22.73  overcast close        milo           A tiny / two-centimeter / bias / bends every / step...
+ 10   22.73- 26.86  overcast establishing pos            into a / twenty-meter / circle.
+ 11   26.86- 30.79  golden   wide         pos            Want out? / Lock your / eyes / on one / distant point.
+ 12   30.79- 36.98  overcast wide         milo           Milo made it / to / school. / The mayor? / Still circling / 

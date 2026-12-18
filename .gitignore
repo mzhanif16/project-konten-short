@@ -14,3 +14,17 @@ remotion/out/
 # Blender rendered outputs & backup files
 blender/render/
 *.blend1
+
+# Rendered videos, frame sequences & temp audio/logs
+*.mp4
+*.mov
+*.wav
+!ref_clean.wav
+*.log
+**/out/
+**/sb/
+**/render/frames/
+**/tmp_vo/
+**/tmp_name/
+**/tmp_sidewalk/
+**/tmp_sun_segments/

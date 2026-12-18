@@ -1,0 +1,11 @@
+{
+  "name": "ep18-placebo-button",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "puppeteer": "^24.0.0",
+    "three": "^0.174.0"
+  }
+}

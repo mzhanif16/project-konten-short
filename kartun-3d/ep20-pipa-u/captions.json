@@ -1,0 +1,562 @@
+[
+  {
+    "text": "Imagine",
+    "s": 0.0,
+    "e": 0.66
+  },
+  {
+    "text": "installing a",
+    "s": 0.66,
+    "e": 1.42
+  },
+  {
+    "text": "brand-",
+    "s": 1.42,
+    "e": 1.76
+  },
+  {
+    "text": "new sink",
+    "s": 2.54,
+    "e": 3.18
+  },
+  {
+    "text": "with a",
+    "s": 3.18,
+    "e": 3.58
+  },
+  {
+    "text": "straight pipe",
+    "s": 3.58,
+    "e": 4.28
+  },
+  {
+    "text": "straight into",
+    "s": 4.28,
+    "e": 5.44
+  },
+  {
+    "text": "the sewer,",
+    "s": 5.44,
+    "e": 5.86
+  },
+  {
+    "text": "and five",
+    "s": 6.42,
+    "e": 6.96
+  },
+  {
+    "text": "minutes later",
+    "s": 6.96,
+    "e": 7.7
+  },
+  {
+    "text": "your whole",
+    "s": 7.7,
+    "e": 8.32
+  },
+  {
+    "text": "house smells",
+    "s": 8.32,
+    "e": 9.32
+  },
+  {
+    "text": "like a",
+    "s": 9.32,
+    "e": 9.98
+  },
+  {
+    "text": "swamp.",
+    "s": 9.98,
+    "e": 10.28
+  },
+  {
+    "text": "Because toxic",
+    "s": 10.92,
+    "e": 11.52
+  },
+  {
+    "text": "sewer gas",
+    "s": 11.52,
+    "e": 12.56
+  },
+  {
+    "text": "rises freely",
+    "s": 12.56,
+    "e": 13.7
+  },
+  {
+    "text": "right up",
+    "s": 13.7,
+    "e": 14.54
+  },
+  {
+    "text": "that straight",
+    "s": 14.54,
+    "e": 15.1
+  },
+  {
+    "text": "pipe.",
+    "s": 15.1,
+    "e": 15.46
+  },
+  {
+    "text": "So you",
+    "s": 15.92,
+    "e": 16.5
+  },
+  {
+    "text": "cut the",
+    "s": 16.5,
+    "e": 16.84
+  },
+  {
+    "text": "pipe and",
+    "s": 16.84,
+    "e": 17.34
+  },
+  {
+    "text": "bend it",
+    "s": 17.34,
+    "e": 17.82
+  },
+  {
+    "text": "into a",
+    "s": 17.82,
+    "e": 18.36
+  },
+  {
+    "text": "U-shape,",
+    "s": 18.36,
+    "e": 19.06
+  },
+  {
+    "text": "five",
+    "s": 19.06,
+    "e": 19.96
+  },
+  {
+    "text": "centimeters",
+    "s": 19.96,
+    "e": 20.36
+  },
+  {
+    "text": "deep under",
+    "s": 20.36,
+    "e": 21.46
+  },
+  {
+    "text": "the sink.",
+    "s": 21.46,
+    "e": 21.96
+  },
+  {
+    "text": "This is",
+    "s": 22.34,
+    "e": 22.68
+  },
+  {
+    "text": "called a",
+    "s": 22.68,
+    "e": 23.1
+  },
+  {
+    "text": "P-Trap,",
+    "s": 23.1,
+    "e": 23.82
+  },
+  {
+    "text": "but an",
+    "s": 24.26,
+    "e": 24.64
+  },
+  {
+    "text": "empty bent",
+    "s": 24.64,
+    "e": 25.56
+  },
+  {
+    "text": "pipe still",
+    "s": 25.56,
+    "e": 26.4
+  },
+  {
+    "text": "lets foul",
+    "s": 26.4,
+    "e": 27.08
+  },
+  {
+    "text": "gas sneak",
+    "s": 27.08,
+    "e": 27.96
+  },
+  {
+    "text": "right",
+    "s": 27.96,
+    "e": 28.42
+  },
+  {
+    "text": "through.",
+    "s": 28.42,
+    "e": 28.76
+  },
+  {
+    "text": "So you",
+    "s": 28.76,
+    "e": 29.68
+  },
+  {
+    "text": "turn on",
+    "s": 29.68,
+    "e": 30.38
+  },
+  {
+    "text": "the tap",
+    "s": 30.38,
+    "e": 30.8
+  },
+  {
+    "text": "and pour",
+    "s": 30.8,
+    "e": 31.36
+  },
+  {
+    "text": "half a",
+    "s": 31.36,
+    "e": 31.9
+  },
+  {
+    "text": "liter of",
+    "s": 31.9,
+    "e": 32.4
+  },
+  {
+    "text": "clean water",
+    "s": 32.4,
+    "e": 33.14
+  },
+  {
+    "text": "until it",
+    "s": 33.55,
+    "e": 34.28
+  },
+  {
+    "text": "fills the",
+    "s": 34.28,
+    "e": 34.88
+  },
+  {
+    "text": "bottom curve.",
+    "s": 34.88,
+    "e": 35.64
+  },
+  {
+    "text": "This is",
+    "s": 36.3,
+    "e": 36.66
+  },
+  {
+    "text": "called a",
+    "s": 36.66,
+    "e": 37.12
+  },
+  {
+    "text": "Water Seal,",
+    "s": 37.12,
+    "e": 37.96
+  },
+  {
+    "text": "but when",
+    "s": 38.4,
+    "e": 38.98
+  },
+  {
+    "text": "you dump",
+    "s": 38.98,
+    "e": 39.52
+  },
+  {
+    "text": "20 liters",
+    "s": 39.52,
+    "e": 40.64
+  },
+  {
+    "text": "of water",
+    "s": 40.64,
+    "e": 41.2
+  },
+  {
+    "text": "at once,",
+    "s": 41.2,
+    "e": 41.7
+  },
+  {
+    "text": "the heavy",
+    "s": 42.3,
+    "e": 42.7
+  },
+  {
+    "text": "suction",
+    "s": 42.7,
+    "e": 43.24
+  },
+  {
+    "text": "actually",
+    "s": 43.24,
+    "e": 43.9
+  },
+  {
+    "text": "siphons the",
+    "s": 43.9,
+    "e": 44.74
+  },
+  {
+    "text": "curve",
+    "s": 44.74,
+    "e": 45.1
+  },
+  {
+    "text": "completely",
+    "s": 45.1,
+    "e": 45.72
+  },
+  {
+    "text": "dry.",
+    "s": 45.72,
+    "e": 46.28
+  },
+  {
+    "text": "So you",
+    "s": 46.76,
+    "e": 47.32
+  },
+  {
+    "text": "add a",
+    "s": 47.32,
+    "e": 47.86
+  },
+  {
+    "text": "two-meter",
+    "s": 47.86,
+    "e": 49.14
+  },
+  {
+    "text": "vertical air",
+    "s": 49.14,
+    "e": 50.02
+  },
+  {
+    "text": "pipe up",
+    "s": 50.02,
+    "e": 50.58
+  },
+  {
+    "text": "toward the",
+    "s": 50.58,
+    "e": 51.04
+  },
+  {
+    "text": "roof to",
+    "s": 51.04,
+    "e": 51.72
+  },
+  {
+    "text": "balance the",
+    "s": 51.72,
+    "e": 52.36
+  },
+  {
+    "text": "pressure.",
+    "s": 52.36,
+    "e": 52.62
+  },
+  {
+    "text": "This is",
+    "s": 53.16,
+    "e": 53.6
+  },
+  {
+    "text": "called a",
+    "s": 53.6,
+    "e": 54.24
+  },
+  {
+    "text": "Vent Pipe.",
+    "s": 54.24,
+    "e": 54.94
+  },
+  {
+    "text": "Then you",
+    "s": 54.94,
+    "e": 56.16
+  },
+  {
+    "text": "leave your",
+    "s": 56.16,
+    "e": 56.66
+  },
+  {
+    "text": "house empty",
+    "s": 56.66,
+    "e": 57.5
+  },
+  {
+    "text": "for three",
+    "s": 57.5,
+    "e": 58.16
+  },
+  {
+    "text": "weeks of",
+    "s": 58.16,
+    "e": 58.8
+  },
+  {
+    "text": "scorching",
+    "s": 58.8,
+    "e": 59.36
+  },
+  {
+    "text": "heat, nearly",
+    "s": 59.36,
+    "e": 60.58
+  },
+  {
+    "text": "drying the",
+    "s": 60.58,
+    "e": 61.3
+  },
+  {
+    "text": "curve out,",
+    "s": 61.3,
+    "e": 61.82
+  },
+  {
+    "text": "yet that",
+    "s": 62.22,
+    "e": 62.86
+  },
+  {
+    "text": "five-",
+    "s": 62.86,
+    "e": 63.38
+  },
+  {
+    "text": "centimeter",
+    "s": 64.1,
+    "e": 64.68
+  },
+  {
+    "text": "water seal",
+    "s": 64.68,
+    "e": 65.58
+  },
+  {
+    "text": "still blocks",
+    "s": 65.58,
+    "e": 66.3
+  },
+  {
+    "text": "100%",
+    "s": 66.3,
+    "e": 67.62
+  },
+  {
+    "text": "of the",
+    "s": 67.62,
+    "e": 68.02
+  },
+  {
+    "text": "smell.",
+    "s": 68.02,
+    "e": 68.32
+  },
+  {
+    "text": "Congrats, you",
+    "s": 68.92,
+    "e": 70.12
+  },
+  {
+    "text": "just built",
+    "s": 70.12,
+    "e": 70.66
+  },
+  {
+    "text": "an odor",
+    "s": 70.66,
+    "e": 71.12
+  },
+  {
+    "text": "proof sink.",
+    "s": 71.12,
+    "e": 71.92
+  },
+  {
+    "text": "Sometimes a",
+    "s": 72.34,
+    "e": 73.02
+  },
+  {
+    "text": "detour isn't",
+    "s": 73.02,
+    "e": 74.2
+  },
+  {
+    "text": "slowing you",
+    "s": 74.2,
+    "e": 74.96
+  },
+  {
+    "text": "down.",
+    "s": 74.96,
+    "e": 75.3
+  },
+  {
+    "text": "It's",
+    "s": 75.92,
+    "e": 76.12
+  },
+  {
+    "text": "protecting",
+    "s": 76.12,
+    "e": 76.54
+  },
+  {
+    "text": "you from",
+    "s": 76.54,
+    "e": 77.26
+  },
+  {
+    "text": "the mess",
+    "s": 77.26,
+    "e": 77.62
+  },
+  {
+    "text": "behind.",
+    "s": 77.62,
+    "e": 77.94
+  },
+  {
+    "text": "What should",
+    "s": 78.82,
+    "e": 79.32
+  },
+  {
+    "text": "we build",
+    "s": 79.32,
+    "e": 79.7
+  },
+  {
+    "text": "next?",
+    "s": 79.7,
+    "e": 80.1
+  },
+  {
+    "text": "Comment",
+    "s": 80.9,
+    "e": 80.9
+  },
+  {
+    "text": "below.",
+    "s": 80.9,
+    "e": 81.38
+  }
+]

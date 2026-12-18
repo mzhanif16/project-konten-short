@@ -1,0 +1,637 @@
+{
+  "durationSec": 55.233,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_hook",
+      "text": "Ever walk toward a stranger, step left, they step left.",
+      "startSec": 0.1,
+      "endSec": 4.581,
+      "pauseAfter": 0.14
+    },
+    {
+      "id": "01b",
+      "scene": "scene1_hook",
+      "text": "Step right, they step right.",
+      "startSec": 4.721,
+      "endSec": 6.945,
+      "pauseAfter": 0.16
+    },
+    {
+      "id": "01c",
+      "scene": "scene1_hook",
+      "text": "Suddenly you're stuck in an awkward sidewalk dance?",
+      "startSec": 7.105,
+      "endSec": 11.209,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_blame",
+      "text": "Blame a mirror prediction loop.",
+      "startSec": 11.469,
+      "endSec": 14.033,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_science",
+      "text": "Both of your brains are trying to predict the other person's move at the exact same split second, using eye contact as the signal.",
+      "startSec": 14.273,
+      "endSec": 24.893,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "03b",
+      "scene": "scene3_science",
+      "text": "Because you're both reacting to each other's micro-hesitations, your nervous systems accidentally sync up and mirror every dodge.",
+      "startSec": 25.093,
+      "endSec": 35.544,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_break",
+      "text": "Want to break the loop instantly?",
+      "startSec": 35.804,
+      "endSec": 38.528,
+      "pauseAfter": 0.18
+    },
+    {
+      "id": "04b",
+      "scene": "scene4_break",
+      "text": "Stop looking at their eyes.",
+      "startSec": 38.708,
+      "endSec": 40.886,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "05a",
+      "scene": "scene5_payoff",
+      "text": "Lock your gaze straight past their shoulder toward the exact side you want to walk.",
+      "startSec": 41.126,
+      "endSec": 47.942,
+      "pauseAfter": 0.2
+    },
+    {
+      "id": "05b",
+      "scene": "scene5_payoff",
+      "text": "Their brain reads your path subconsciously, and automatically steps out of your way.",
+      "startSec": 48.142,
+      "endSec": 55.033,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Ever",
+      "startSec": 0.0,
+      "endSec": 0.4
+    },
+    {
+      "word": "walk",
+      "startSec": 0.4,
+      "endSec": 0.74
+    },
+    {
+      "word": "toward",
+      "startSec": 0.74,
+      "endSec": 1.24
+    },
+    {
+      "word": "a",
+      "startSec": 1.24,
+      "endSec": 1.34
+    },
+    {
+      "word": "stranger,",
+      "startSec": 1.34,
+      "endSec": 1.74
+    },
+    {
+      "word": "step",
+      "startSec": 2.3,
+      "endSec": 2.58
+    },
+    {
+      "word": "left,",
+      "startSec": 2.58,
+      "endSec": 2.88
+    },
+    {
+      "word": "they",
+      "startSec": 3.46,
+      "endSec": 3.64
+    },
+    {
+      "word": "step",
+      "startSec": 3.64,
+      "endSec": 3.84
+    },
+    {
+      "word": "left,",
+      "startSec": 3.84,
+      "endSec": 4.2
+    },
+    {
+      "word": "step",
+      "startSec": 4.62,
+      "endSec": 4.92
+    },
+    {
+      "word": "right,",
+      "startSec": 4.92,
+      "endSec": 5.32
+    },
+    {
+      "word": "they",
+      "startSec": 5.94,
+      "endSec": 6.1
+    },
+    {
+      "word": "step",
+      "startSec": 6.1,
+      "endSec": 6.3
+    },
+    {
+      "word": "right.",
+      "startSec": 6.3,
+      "endSec": 6.72
+    },
+    {
+      "word": "Suddenly,",
+      "startSec": 7.08,
+      "endSec": 7.52
+    },
+    {
+      "word": "you're",
+      "startSec": 7.96,
+      "endSec": 8.24
+    },
+    {
+      "word": "stuck",
+      "startSec": 8.24,
+      "endSec": 8.58
+    },
+    {
+      "word": "in",
+      "startSec": 8.58,
+      "endSec": 8.9
+    },
+    {
+      "word": "an",
+      "startSec": 8.9,
+      "endSec": 9.0
+    },
+    {
+      "word": "awkward",
+      "startSec": 9.0,
+      "endSec": 9.46
+    },
+    {
+      "word": "sidewalk",
+      "startSec": 9.46,
+      "endSec": 10.0
+    },
+    {
+      "word": "dance.",
+      "startSec": 10.0,
+      "endSec": 10.82
+    },
+    {
+      "word": "Blame",
+      "startSec": 11.44,
+      "endSec": 12.0
+    },
+    {
+      "word": "a",
+      "startSec": 12.0,
+      "endSec": 12.28
+    },
+    {
+      "word": "mirror",
+      "startSec": 12.28,
+      "endSec": 12.76
+    },
+    {
+      "word": "prediction",
+      "startSec": 12.76,
+      "endSec": 13.26
+    },
+    {
+      "word": "loop.",
+      "startSec": 13.26,
+      "endSec": 13.82
+    },
+    {
+      "word": "Both",
+      "startSec": 14.64,
+      "endSec": 14.64
+    },
+    {
+      "word": "of",
+      "startSec": 14.64,
+      "endSec": 14.94
+    },
+    {
+      "word": "your",
+      "startSec": 14.94,
+      "endSec": 15.06
+    },
+    {
+      "word": "brains",
+      "startSec": 15.06,
+      "endSec": 15.4
+    },
+    {
+      "word": "are",
+      "startSec": 15.4,
+      "endSec": 16.12
+    },
+    {
+      "word": "trying",
+      "startSec": 16.12,
+      "endSec": 16.5
+    },
+    {
+      "word": "to",
+      "startSec": 16.5,
+      "endSec": 16.66
+    },
+    {
+      "word": "predict",
+      "startSec": 16.66,
+      "endSec": 17.0
+    },
+    {
+      "word": "the",
+      "startSec": 17.0,
+      "endSec": 17.26
+    },
+    {
+      "word": "other",
+      "startSec": 17.26,
+      "endSec": 17.54
+    },
+    {
+      "word": "person's",
+      "startSec": 17.54,
+      "endSec": 18.22
+    },
+    {
+      "word": "move",
+      "startSec": 18.22,
+      "endSec": 18.5
+    },
+    {
+      "word": "at",
+      "startSec": 18.5,
+      "endSec": 19.02
+    },
+    {
+      "word": "the",
+      "startSec": 19.02,
+      "endSec": 19.2
+    },
+    {
+      "word": "exact",
+      "startSec": 19.2,
+      "endSec": 19.48
+    },
+    {
+      "word": "same",
+      "startSec": 19.48,
+      "endSec": 20.42
+    },
+    {
+      "word": "split",
+      "startSec": 20.42,
+      "endSec": 21.0
+    },
+    {
+      "word": "second",
+      "startSec": 21.0,
+      "endSec": 21.58
+    },
+    {
+      "word": "using",
+      "startSec": 22.1,
+      "endSec": 22.52
+    },
+    {
+      "word": "eye",
+      "startSec": 22.52,
+      "endSec": 23.0
+    },
+    {
+      "word": "contact",
+      "startSec": 23.0,
+      "endSec": 23.54
+    },
+    {
+      "word": "as",
+      "startSec": 23.54,
+      "endSec": 24.0
+    },
+    {
+      "word": "the",
+      "startSec": 24.0,
+      "endSec": 24.16
+    },
+    {
+      "word": "signal.",
+      "startSec": 24.16,
+      "endSec": 24.64
+    },
+    {
+      "word": "Because",
+      "startSec": 24.64,
+      "endSec": 25.36
+    },
+    {
+      "word": "you're",
+      "startSec": 25.36,
+      "endSec": 25.6
+    },
+    {
+      "word": "both",
+      "startSec": 25.6,
+      "endSec": 25.92
+    },
+    {
+      "word": "reacting",
+      "startSec": 25.92,
+      "endSec": 26.66
+    },
+    {
+      "word": "to",
+      "startSec": 26.66,
+      "endSec": 27.32
+    },
+    {
+      "word": "each",
+      "startSec": 27.32,
+      "endSec": 27.48
+    },
+    {
+      "word": "other's",
+      "startSec": 27.48,
+      "endSec": 27.88
+    },
+    {
+      "word": "micro",
+      "startSec": 27.88,
+      "endSec": 28.36
+    },
+    {
+      "word": "hesitations,",
+      "startSec": 28.36,
+      "endSec": 29.52
+    },
+    {
+      "word": "your",
+      "startSec": 30.16,
+      "endSec": 30.44
+    },
+    {
+      "word": "nervous",
+      "startSec": 30.44,
+      "endSec": 30.84
+    },
+    {
+      "word": "systems",
+      "startSec": 30.84,
+      "endSec": 31.34
+    },
+    {
+      "word": "accidentally",
+      "startSec": 31.34,
+      "endSec": 32.1
+    },
+    {
+      "word": "sync",
+      "startSec": 32.1,
+      "endSec": 32.88
+    },
+    {
+      "word": "up",
+      "startSec": 32.88,
+      "endSec": 33.22
+    },
+    {
+      "word": "and",
+      "startSec": 33.22,
+      "endSec": 33.74
+    },
+    {
+      "word": "mirror",
+      "startSec": 33.74,
+      "endSec": 34.0
+    },
+    {
+      "word": "every",
+      "startSec": 34.0,
+      "endSec": 34.64
+    },
+    {
+      "word": "dodge.",
+      "startSec": 34.64,
+      "endSec": 35.14
+    },
+    {
+      "word": "Want",
+      "startSec": 35.96,
+      "endSec": 36.38
+    },
+    {
+      "word": "to",
+      "startSec": 36.38,
+      "endSec": 36.66
+    },
+    {
+      "word": "break",
+      "startSec": 36.66,
+      "endSec": 36.88
+    },
+    {
+      "word": "the",
+      "startSec": 36.88,
+      "endSec": 37.14
+    },
+    {
+      "word": "loop",
+      "startSec": 37.14,
+      "endSec": 37.4
+    },
+    {
+      "word": "instantly?",
+      "startSec": 37.4,
+      "endSec": 38.02
+    },
+    {
+      "word": "Stop",
+      "startSec": 38.74,
+      "endSec": 39.12
+    },
+    {
+      "word": "looking",
+      "startSec": 39.12,
+      "endSec": 39.68
+    },
+    {
+      "word": "at",
+      "startSec": 39.68,
+      "endSec": 40.02
+    },
+    {
+      "word": "their",
+      "startSec": 40.02,
+      "endSec": 40.18
+    },
+    {
+      "word": "eyes.",
+      "startSec": 40.18,
+      "endSec": 40.52
+    },
+    {
+      "word": "Lock",
+      "startSec": 41.34,
+      "endSec": 41.62
+    },
+    {
+      "word": "your",
+      "startSec": 41.62,
+      "endSec": 41.86
+    },
+    {
+      "word": "gaze",
+      "startSec": 41.86,
+      "endSec": 42.16
+    },
+    {
+      "word": "straight",
+      "startSec": 42.16,
+      "endSec": 43.2
+    },
+    {
+      "word": "past",
+      "startSec": 43.2,
+      "endSec": 43.86
+    },
+    {
+      "word": "their",
+      "startSec": 43.86,
+      "endSec": 44.36
+    },
+    {
+      "word": "shoulder",
+      "startSec": 44.36,
+      "endSec": 44.84
+    },
+    {
+      "word": "toward",
+      "startSec": 44.84,
+      "endSec": 45.34
+    },
+    {
+      "word": "the",
+      "startSec": 45.34,
+      "endSec": 45.74
+    },
+    {
+      "word": "exact",
+      "startSec": 45.74,
+      "endSec": 46.02
+    },
+    {
+      "word": "side",
+      "startSec": 46.02,
+      "endSec": 46.66
+    },
+    {
+      "word": "you",
+      "startSec": 46.66,
+      "endSec": 46.86
+    },
+    {
+      "word": "want",
+      "startSec": 46.86,
+      "endSec": 47.08
+    },
+    {
+      "word": "to",
+      "startSec": 47.08,
+      "endSec": 47.3
+    },
+    {
+      "word": "walk.",
+      "startSec": 47.3,
+      "endSec": 47.64
+    },
+    {
+      "word": "Their",
+      "startSec": 47.64,
+      "endSec": 48.28
+    },
+    {
+      "word": "brain",
+      "startSec": 48.28,
+      "endSec": 48.82
+    },
+    {
+      "word": "reads",
+      "startSec": 48.82,
+      "endSec": 49.26
+    },
+    {
+      "word": "your",
+      "startSec": 49.26,
+      "endSec": 49.7
+    },
+    {
+      "word": "path",
+      "startSec": 49.7,
+      "endSec": 50.1
+    },
+    {
+      "word": "subconsciously",
+      "startSec": 50.1,
+      "endSec": 51.38
+    },
+    {
+      "word": "and",
+      "startSec": 51.38,
+      "endSec": 52.08
+    },
+    {
+      "word": "automatically",
+      "startSec": 52.08,
+      "endSec": 52.82
+    },
+    {
+      "word": "steps",
+      "startSec": 52.82,
+      "endSec": 53.52
+    },
+    {
+      "word": "out",
+      "startSec": 53.52,
+      "endSec": 54.08
+    },
+    {
+      "word": "of",
+      "startSec": 54.08,
+      "endSec": 54.2
+    },
+    {
+      "word": "your",
+      "startSec": 54.2,
+      "endSec": 54.36
+    },
+    {
+      "word": "way.",
+      "startSec": 54.36,
+      "endSec": 54.68
+    }
+  ]
+}

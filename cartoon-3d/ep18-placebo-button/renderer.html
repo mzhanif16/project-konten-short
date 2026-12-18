@@ -1,0 +1,539 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #0b132b;
+      }
+      #wrap {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+      }
+      canvas {
+        display: block;
+        width: 1080px;
+        height: 1920px;
+      }
+      #captionImg {
+        position: absolute;
+        left: 0;
+        top: 1270px;
+        width: 1080px;
+        height: 220px;
+        pointer-events: none;
+        transform-origin: 50% 50%;
+        display: none;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/addons/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="wrap">
+      <canvas id="c" width="1080" height="1920"></canvas>
+      <img id="captionImg" alt="" />
+    </div>
+
+    <script type="module">
+      import * as THREE from "three";
+      import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
+      import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
+      import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+      import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+
+      const canvas = document.getElementById("c");
+      const captionImg = document.getElementById("captionImg");
+
+      const renderer = new THREE.WebGLRenderer({
+        canvas,
+        antialias: true,
+        preserveDrawingBuffer: true,
+      });
+      renderer.setSize(1080, 1920, false);
+      renderer.setPixelRatio(1);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.1;
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x8ecae6);
+      scene.fog = new THREE.FogExp2(0x1e293b, 0.028);
+
+      const camera = new THREE.PerspectiveCamera(45, 1080 / 1920, 0.1, 100);
+
+      // Post-processing with subtle UnrealBloomPass
+      const composer = new EffectComposer(renderer);
+      composer.addPass(new RenderPass(scene, camera));
+      const bloomPass = new UnrealBloomPass(new THREE.Vector2(1080, 1920), 0.35, 0.45, 0.85);
+      composer.addPass(bloomPass);
+      composer.addPass(new OutputPass());
+
+      // Cinematic Studio + World Lighting
+      const hemi = new THREE.HemisphereLight(0xe0f2fe, 0x1e293b, 0.85);
+      scene.add(hemi);
+
+      const dirLight = new THREE.DirectionalLight(0xfff7ed, 1.8);
+      dirLight.position.set(4, 9, 6);
+      dirLight.castShadow = true;
+      dirLight.shadow.mapSize.set(1024, 1024);
+      dirLight.shadow.camera.near = 1;
+      dirLight.shadow.camera.far = 30;
+      dirLight.shadow.camera.left = -8;
+      dirLight.shadow.camera.right = 8;
+      dirLight.shadow.camera.top = 8;
+      dirLight.shadow.camera.bottom = -8;
+      dirLight.shadow.bias = -0.001;
+      scene.add(dirLight);
+
+      const accentLight = new THREE.PointLight(0x38bdf8, 2.2, 10);
+      accentLight.position.set(0, 2.6, 1.2);
+      scene.add(accentLight);
+
+      // Helper: Canvas texture on 3D mesh
+      function makeScreenTexture(title, subtitle, bg, fg) {
+        const cv = document.createElement("canvas");
+        cv.width = 512;
+        cv.height = 256;
+        const ctx = cv.getContext("2d");
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, 512, 256);
+        ctx.strokeStyle = fg;
+        ctx.lineWidth = 8;
+        ctx.strokeRect(10, 10, 492, 236);
+        ctx.fillStyle = fg;
+        ctx.font = "bold 54px sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(title, 256, 118);
+        ctx.font = "bold 34px sans-serif";
+        ctx.fillStyle = "#FAF8F5";
+        ctx.fillText(subtitle, 256, 182);
+        const tex = new THREE.CanvasTexture(cv);
+        tex.colorSpace = THREE.SRGBColorSpace;
+        return tex;
+      }
+
+      // Checkered floor texture
+      function makeFloorTexture(c1, c2) {
+        const cv = document.createElement("canvas");
+        cv.width = 256;
+        cv.height = 256;
+        const ctx = cv.getContext("2d");
+        ctx.fillStyle = c1;
+        ctx.fillRect(0, 0, 256, 256);
+        ctx.fillStyle = c2;
+        ctx.fillRect(0, 0, 128, 128);
+        ctx.fillRect(128, 128, 128, 128);
+        const tex = new THREE.CanvasTexture(cv);
+        tex.wrapS = THREE.RepeatWrapping;
+        tex.wrapT = THREE.RepeatWrapping;
+        tex.repeat.set(12, 12);
+        tex.colorSpace = THREE.SRGBColorSpace;
+        return tex;
+      }
+
+      // ==================== LOCATION GROUPS ====================
+      const lobbyGroup = new THREE.Group();
+      const elevatorGroup = new THREE.Group();
+      const behindGroup = new THREE.Group();
+      const brainGroup = new THREE.Group();
+      scene.add(lobbyGroup, elevatorGroup, behindGroup, brainGroup);
+
+      // --- 1. LOBBY + ELEVATOR SHARED SHELL ---
+      const lobbyFloor = new THREE.Mesh(
+        new THREE.PlaneGeometry(24, 24),
+        new THREE.MeshStandardMaterial({ map: makeFloorTexture("#e2e8f0", "#cbd5e1"), roughness: 0.45 })
+      );
+      lobbyFloor.rotation.x = -Math.PI / 2;
+      lobbyFloor.receiveShadow = true;
+      lobbyGroup.add(lobbyFloor);
+
+      // Lobby back wall & reception desk
+      const lobbyWall = new THREE.Mesh(
+        new THREE.BoxGeometry(16, 6, 0.4),
+        new THREE.MeshStandardMaterial({ color: 0xf1f5f9, roughness: 0.7 })
+      );
+      lobbyWall.position.set(0, 3, -1.6);
+      lobbyWall.receiveShadow = true;
+      lobbyGroup.add(lobbyWall);
+
+      // Stylized Potted Plants
+      function makePlant(x, z) {
+        const g = new THREE.Group();
+        const pot = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.32, 0.24, 0.55, 12),
+          new THREE.MeshStandardMaterial({ color: 0xe86a33, roughness: 0.6 })
+        );
+        pot.position.y = 0.275;
+        pot.castShadow = true;
+        const bush = new THREE.Mesh(
+          new THREE.DodecahedronGeometry(0.48, 1),
+          new THREE.MeshStandardMaterial({ color: 0x10b981, roughness: 0.7 })
+        );
+        bush.position.y = 0.85;
+        bush.castShadow = true;
+        g.add(pot, bush);
+        g.position.set(x, 0, z);
+        return g;
+      }
+      lobbyGroup.add(makePlant(-2.3, -1.0), makePlant(2.3, -1.0));
+
+      // Elevator Frame + Sliding Doors (visible in Lobby & Elevator)
+      const doorMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.65, roughness: 0.28 });
+      const leftDoor = new THREE.Mesh(new THREE.BoxGeometry(1.1, 2.7, 0.12), doorMat);
+      const rightDoor = new THREE.Mesh(new THREE.BoxGeometry(1.1, 2.7, 0.12), doorMat);
+      leftDoor.position.set(-0.55, 1.35, -0.9);
+      rightDoor.position.set(0.55, 1.35, -0.9);
+      leftDoor.castShadow = true;
+      rightDoor.castShadow = true;
+      lobbyGroup.add(leftDoor, rightDoor);
+
+      // Elevator interior behind doors (y=0.015 to prevent Z-fighting with lobbyFloor at y=0)
+      const cabinFloor = new THREE.Mesh(
+        new THREE.PlaneGeometry(3.0, 2.5),
+        new THREE.MeshStandardMaterial({ map: makeFloorTexture("#334155", "#1e293b"), roughness: 0.4 })
+      );
+      cabinFloor.rotation.x = -Math.PI / 2;
+      cabinFloor.position.set(0, 0.015, -0.05);
+      cabinFloor.receiveShadow = true;
+      elevatorGroup.add(cabinFloor);
+
+      // Stylized Lobby Reception Desk
+      const desk = new THREE.Mesh(
+        new THREE.BoxGeometry(1.8, 0.95, 0.8),
+        new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.5 })
+      );
+      desk.position.set(-2.9, 0.475, 2.2);
+      desk.castShadow = true;
+      desk.receiveShadow = true;
+      lobbyGroup.add(desk);
+
+      const cabinMat = new THREE.MeshStandardMaterial({ color: 0x475569, metalness: 0.5, roughness: 0.35 });
+      const backCabin = new THREE.Mesh(new THREE.BoxGeometry(3.2, 3.2, 0.2), cabinMat);
+      backCabin.position.set(0, 1.6, -1.3);
+      backCabin.receiveShadow = true;
+      const rightCabin = new THREE.Mesh(new THREE.BoxGeometry(0.2, 3.2, 3.2), cabinMat);
+      rightCabin.position.set(1.5, 1.6, 0.2);
+      rightCabin.receiveShadow = true;
+      const leftCabin = new THREE.Mesh(new THREE.BoxGeometry(0.2, 3.2, 3.2), cabinMat);
+      leftCabin.position.set(-1.5, 1.6, 0.2);
+      elevatorGroup.add(backCabin, rightCabin, leftCabin);
+
+      // 3D Floor Indicator Screen ("1F | OPEN")
+      const floorScreen = new THREE.Mesh(
+        new THREE.PlaneGeometry(1.1, 0.45),
+        new THREE.MeshBasicMaterial({ map: makeScreenTexture("1F ▲", "DOOR: OPEN", "#0f172a", "#38bdf8") })
+      );
+      floorScreen.position.set(0, 2.55, -1.18);
+      elevatorGroup.add(floorScreen);
+
+      // 3D Button Panel + Glowing CLOSE DOOR Button
+      const panelBox = new THREE.Mesh(
+        new THREE.BoxGeometry(0.14, 0.95, 0.45),
+        new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.7, roughness: 0.25 })
+      );
+      panelBox.position.set(1.34, 1.35, -0.35);
+      elevatorGroup.add(panelBox);
+
+      const closeBtnMat = new THREE.MeshStandardMaterial({
+        color: 0xe86a33,
+        emissive: 0xe86a33,
+        emissiveIntensity: 1.4,
+        roughness: 0.2,
+      });
+      const closeBtn = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.08, 24), closeBtnMat);
+      closeBtn.rotation.z = Math.PI / 2;
+      closeBtn.position.set(1.26, 1.35, -0.35);
+      elevatorGroup.add(closeBtn);
+
+      const btnLabel = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.36, 0.18),
+        new THREE.MeshBasicMaterial({ map: makeScreenTexture("|><|", "CLOSE", "#0f172a", "#e86a33") })
+      );
+      btnLabel.rotation.y = -Math.PI / 2;
+      btnLabel.position.set(1.26, 1.62, -0.35);
+      elevatorGroup.add(btnLabel);
+
+      // Mini 3D floor buttons (1..6) on elevator panel + handrail
+      for (let b = 0; b < 6; b++) {
+        const mini = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.028, 0.028, 0.04, 12),
+          new THREE.MeshStandardMaterial({
+            color: b === 0 ? 0x38bdf8 : 0x94a3b8,
+            emissive: b === 0 ? 0x38bdf8 : 0x000000,
+            emissiveIntensity: 0.9,
+          })
+        );
+        mini.rotation.z = Math.PI / 2;
+        mini.position.set(1.26, 1.02 + Math.floor(b / 2) * 0.09, -0.41 + (b % 2) * 0.12);
+        elevatorGroup.add(mini);
+      }
+      const handrail = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.03, 0.03, 2.4, 12),
+        new THREE.MeshStandardMaterial({ color: 0xcbd5e1, metalness: 0.85, roughness: 0.2 })
+      );
+      handrail.rotation.z = Math.PI / 2;
+      handrail.position.set(0, 0.95, -1.12);
+      elevatorGroup.add(handrail);
+
+      // --- 3. BEHIND WALL (DISCONNECTED WIRES) ---
+      const techFloor = new THREE.Mesh(
+        new THREE.PlaneGeometry(14, 14),
+        new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.6 })
+      );
+      techFloor.rotation.x = -Math.PI / 2;
+      techFloor.receiveShadow = true;
+      behindGroup.add(techFloor);
+
+      const circuitWall = new THREE.Mesh(
+        new THREE.BoxGeometry(6, 4.2, 0.3),
+        new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.5, metalness: 0.4 })
+      );
+      circuitWall.position.set(0, 2.1, -1.2);
+      behindGroup.add(circuitWall);
+
+      const motorBox = new THREE.Mesh(
+        new THREE.BoxGeometry(1.1, 0.9, 0.7),
+        new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.7, roughness: 0.3 })
+      );
+      motorBox.position.set(1.1, 1.35, -0.7);
+      motorBox.castShadow = true;
+      behindGroup.add(motorBox);
+
+      // Cut/Disconnected Wires
+      const wireRed = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.04, 0.04, 0.85, 12),
+        new THREE.MeshStandardMaterial({ color: 0xef4444, emissive: 0xef4444, emissiveIntensity: 0.6 })
+      );
+      wireRed.position.set(-0.35, 1.4, -0.7);
+      wireRed.rotation.z = 0.55;
+      const wireYellow = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.04, 0.04, 0.75, 12),
+        new THREE.MeshStandardMaterial({ color: 0xfbbf24, emissive: 0xfbbf24, emissiveIntensity: 0.5 })
+      );
+      wireYellow.position.set(0.35, 1.25, -0.7);
+      wireYellow.rotation.z = -0.65;
+      behindGroup.add(wireRed, wireYellow);
+
+      const placeboMonitor = new THREE.Mesh(
+        new THREE.PlaneGeometry(1.8, 0.9),
+        new THREE.MeshBasicMaterial({ map: makeScreenTexture("PLACEBO", "NO WIRE CONNECTED", "#090d16", "#ef4444") })
+      );
+      placeboMonitor.position.set(0, 2.55, -1.03);
+      behindGroup.add(placeboMonitor);
+
+      // 3D Conduit pipes & status LEDs behind elevator panel
+      for (const px of [-1.8, -1.45, 1.7]) {
+        const pipe = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.07, 0.07, 4.2, 12),
+          new THREE.MeshStandardMaterial({ color: 0x475569, metalness: 0.75, roughness: 0.3 })
+        );
+        pipe.position.set(px, 2.1, -0.95);
+        behindGroup.add(pipe);
+      }
+
+      // --- 4. BRAIN CONTROL ROOM ---
+      const brainFloor = new THREE.Mesh(
+        new THREE.PlaneGeometry(14, 14),
+        new THREE.MeshStandardMaterial({ map: makeFloorTexture("#0f172a", "#172554"), roughness: 0.4 })
+      );
+      brainFloor.rotation.x = -Math.PI / 2;
+      brainFloor.receiveShadow = true;
+      brainGroup.add(brainFloor);
+
+      const consoleDesk = new THREE.Mesh(
+        new THREE.BoxGeometry(2.6, 1.0, 1.0),
+        new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.6, roughness: 0.3 })
+      );
+      consoleDesk.position.set(0, 0.5, -0.6);
+      consoleDesk.castShadow = true;
+      brainGroup.add(consoleDesk);
+
+      const controlScreen = new THREE.Mesh(
+        new THREE.PlaneGeometry(2.2, 1.1),
+        new THREE.MeshBasicMaterial({ map: makeScreenTexture("CONTROL: OK", "STRESS -50%", "#091526", "#38bdf8") })
+      );
+      controlScreen.position.set(0, 2.2, -1.1);
+      brainGroup.add(controlScreen);
+
+      // ==================== 2D BILLBOARD CHARACTER PLANES ====================
+      const texLoader = new THREE.TextureLoader();
+      const charSprites = {};
+      function createCharPlane(name) {
+        const mat = new THREE.MeshStandardMaterial({
+          transparent: true,
+          alphaTest: 0.35,
+          side: THREE.DoubleSide,
+          roughness: 0.85,
+        });
+        const mesh = new THREE.Mesh(new THREE.PlaneGeometry(1.55, 1.78), mat);
+        mesh.castShadow = true;
+        mesh.receiveShadow = true;
+        mesh.visible = false;
+        scene.add(mesh);
+        charSprites[name] = { mesh, mat, lastUrl: "" };
+      }
+      createCharPlane("leo");
+      createCharPlane("coworker");
+      createCharPlane("engineer");
+
+      function updateChar(name, cfg, dataUrl, timeSec) {
+        const entry = charSprites[name];
+        if (!cfg) {
+          entry.mesh.visible = false;
+          return;
+        }
+        entry.mesh.visible = true;
+        if (dataUrl && entry.lastUrl !== dataUrl) {
+          entry.lastUrl = dataUrl;
+          const tex = texLoader.load(dataUrl);
+          tex.colorSpace = THREE.SRGBColorSpace;
+          entry.mat.map = tex;
+          entry.mat.needsUpdate = true;
+        }
+        const bob = Math.sin(timeSec * 3.8 + name.length) * 0.025;
+        entry.mesh.position.set(cfg.pos[0], 0.89 + bob, cfg.pos[2]);
+        // Billboard Y-axis toward camera
+        const dx = camera.position.x - entry.mesh.position.x;
+        const dz = camera.position.z - entry.mesh.position.z;
+        entry.mesh.rotation.y = Math.atan2(dx, dz);
+      }
+
+      // ==================== 3D PARTICLE VFX ====================
+      const particles = [];
+      const pGeo = new THREE.SphereGeometry(0.018, 8, 8);
+      for (let i = 0; i < 28; i++) {
+        const m = new THREE.Mesh(
+          pGeo,
+          new THREE.MeshBasicMaterial({ color: i % 2 === 0 ? 0xe86a33 : 0x38bdf8 })
+        );
+        m.visible = false;
+        scene.add(m);
+        particles.push(m);
+      }
+
+      function updateVfx(kind, t) {
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          if (!kind || kind === "none") {
+            p.visible = false;
+            continue;
+          }
+          p.visible = true;
+          const phase = ((t * 1.8 + i * 0.17) % 1 + 1) % 1;
+          const ang = i * 1.1;
+          if (kind === "sparks") {
+            p.material.color.setHex(i % 2 === 0 ? 0xfbbf24 : 0xe86a33);
+            p.position.set(1.25 - phase * 0.45, 1.35 + Math.sin(ang) * phase * 0.45, -0.35 + Math.cos(ang) * phase * 0.35);
+          } else if (kind === "wire_sparks") {
+            p.material.color.setHex(i % 2 === 0 ? 0xef4444 : 0xfbbf24);
+            p.position.set(Math.sin(ang) * phase * 0.5, 1.35 + Math.cos(ang * 2) * phase * 0.4, -0.65);
+          } else if (kind === "glitter") {
+            p.material.color.setHex(i % 2 === 0 ? 0x38bdf8 : 0xfbbf24);
+            p.position.set(Math.sin(ang + t) * 1.3, 0.5 + phase * 2.2, Math.cos(ang) * 0.8);
+          } else {
+            p.material.color.setHex(0xe2e8f0);
+            p.position.set(Math.sin(ang) * phase * 0.9, 0.15 + phase * 0.6, 0.2 + Math.cos(ang) * 0.6);
+          }
+          const s = 1 - phase * 0.7;
+          p.scale.set(s, s, s);
+        }
+      }
+
+      // ==================== DETERMINISTIC FRAME RENDERER ====================
+      window.renderFrame = async (data) => {
+        const {
+          t,
+          location,
+          camPos,
+          camTarget,
+          fov,
+          doorOpen,
+          buttonPressed,
+          leo,
+          coworker,
+          engineer,
+          leoUrl,
+          coworkerUrl,
+          engineerUrl,
+          vfx,
+          captionUrl,
+          captionScale,
+        } = data;
+
+        // Location visibility & atmosphere
+        lobbyGroup.visible = location === "lobby";
+        elevatorGroup.visible = location === "elevator" || location === "lobby";
+        behindGroup.visible = location === "behind_wall";
+        brainGroup.visible = location === "brain_control";
+
+        if (location === "lobby") {
+          scene.background.setHex(0x93c5fd);
+          scene.fog.color.setHex(0xbfdbfe);
+          scene.fog.density = 0.022;
+          accentLight.color.setHex(0xfff7ed);
+        } else if (location === "elevator") {
+          scene.background.setHex(0x1e293b);
+          scene.fog.color.setHex(0x1e293b);
+          scene.fog.density = 0.03;
+          accentLight.color.setHex(0xe86a33);
+        } else if (location === "behind_wall") {
+          scene.background.setHex(0x090d16);
+          scene.fog.color.setHex(0x090d16);
+          scene.fog.density = 0.04;
+          accentLight.color.setHex(0xef4444);
+        } else {
+          scene.background.setHex(0x0b132b);
+          scene.fog.color.setHex(0x0b132b);
+          scene.fog.density = 0.028;
+          accentLight.color.setHex(0x38bdf8);
+        }
+
+        // Doors & button animation
+        const openOffset = doorOpen * 1.02;
+        leftDoor.position.x = -0.55 - openOffset;
+        rightDoor.position.x = 0.55 + openOffset;
+        closeBtn.position.x = 1.26 + buttonPressed * 0.03;
+        closeBtnMat.emissiveIntensity = buttonPressed > 0.5 ? 2.4 : 1.1;
+
+        // Camera + subtle deterministic handheld shake
+        const shakeX = Math.sin(t * 5.7) * 0.015;
+        const shakeY = Math.cos(t * 4.3) * 0.012;
+        camera.fov = fov || 45;
+        camera.updateProjectionMatrix();
+        camera.position.set(camPos[0] + shakeX, camPos[1] + shakeY, camPos[2]);
+        camera.lookAt(camTarget[0], camTarget[1], camTarget[2]);
+
+        updateChar("leo", leo, leoUrl, t);
+        updateChar("coworker", coworker, coworkerUrl, t);
+        updateChar("engineer", engineer, engineerUrl, t);
+        updateVfx(vfx, t);
+
+        if (captionUrl) {
+          if (captionImg.src !== captionUrl) captionImg.src = captionUrl;
+          captionImg.style.display = "block";
+          captionImg.style.transform = `scale(${captionScale || 1})`;
+        } else {
+          captionImg.style.display = "none";
+        }
+
+        // Wait a microtask for any newly assigned DataURL textures to decode
+        await new Promise((r) => setTimeout(r, 12));
+        composer.render();
+      };
+    </script>
+  </body>
+</html>

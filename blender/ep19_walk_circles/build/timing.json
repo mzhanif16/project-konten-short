@@ -1,0 +1,744 @@
+{
+ "source": "energy",
+ "lines": [
+  {
+   "text": "In this town,",
+   "start": 0.09,
+   "end": 1.16
+  },
+  {
+   "text": "when the",
+   "start": 1.35,
+   "end": 1.92
+  },
+  {
+   "text": "*fog*",
+   "start": 1.92,
+   "end": 2.2
+  },
+  {
+   "text": "rolls in,",
+   "start": 2.2,
+   "end": 2.77
+  },
+  {
+   "text": "nobody can",
+   "start": 3.24,
+   "end": 4.25
+  },
+  {
+   "text": "walk",
+   "start": 4.25,
+   "end": 4.517
+  },
+  {
+   "text": "*straight.*",
+   "start": 4.517,
+   "end": 4.82
+  },
+  {
+   "text": "Not even",
+   "start": 5.34,
+   "end": 6.009
+  },
+  {
+   "text": "the",
+   "start": 6.009,
+   "end": 6.237
+  },
+  {
+   "text": "*mayor.*",
+   "start": 6.237,
+   "end": 6.48
+  },
+  {
+   "text": "Every morning,",
+   "start": 6.88,
+   "end": 7.92
+  },
+  {
+   "text": "people leave",
+   "start": 8.32,
+   "end": 9.234
+  },
+  {
+   "text": "for",
+   "start": 9.234,
+   "end": 9.532
+  },
+  {
+   "text": "*work...*",
+   "start": 9.532,
+   "end": 9.84
+  },
+  {
+   "text": "and somehow",
+   "start": 10.12,
+   "end": 11.118
+  },
+  {
+   "text": "arrive back",
+   "start": 11.118,
+   "end": 11.887
+  },
+  {
+   "text": "at their",
+   "start": 11.887,
+   "end": 12.403
+  },
+  {
+   "text": "*own*",
+   "start": 12.403,
+   "end": 12.657
+  },
+  {
+   "text": "front door.",
+   "start": 12.657,
+   "end": 13.19
+  },
+  {
+   "text": "Everyone blamed",
+   "start": 13.51,
+   "end": 14.701
+  },
+  {
+   "text": "a",
+   "start": 14.701,
+   "end": 14.924
+  },
+  {
+   "text": "*curse.*",
+   "start": 14.924,
+   "end": 15.18
+  },
+  {
+   "text": "But here's",
+   "start": 15.61,
+   "end": 16.336
+  },
+  {
+   "text": "the",
+   "start": 16.336,
+   "end": 16.581
+  },
+  {
+   "text": "*secret.*",
+   "start": 16.581,
+   "end": 17.07
+  },
+  {
+   "text": "Without a",
+   "start": 17.35,
+   "end": 17.964
+  },
+  {
+   "text": "visible",
+   "start": 17.964,
+   "end": 18.572
+  },
+  {
+   "text": "*landmark,*",
+   "start": 18.572,
+   "end": 19.0
+  },
+  {
+   "text": "your legs",
+   "start": 19.41,
+   "end": 20.079
+  },
+  {
+   "text": "never match.",
+   "start": 20.079,
+   "end": 21.06
+  },
+  {
+   "text": "A tiny",
+   "start": 21.26,
+   "end": 21.39
+  },
+  {
+   "text": "two-centimeter",
+   "start": 21.52,
+   "end": 21.98
+  },
+  {
+   "text": "*bias*",
+   "start": 21.98,
+   "end": 22.077
+  },
+  {
+   "text": "bends every",
+   "start": 22.077,
+   "end": 22.444
+  },
+  {
+   "text": "step...",
+   "start": 22.444,
+   "end": 22.54
+  },
+  {
+   "text": "into a",
+   "start": 22.73,
+   "end": 23.989
+  },
+  {
+   "text": "twenty-meter",
+   "start": 23.989,
+   "end": 25.731
+  },
+  {
+   "text": "*circle.*",
+   "start": 25.731,
+   "end": 26.61
+  },
+  {
+   "text": "Want out?",
+   "start": 26.86,
+   "end": 27.57
+  },
+  {
+   "text": "Lock your",
+   "start": 27.88,
+   "end": 28.52
+  },
+  {
+   "text": "*eyes*",
+   "start": 28.52,
+   "end": 28.84
+  },
+  {
+   "text": "on one",
+   "start": 28.84,
+   "end": 29.45
+  },
+  {
+   "text": "distant point.",
+   "start": 29.45,
+   "end": 30.41
+  },
+  {
+   "text": "Milo made it",
+   "start": 30.79,
+   "end": 31.845
+  },
+  {
+   "text": "to",
+   "start": 31.845,
+   "end": 32.105
+  },
+  {
+   "text": "*school.*",
+   "start": 32.105,
+   "end": 32.4
+  },
+  {
+   "text": "The mayor?",
+   "start": 32.63,
+   "end": 33.37
+  },
+  {
+   "text": "Still circling",
+   "start": 33.53,
+   "end": 34.661
+  },
+  {
+   "text": "that",
+   "start": 34.661,
+   "end": 35.034
+  },
+  {
+   "text": "*trash can.*",
+   "start": 35.034,
+   "end": 35.78
+  }
+ ],
+ "total": 35.999,
+ "words": [
+  {
+   "w": "In",
+   "start": 0.09,
+   "end": 0.431,
+   "line": 0
+  },
+  {
+   "w": "this",
+   "start": 0.431,
+   "end": 0.795,
+   "line": 0
+  },
+  {
+   "w": "town,",
+   "start": 0.795,
+   "end": 1.16,
+   "line": 0
+  },
+  {
+   "w": "when",
+   "start": 1.35,
+   "end": 1.64,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 1.64,
+   "end": 1.92,
+   "line": 1
+  },
+  {
+   "w": "fog",
+   "start": 1.92,
+   "end": 2.2,
+   "line": 2
+  },
+  {
+   "w": "rolls",
+   "start": 2.2,
+   "end": 2.499,
+   "line": 3
+  },
+  {
+   "w": "in,",
+   "start": 2.499,
+   "end": 2.77,
+   "line": 3
+  },
+  {
+   "w": "nobody",
+   "start": 3.24,
+   "end": 3.991,
+   "line": 4
+  },
+  {
+   "w": "can",
+   "start": 3.991,
+   "end": 4.25,
+   "line": 4
+  },
+  {
+   "w": "walk",
+   "start": 4.25,
+   "end": 4.517,
+   "line": 5
+  },
+  {
+   "w": "straight.",
+   "start": 4.517,
+   "end": 4.82,
+   "line": 6
+  },
+  {
+   "w": "Not",
+   "start": 5.34,
+   "end": 5.568,
+   "line": 7
+  },
+  {
+   "w": "even",
+   "start": 5.568,
+   "end": 6.009,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 6.009,
+   "end": 6.237,
+   "line": 8
+  },
+  {
+   "w": "mayor.",
+   "start": 6.237,
+   "end": 6.48,
+   "line": 9
+  },
+  {
+   "w": "Every",
+   "start": 6.88,
+   "end": 7.488,
+   "line": 10
+  },
+  {
+   "w": "morning,",
+   "start": 7.488,
+   "end": 7.92,
+   "line": 10
+  },
+  {
+   "w": "people",
+   "start": 8.32,
+   "end": 8.916,
+   "line": 11
+  },
+  {
+   "w": "leave",
+   "start": 8.916,
+   "end": 9.234,
+   "line": 11
+  },
+  {
+   "w": "for",
+   "start": 9.234,
+   "end": 9.532,
+   "line": 12
+  },
+  {
+   "w": "work...",
+   "start": 9.532,
+   "end": 9.84,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "start": 10.12,
+   "end": 10.374,
+   "line": 14
+  },
+  {
+   "w": "somehow",
+   "start": 10.374,
+   "end": 11.118,
+   "line": 14
+  },
+  {
+   "w": "arrive",
+   "start": 11.118,
+   "end": 11.625,
+   "line": 15
+  },
+  {
+   "w": "back",
+   "start": 11.625,
+   "end": 11.887,
+   "line": 15
+  },
+  {
+   "w": "at",
+   "start": 11.887,
+   "end": 12.132,
+   "line": 16
+  },
+  {
+   "w": "their",
+   "start": 12.132,
+   "end": 12.403,
+   "line": 16
+  },
+  {
+   "w": "own",
+   "start": 12.403,
+   "end": 12.657,
+   "line": 17
+  },
+  {
+   "w": "front",
+   "start": 12.657,
+   "end": 12.928,
+   "line": 18
+  },
+  {
+   "w": "door.",
+   "start": 12.928,
+   "end": 13.19,
+   "line": 18
+  },
+  {
+   "w": "Everyone",
+   "start": 13.51,
+   "end": 14.221,
+   "line": 19
+  },
+  {
+   "w": "blamed",
+   "start": 14.221,
+   "end": 14.701,
+   "line": 19
+  },
+  {
+   "w": "a",
+   "start": 14.701,
+   "end": 14.924,
+   "line": 20
+  },
+  {
+   "w": "curse.",
+   "start": 14.924,
+   "end": 15.18,
+   "line": 21
+  },
+  {
+   "w": "But",
+   "start": 15.61,
+   "end": 15.855,
+   "line": 22
+  },
+  {
+   "w": "here's",
+   "start": 15.855,
+   "end": 16.336,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "start": 16.336,
+   "end": 16.581,
+   "line": 23
+  },
+  {
+   "w": "secret.",
+   "start": 16.581,
+   "end": 17.07,
+   "line": 24
+  },
+  {
+   "w": "Without",
+   "start": 17.35,
+   "end": 17.771,
+   "line": 25
+  },
+  {
+   "w": "a",
+   "start": 17.771,
+   "end": 17.964,
+   "line": 25
+  },
+  {
+   "w": "visible",
+   "start": 17.964,
+   "end": 18.572,
+   "line": 26
+  },
+  {
+   "w": "landmark,",
+   "start": 18.572,
+   "end": 19.0,
+   "line": 27
+  },
+  {
+   "w": "your",
+   "start": 19.41,
+   "end": 19.744,
+   "line": 28
+  },
+  {
+   "w": "legs",
+   "start": 19.744,
+   "end": 20.079,
+   "line": 28
+  },
+  {
+   "w": "never",
+   "start": 20.079,
+   "end": 20.715,
+   "line": 29
+  },
+  {
+   "w": "match.",
+   "start": 20.715,
+   "end": 21.06,
+   "line": 29
+  },
+  {
+   "w": "A",
+   "start": 21.26,
+   "end": 21.31,
+   "line": 30
+  },
+  {
+   "w": "tiny",
+   "start": 21.302,
+   "end": 21.39,
+   "line": 30
+  },
+  {
+   "w": "two",
+   "start": 21.52,
+   "end": 21.613,
+   "line": 31
+  },
+  {
+   "w": "centimeter",
+   "start": 21.613,
+   "end": 21.98,
+   "line": 31
+  },
+  {
+   "w": "bias",
+   "start": 21.98,
+   "end": 22.077,
+   "line": 32
+  },
+  {
+   "w": "bends",
+   "start": 22.077,
+   "end": 22.176,
+   "line": 33
+  },
+  {
+   "w": "every",
+   "start": 22.176,
+   "end": 22.444,
+   "line": 33
+  },
+  {
+   "w": "step...",
+   "start": 22.444,
+   "end": 22.54,
+   "line": 34
+  },
+  {
+   "w": "into",
+   "start": 22.73,
+   "end": 23.579,
+   "line": 35
+  },
+  {
+   "w": "a",
+   "start": 23.579,
+   "end": 23.989,
+   "line": 35
+  },
+  {
+   "w": "twenty",
+   "start": 23.989,
+   "end": 24.867,
+   "line": 36
+  },
+  {
+   "w": "meter",
+   "start": 24.867,
+   "end": 25.731,
+   "line": 36
+  },
+  {
+   "w": "circle.",
+   "start": 25.731,
+   "end": 26.61,
+   "line": 37
+  },
+  {
+   "w": "Want",
+   "start": 26.86,
+   "end": 27.221,
+   "line": 38
+  },
+  {
+   "w": "out?",
+   "start": 27.221,
+   "end": 27.57,
+   "line": 38
+  },
+  {
+   "w": "Lock",
+   "start": 27.88,
+   "end": 28.2,
+   "line": 39
+  },
+  {
+   "w": "your",
+   "start": 28.2,
+   "end": 28.52,
+   "line": 39
+  },
+  {
+   "w": "eyes",
+   "start": 28.52,
+   "end": 28.84,
+   "line": 40
+  },
+  {
+   "w": "on",
+   "start": 28.84,
+   "end": 29.14,
+   "line": 41
+  },
+  {
+   "w": "one",
+   "start": 29.14,
+   "end": 29.45,
+   "line": 41
+  },
+  {
+   "w": "distant",
+   "start": 29.45,
+   "end": 30.079,
+   "line": 42
+  },
+  {
+   "w": "point.",
+   "start": 30.079,
+   "end": 30.41,
+   "line": 42
+  },
+  {
+   "w": "Milo",
+   "start": 30.79,
+   "end": 31.309,
+   "line": 43
+  },
+  {
+   "w": "made",
+   "start": 31.309,
+   "end": 31.586,
+   "line": 43
+  },
+  {
+   "w": "it",
+   "start": 31.586,
+   "end": 31.845,
+   "line": 43
+  },
+  {
+   "w": "to",
+   "start": 31.845,
+   "end": 32.105,
+   "line": 44
+  },
+  {
+   "w": "school.",
+   "start": 32.105,
+   "end": 32.4,
+   "line": 45
+  },
+  {
+   "w": "The",
+   "start": 32.63,
+   "end": 32.988,
+   "line": 46
+  },
+  {
+   "w": "mayor?",
+   "start": 32.988,
+   "end": 33.37,
+   "line": 46
+  },
+  {
+   "w": "Still",
+   "start": 33.53,
+   "end": 33.915,
+   "line": 47
+  },
+  {
+   "w": "circling",
+   "start": 33.915,
+   "end": 34.661,
+   "line": 47
+  },
+  {
+   "w": "that",
+   "start": 34.661,
+   "end": 35.034,
+   "line": 48
+  },
+  {
+   "w": "trash",
+   "start": 35.034,
+   "end": 35.419,
+   "line": 49
+  },
+  {
+   "w": "can.",
+   "start": 35.419,
+   "end": 35.78,
+   "line": 49
+  }
+ ]
+}

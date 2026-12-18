@@ -1,0 +1,150 @@
+{
+  "title": "Why Humans Walk in Circles",
+  "look": "overcast",
+  "format": { "w": 1080, "h": 1920, "fps": 30 },
+  "engine": "EEVEE",
+  "caption_mode": "word",
+  "movers": ["trash_can", "chalk_circle"],
+  "cast": {
+    "milo": {
+      "kid": true,
+      "skin": "light",
+      "shirt": "#f2c14e",
+      "pants": "#3a4a6b",
+      "hair": "spiky",
+      "hair_color": "#2a1a10",
+      "face": "neutral",
+      "acc": ["backpack"]
+    },
+    "mayor": {
+      "skin": "tan",
+      "shirt": "#2b2d42",
+      "pants": "#1d1d24",
+      "hair": "slick",
+      "hair_color": "#555555",
+      "face": "smirk",
+      "acc": ["tophat"],
+      "beard": true
+    },
+    "baker": {
+      "skin": "light",
+      "shirt": "#ecf0f1",
+      "pants": "#34495e",
+      "hair": "bun",
+      "hair_color": "#5c3317",
+      "face": "confused"
+    },
+    "cop": {
+      "skin": "brown",
+      "shirt": "#2980b9",
+      "pants": "#1a252f",
+      "hair": "short",
+      "hair_color": "#111111",
+      "face": "confused",
+      "acc": ["cap"]
+    }
+  },
+  "shots": [
+    {
+      "lines": ["In this town,", "when the", "*fog*", "rolls in,"],
+      "place": { "milo": "corner" },
+      "do": [
+        { "a": "milo", "d": "walk", "to": "milo_mid", "at": 0, "dur": 3.5 }
+      ],
+      "camera": { "on": "milo", "shot": "wide", "side": "front-right", "move": "push" }
+    },
+    {
+      "lines": ["nobody can", "walk", "*straight.*"],
+      "place": { "mayor": "mayor_start" },
+      "do": [
+        { "a": "mayor", "d": "walk", "to": "trash_spot", "at": 0, "dur": 2.6 },
+        { "a": "mayor", "d": "face", "expr": "smirk", "at": 0 }
+      ],
+      "camera": { "on": "mayor", "shot": "medium", "side": "front-right", "move": "track-right" }
+    },
+    {
+      "lines": ["Not even", "the", "*mayor.*"],
+      "do": [
+        { "a": "mayor", "d": "face", "expr": "shock", "at": 0.2 },
+        { "a": "mayor", "d": "act", "name": "scared", "at": 0.2 }
+      ],
+      "camera": { "on": ["mayor", "trash_can"], "shot": "medium", "side": "front-left", "move": "push" },
+      "fx": [{ "punch": 0.14, "at": "~mayor" }]
+    },
+    {
+      "lines": ["Every morning,", "people leave", "for", "*work...*"],
+      "place": { "baker": "plaza_left", "cop": "plaza_right" },
+      "do": [
+        { "a": "baker", "d": "walk", "to": "plaza_top", "at": 0, "dur": 3.2 },
+        { "a": "cop", "d": "walk", "to": "plaza_bottom", "at": 0, "dur": 3.2 }
+      ],
+      "camera": { "pos": [-14, -6, 18], "look": [0, 6, 0.5], "shot": "establishing", "angle": "high", "move": "crane-up" }
+    },
+    {
+      "lines": ["and somehow", "arrive back", "at their", "*own*", "front door."],
+      "do": [
+        { "a": "baker", "d": "walk", "to": "plaza_left", "at": 0, "dur": 3.2 },
+        { "a": "baker", "d": "face", "expr": "confused", "at": 0.3 },
+        { "a": "cop", "d": "face", "expr": "confused", "at": 0.5 }
+      ],
+      "camera": { "on": "baker", "shot": "medium", "side": "front-left", "move": "orbit-left" }
+    },
+    {
+      "lines": ["Everyone blamed", "a", "*curse.*"],
+      "do": [
+        { "a": "milo", "d": "face", "expr": "confused", "at": 0 },
+        { "a": "milo", "d": "act", "name": "think", "at": 0.1, "hold": true }
+      ],
+      "camera": { "on": "milo", "shot": "close", "side": "front", "move": "push" }
+    },
+    {
+      "lines": ["But here's", "the", "*secret.*"],
+      "do": [
+        { "a": "milo", "d": "walk", "to": "milo_step", "at": 0, "dur": 2.4 }
+      ],
+      "camera": { "on": "milo", "shot": "full", "angle": "low", "side": "front-left", "move": "push" }
+    },
+    {
+      "lines": ["Without a", "visible", "*landmark,*", "your legs", "never match."],
+      "do": [
+        { "a": "milo", "d": "act", "name": "look_down", "at": 0.3 }
+      ],
+      "camera": { "pos": [-9, 2, 12], "look": [0, 6, 0.2], "shot": "wide", "angle": "high", "move": "crane-up" }
+    },
+    {
+      "lines": ["A tiny", "two-centimeter", "*bias*", "bends every", "step..."],
+      "do": [
+        { "a": "milo", "d": "face", "expr": "smile", "at": 0.2 },
+        { "a": "milo", "d": "act", "name": "point", "at": 0.3 }
+      ],
+      "camera": { "on": "milo", "shot": "close", "side": "front", "move": "push" }
+    },
+    {
+      "lines": ["into a", "twenty-meter", "*circle.*"],
+      "do": [
+        { "a": "mayor", "d": "walk", "to": "plaza_top", "at": 0, "dur": 2.5 },
+        { "a": "baker", "d": "walk", "to": "plaza_right", "at": 0, "dur": 2.5 }
+      ],
+      "camera": { "pos": [12, -4, 16], "look": [0, 6, 0.5], "shot": "establishing", "angle": "high", "move": "orbit-right" }
+    },
+    {
+      "lines": ["Want out?", "Lock your", "*eyes*", "on one", "distant point."],
+      "look": "golden",
+      "do": [
+        { "a": "milo", "d": "turn", "to": "clock_tower", "at": 0.1 },
+        { "a": "milo", "d": "act", "name": "look_up", "at": 0.3 },
+        { "a": "milo", "d": "face", "expr": "determined", "at": 0.4 }
+      ],
+      "camera": { "pos": [-9.2, -5.5, 2.4], "look": [0.0, 20.0, 6.5], "shot": "wide", "angle": "low", "move": "push" }
+    },
+    {
+      "lines": ["Milo made it", "to", "*school.*", "The mayor?", "Still circling", "that", "*trash can.*"],
+      "do": [
+        { "a": "milo", "d": "walk", "to": "far_walk", "at": 0, "dur": 4.2 },
+        { "a": "milo", "d": "face", "expr": "happy", "at": 0.2 },
+        { "a": "mayor", "d": "spin", "at": 0.3, "dur": 4.0 }
+      ],
+      "camera": { "on": "milo", "shot": "wide", "side": "front-right", "move": "pull" }
+    }
+  ]
+}

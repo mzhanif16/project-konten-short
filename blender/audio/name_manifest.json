@@ -1,0 +1,596 @@
+{
+  "durationSec": 48.921,
+  "lines": [
+    {
+      "id": "01a",
+      "scene": "scene1_handshake",
+      "text": "Ever shake someone's hand, smile politely, and instantly forget their name two seconds after they say it?",
+      "startSec": 0.1,
+      "endSec": 8.123,
+      "pauseAfter": 0.22
+    },
+    {
+      "id": "02a",
+      "scene": "scene2_bandwidth",
+      "text": "You don't have a bad memory.",
+      "startSec": 8.343,
+      "endSec": 10.52,
+      "pauseAfter": 0.18
+    },
+    {
+      "id": "02b",
+      "scene": "scene2_bandwidth",
+      "text": "You just got hit by the next-in-line effect.",
+      "startSec": 10.7,
+      "endSec": 13.938,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "02c",
+      "scene": "scene2_bandwidth",
+      "text": "While they're introducing themselves, your brain isn't actually listening, it's burning ninety-five percent of its bandwidth rehearsing your own name and worrying about looking normal.",
+      "startSec": 14.178,
+      "endSec": 28.405,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "02d",
+      "scene": "scene2_bandwidth",
+      "text": "So their name never even gets saved.",
+      "startSec": 28.645,
+      "endSec": 31.475,
+      "pauseAfter": 0.26
+    },
+    {
+      "id": "03a",
+      "scene": "scene3_echo",
+      "text": "Want to lock it in effortlessly?",
+      "startSec": 31.735,
+      "endSec": 34.257,
+      "pauseAfter": 0.18
+    },
+    {
+      "id": "03b",
+      "scene": "scene3_echo",
+      "text": "Say their name back once in your very next sentence, Nice to meet you, Alex.",
+      "startSec": 34.437,
+      "endSec": 40.347,
+      "pauseAfter": 0.24
+    },
+    {
+      "id": "04a",
+      "scene": "scene4_payoff",
+      "text": "That tiny echo forces your brain to switch from autopilot to active storage, so the name actually sticks.",
+      "startSec": 40.587,
+      "endSec": 48.721,
+      "pauseAfter": 0.2
+    }
+  ],
+  "words": [
+    {
+      "word": "Ever",
+      "startSec": 0.0,
+      "endSec": 0.48
+    },
+    {
+      "word": "shake",
+      "startSec": 0.48,
+      "endSec": 0.78
+    },
+    {
+      "word": "someone's",
+      "startSec": 0.78,
+      "endSec": 1.38
+    },
+    {
+      "word": "hand,",
+      "startSec": 1.38,
+      "endSec": 1.66
+    },
+    {
+      "word": "smile",
+      "startSec": 2.06,
+      "endSec": 2.56
+    },
+    {
+      "word": "politely,",
+      "startSec": 2.56,
+      "endSec": 3.04
+    },
+    {
+      "word": "and",
+      "startSec": 3.84,
+      "endSec": 3.9
+    },
+    {
+      "word": "instantly",
+      "startSec": 3.9,
+      "endSec": 4.44
+    },
+    {
+      "word": "forget",
+      "startSec": 4.44,
+      "endSec": 4.88
+    },
+    {
+      "word": "their",
+      "startSec": 4.88,
+      "endSec": 5.32
+    },
+    {
+      "word": "name",
+      "startSec": 5.32,
+      "endSec": 5.66
+    },
+    {
+      "word": "two",
+      "startSec": 5.66,
+      "endSec": 6.18
+    },
+    {
+      "word": "seconds",
+      "startSec": 6.18,
+      "endSec": 6.64
+    },
+    {
+      "word": "after",
+      "startSec": 6.64,
+      "endSec": 7.26
+    },
+    {
+      "word": "they",
+      "startSec": 7.26,
+      "endSec": 7.52
+    },
+    {
+      "word": "say",
+      "startSec": 7.52,
+      "endSec": 7.74
+    },
+    {
+      "word": "it.",
+      "startSec": 7.74,
+      "endSec": 8.02
+    },
+    {
+      "word": "You",
+      "startSec": 8.44,
+      "endSec": 8.66
+    },
+    {
+      "word": "don't",
+      "startSec": 8.66,
+      "endSec": 9.14
+    },
+    {
+      "word": "have",
+      "startSec": 9.14,
+      "endSec": 9.34
+    },
+    {
+      "word": "a",
+      "startSec": 9.34,
+      "endSec": 9.46
+    },
+    {
+      "word": "bad",
+      "startSec": 9.46,
+      "endSec": 9.76
+    },
+    {
+      "word": "memory.",
+      "startSec": 9.76,
+      "endSec": 10.2
+    },
+    {
+      "word": "You",
+      "startSec": 10.66,
+      "endSec": 10.82
+    },
+    {
+      "word": "just",
+      "startSec": 10.82,
+      "endSec": 11.06
+    },
+    {
+      "word": "got",
+      "startSec": 11.06,
+      "endSec": 11.28
+    },
+    {
+      "word": "hit",
+      "startSec": 11.28,
+      "endSec": 11.48
+    },
+    {
+      "word": "by",
+      "startSec": 11.48,
+      "endSec": 11.72
+    },
+    {
+      "word": "the",
+      "startSec": 11.72,
+      "endSec": 11.84
+    },
+    {
+      "word": "next.",
+      "startSec": 11.84,
+      "endSec": 12.06
+    },
+    {
+      "word": "In",
+      "startSec": 12.76,
+      "endSec": 13.04
+    },
+    {
+      "word": "-line",
+      "startSec": 13.04,
+      "endSec": 13.24
+    },
+    {
+      "word": "effect.",
+      "startSec": 13.24,
+      "endSec": 13.58
+    },
+    {
+      "word": "While",
+      "startSec": 14.22,
+      "endSec": 14.5
+    },
+    {
+      "word": "they're",
+      "startSec": 14.5,
+      "endSec": 14.72
+    },
+    {
+      "word": "introducing",
+      "startSec": 14.72,
+      "endSec": 15.1
+    },
+    {
+      "word": "themselves,",
+      "startSec": 15.1,
+      "endSec": 15.62
+    },
+    {
+      "word": "your",
+      "startSec": 16.56,
+      "endSec": 17.1
+    },
+    {
+      "word": "brain",
+      "startSec": 17.1,
+      "endSec": 17.42
+    },
+    {
+      "word": "isn't",
+      "startSec": 17.42,
+      "endSec": 17.92
+    },
+    {
+      "word": "actually",
+      "startSec": 17.92,
+      "endSec": 18.24
+    },
+    {
+      "word": "listening.",
+      "startSec": 18.24,
+      "endSec": 18.76
+    },
+    {
+      "word": "It's",
+      "startSec": 19.62,
+      "endSec": 19.9
+    },
+    {
+      "word": "burning",
+      "startSec": 19.9,
+      "endSec": 20.28
+    },
+    {
+      "word": "90.",
+      "startSec": 20.28,
+      "endSec": 20.74
+    },
+    {
+      "word": "Five",
+      "startSec": 21.62,
+      "endSec": 22.02
+    },
+    {
+      "word": "percent",
+      "startSec": 22.02,
+      "endSec": 22.54
+    },
+    {
+      "word": "of",
+      "startSec": 22.54,
+      "endSec": 22.82
+    },
+    {
+      "word": "its",
+      "startSec": 22.82,
+      "endSec": 22.94
+    },
+    {
+      "word": "bandwidth",
+      "startSec": 22.94,
+      "endSec": 23.5
+    },
+    {
+      "word": "rehearsing",
+      "startSec": 23.5,
+      "endSec": 24.42
+    },
+    {
+      "word": "your",
+      "startSec": 24.42,
+      "endSec": 24.58
+    },
+    {
+      "word": "own",
+      "startSec": 24.58,
+      "endSec": 24.92
+    },
+    {
+      "word": "name",
+      "startSec": 24.92,
+      "endSec": 25.32
+    },
+    {
+      "word": "and",
+      "startSec": 25.32,
+      "endSec": 26.18
+    },
+    {
+      "word": "worrying",
+      "startSec": 26.18,
+      "endSec": 26.66
+    },
+    {
+      "word": "about",
+      "startSec": 26.66,
+      "endSec": 27.18
+    },
+    {
+      "word": "looking",
+      "startSec": 27.18,
+      "endSec": 27.6
+    },
+    {
+      "word": "normal.",
+      "startSec": 27.6,
+      "endSec": 28.12
+    },
+    {
+      "word": "So",
+      "startSec": 28.12,
+      "endSec": 28.84
+    },
+    {
+      "word": "their",
+      "startSec": 28.84,
+      "endSec": 29.1
+    },
+    {
+      "word": "name",
+      "startSec": 29.1,
+      "endSec": 29.46
+    },
+    {
+      "word": "never",
+      "startSec": 29.46,
+      "endSec": 29.94
+    },
+    {
+      "word": "even",
+      "startSec": 29.94,
+      "endSec": 30.32
+    },
+    {
+      "word": "gets",
+      "startSec": 30.32,
+      "endSec": 30.54
+    },
+    {
+      "word": "saved.",
+      "startSec": 30.54,
+      "endSec": 31.08
+    },
+    {
+      "word": "Want",
+      "startSec": 32.08,
+      "endSec": 32.4
+    },
+    {
+      "word": "to",
+      "startSec": 32.4,
+      "endSec": 32.64
+    },
+    {
+      "word": "lock",
+      "startSec": 32.64,
+      "endSec": 32.94
+    },
+    {
+      "word": "it",
+      "startSec": 32.94,
+      "endSec": 33.16
+    },
+    {
+      "word": "in",
+      "startSec": 33.16,
+      "endSec": 33.26
+    },
+    {
+      "word": "effortlessly?",
+      "startSec": 33.26,
+      "endSec": 33.56
+    },
+    {
+      "word": "Say",
+      "startSec": 34.56,
+      "endSec": 34.6
+    },
+    {
+      "word": "their",
+      "startSec": 34.6,
+      "endSec": 34.8
+    },
+    {
+      "word": "name",
+      "startSec": 34.8,
+      "endSec": 35.04
+    },
+    {
+      "word": "back",
+      "startSec": 35.04,
+      "endSec": 35.32
+    },
+    {
+      "word": "once",
+      "startSec": 35.32,
+      "endSec": 35.84
+    },
+    {
+      "word": "in",
+      "startSec": 35.84,
+      "endSec": 36.18
+    },
+    {
+      "word": "your",
+      "startSec": 36.18,
+      "endSec": 36.32
+    },
+    {
+      "word": "very",
+      "startSec": 36.32,
+      "endSec": 36.56
+    },
+    {
+      "word": "next",
+      "startSec": 36.56,
+      "endSec": 36.92
+    },
+    {
+      "word": "sentence.",
+      "startSec": 36.92,
+      "endSec": 37.48
+    },
+    {
+      "word": "Nice",
+      "startSec": 38.16,
+      "endSec": 38.44
+    },
+    {
+      "word": "to",
+      "startSec": 38.44,
+      "endSec": 38.76
+    },
+    {
+      "word": "meet",
+      "startSec": 38.76,
+      "endSec": 38.96
+    },
+    {
+      "word": "you,",
+      "startSec": 38.96,
+      "endSec": 39.3
+    },
+    {
+      "word": "Alex.",
+      "startSec": 39.56,
+      "endSec": 39.82
+    },
+    {
+      "word": "That",
+      "startSec": 40.76,
+      "endSec": 40.86
+    },
+    {
+      "word": "tiny",
+      "startSec": 40.86,
+      "endSec": 41.28
+    },
+    {
+      "word": "echo",
+      "startSec": 41.28,
+      "endSec": 41.7
+    },
+    {
+      "word": "forces",
+      "startSec": 41.7,
+      "endSec": 42.04
+    },
+    {
+      "word": "your",
+      "startSec": 42.04,
+      "endSec": 42.4
+    },
+    {
+      "word": "brain",
+      "startSec": 42.4,
+      "endSec": 42.78
+    },
+    {
+      "word": "to",
+      "startSec": 42.78,
+      "endSec": 43.3
+    },
+    {
+      "word": "switch",
+      "startSec": 43.3,
+      "endSec": 43.62
+    },
+    {
+      "word": "from",
+      "startSec": 43.62,
+      "endSec": 43.88
+    },
+    {
+      "word": "autopilot",
+      "startSec": 43.88,
+      "endSec": 44.58
+    },
+    {
+      "word": "to",
+      "startSec": 44.58,
+      "endSec": 44.9
+    },
+    {
+      "word": "active",
+      "startSec": 44.9,
+      "endSec": 45.24
+    },
+    {
+      "word": "storage.",
+      "startSec": 45.24,
+      "endSec": 45.66
+    },
+    {
+      "word": "So",
+      "startSec": 46.62,
+      "endSec": 46.78
+    },
+    {
+      "word": "the",
+      "startSec": 46.78,
+      "endSec": 46.94
+    },
+    {
+      "word": "name",
+      "startSec": 46.94,
+      "endSec": 47.28
+    },
+    {
+      "word": "actually",
+      "startSec": 47.28,
+      "endSec": 47.76
+    },
+    {
+      "word": "sticks.",
+      "startSec": 47.76,
+      "endSec": 48.22
+    }
+  ]
+}
