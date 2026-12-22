@@ -1,0 +1,497 @@
+[
+  {
+    "text": "Imagine",
+    "s": 0.0,
+    "e": 0.64
+  },
+  {
+    "text": "laying heavy",
+    "s": 0.64,
+    "e": 1.42
+  },
+  {
+    "text": "steel train",
+    "s": 1.42,
+    "e": 2.26
+  },
+  {
+    "text": "tracks",
+    "s": 2.26,
+    "e": 2.7
+  },
+  {
+    "text": "straight onto",
+    "s": 2.7,
+    "e": 3.74
+  },
+  {
+    "text": "soft dirt,",
+    "s": 3.74,
+    "e": 4.62
+  },
+  {
+    "text": "and on",
+    "s": 5.24,
+    "e": 5.56
+  },
+  {
+    "text": "the very",
+    "s": 5.56,
+    "e": 5.98
+  },
+  {
+    "text": "first pass",
+    "s": 5.98,
+    "e": 6.7
+  },
+  {
+    "text": "the train",
+    "s": 6.7,
+    "e": 7.28
+  },
+  {
+    "text": "sinks",
+    "s": 7.28,
+    "e": 7.62
+  },
+  {
+    "text": "straight into",
+    "s": 7.62,
+    "e": 8.88
+  },
+  {
+    "text": "the mud,",
+    "s": 8.88,
+    "e": 9.34
+  },
+  {
+    "text": "because a",
+    "s": 9.66,
+    "e": 10.28
+  },
+  {
+    "text": "speeding",
+    "s": 10.28,
+    "e": 10.72
+  },
+  {
+    "text": "locomotive",
+    "s": 10.72,
+    "e": 11.54
+  },
+  {
+    "text": "weighs over",
+    "s": 11.54,
+    "e": 12.38
+  },
+  {
+    "text": "100 tons,",
+    "s": 12.38,
+    "e": 13.48
+  },
+  {
+    "text": "crushing",
+    "s": 13.98,
+    "e": 14.46
+  },
+  {
+    "text": "plain soil",
+    "s": 14.46,
+    "e": 15.4
+  },
+  {
+    "text": "until the",
+    "s": 15.4,
+    "e": 16.28
+  },
+  {
+    "text": "rails twist",
+    "s": 16.28,
+    "e": 16.96
+  },
+  {
+    "text": "out of",
+    "s": 16.96,
+    "e": 17.52
+  },
+  {
+    "text": "shape.",
+    "s": 17.52,
+    "e": 17.82
+  },
+  {
+    "text": "So you",
+    "s": 18.38,
+    "e": 18.8
+  },
+  {
+    "text": "try smooth",
+    "s": 18.8,
+    "e": 19.64
+  },
+  {
+    "text": "round river",
+    "s": 19.64,
+    "e": 20.52
+  },
+  {
+    "text": "pebbles",
+    "s": 20.52,
+    "e": 21.08
+  },
+  {
+    "text": "instead, yet",
+    "s": 21.08,
+    "e": 22.42
+  },
+  {
+    "text": "they roll",
+    "s": 22.42,
+    "e": 22.82
+  },
+  {
+    "text": "apart like",
+    "s": 22.82,
+    "e": 23.84
+  },
+  {
+    "text": "marbles the",
+    "s": 23.84,
+    "e": 24.58
+  },
+  {
+    "text": "moment the",
+    "s": 24.58,
+    "e": 25.34
+  },
+  {
+    "text": "wheels hit.",
+    "s": 25.34,
+    "e": 26.06
+  },
+  {
+    "text": "That is",
+    "s": 26.06,
+    "e": 27.02
+  },
+  {
+    "text": "why engineers",
+    "s": 27.02,
+    "e": 27.84
+  },
+  {
+    "text": "dump a",
+    "s": 27.84,
+    "e": 28.94
+  },
+  {
+    "text": "thick bed",
+    "s": 28.94,
+    "e": 29.58
+  },
+  {
+    "text": "of sharp,",
+    "s": 29.58,
+    "e": 29.98
+  },
+  {
+    "text": "jagged",
+    "s": 30.48,
+    "e": 30.98
+  },
+  {
+    "text": "crushed",
+    "s": 30.98,
+    "e": 31.24
+  },
+  {
+    "text": "granite",
+    "s": 31.24,
+    "e": 31.78
+  },
+  {
+    "text": "underneath",
+    "s": 31.78,
+    "e": 32.36
+  },
+  {
+    "text": "wooden",
+    "s": 32.36,
+    "e": 32.9
+  },
+  {
+    "text": "sleepers.",
+    "s": 32.9,
+    "e": 33.56
+  },
+  {
+    "text": "This is",
+    "s": 33.94,
+    "e": 34.46
+  },
+  {
+    "text": "called",
+    "s": 34.46,
+    "e": 34.72
+  },
+  {
+    "text": "Railroad",
+    "s": 34.72,
+    "e": 35.14
+  },
+  {
+    "text": "Ballast.",
+    "s": 35.14,
+    "e": 36.02
+  },
+  {
+    "text": "because every",
+    "s": 36.4,
+    "e": 37.3
+  },
+  {
+    "text": "stone has",
+    "s": 37.3,
+    "e": 38.16
+  },
+  {
+    "text": "rough angled",
+    "s": 38.16,
+    "e": 39.02
+  },
+  {
+    "text": "edges.",
+    "s": 39.02,
+    "e": 39.58
+  },
+  {
+    "text": "They",
+    "s": 40.16,
+    "e": 40.38
+  },
+  {
+    "text": "physically",
+    "s": 40.38,
+    "e": 40.86
+  },
+  {
+    "text": "lock together",
+    "s": 40.86,
+    "e": 41.8
+  },
+  {
+    "text": "like a",
+    "s": 41.8,
+    "e": 42.26
+  },
+  {
+    "text": "3D puzzle,",
+    "s": 42.26,
+    "e": 43.32
+  },
+  {
+    "text": "spreading the",
+    "s": 44.04,
+    "e": 44.94
+  },
+  {
+    "text": "massive",
+    "s": 44.94,
+    "e": 45.42
+  },
+  {
+    "text": "weight",
+    "s": 45.42,
+    "e": 45.8
+  },
+  {
+    "text": "outward into",
+    "s": 45.8,
+    "e": 46.78
+  },
+  {
+    "text": "the ground.",
+    "s": 46.78,
+    "e": 47.34
+  },
+  {
+    "text": "Then a",
+    "s": 47.92,
+    "e": 48.42
+  },
+  {
+    "text": "brutal",
+    "s": 48.42,
+    "e": 48.68
+  },
+  {
+    "text": "rainstorm",
+    "s": 48.68,
+    "e": 49.44
+  },
+  {
+    "text": "hits, yet",
+    "s": 49.44,
+    "e": 50.94
+  },
+  {
+    "text": "the gaps",
+    "s": 50.94,
+    "e": 51.28
+  },
+  {
+    "text": "between those",
+    "s": 51.28,
+    "e": 52.06
+  },
+  {
+    "text": "rocks let",
+    "s": 52.06,
+    "e": 52.86
+  },
+  {
+    "text": "water drain",
+    "s": 52.86,
+    "e": 53.62
+  },
+  {
+    "text": "straight",
+    "s": 53.62,
+    "e": 54.08
+  },
+  {
+    "text": "through so",
+    "s": 54.08,
+    "e": 54.76
+  },
+  {
+    "text": "the tracks",
+    "s": 54.76,
+    "e": 55.24
+  },
+  {
+    "text": "never flood",
+    "s": 55.24,
+    "e": 56.48
+  },
+  {
+    "text": "or rot.",
+    "s": 56.48,
+    "e": 57.24
+  },
+  {
+    "text": "Now the",
+    "s": 57.84,
+    "e": 58.2
+  },
+  {
+    "text": "express train",
+    "s": 58.2,
+    "e": 59.0
+  },
+  {
+    "text": "rockets",
+    "s": 59.0,
+    "e": 59.32
+  },
+  {
+    "text": "across",
+    "s": 59.32,
+    "e": 59.8
+  },
+  {
+    "text": "smoothly,",
+    "s": 59.8,
+    "e": 60.3
+  },
+  {
+    "text": "steady as",
+    "s": 60.92,
+    "e": 61.64
+  },
+  {
+    "text": "steel.",
+    "s": 61.64,
+    "e": 62.02
+  },
+  {
+    "text": "Congrats, you",
+    "s": 62.68,
+    "e": 63.74
+  },
+  {
+    "text": "just built",
+    "s": 63.74,
+    "e": 64.22
+  },
+  {
+    "text": "an unshakable",
+    "s": 64.22,
+    "e": 65.2
+  },
+  {
+    "text": "railway.",
+    "s": 65.2,
+    "e": 65.6
+  },
+  {
+    "text": "Sometimes the",
+    "s": 66.32,
+    "e": 67.1
+  },
+  {
+    "text": "roughest",
+    "s": 67.1,
+    "e": 67.6
+  },
+  {
+    "text": "foundation is",
+    "s": 67.6,
+    "e": 68.8
+  },
+  {
+    "text": "the strongest",
+    "s": 68.8,
+    "e": 69.4
+  },
+  {
+    "text": "one you",
+    "s": 69.4,
+    "e": 70.58
+  },
+  {
+    "text": "can stand",
+    "s": 70.58,
+    "e": 71.0
+  },
+  {
+    "text": "on.",
+    "s": 71.0,
+    "e": 71.4
+  },
+  {
+    "text": "What should",
+    "s": 72.02,
+    "e": 72.62
+  },
+  {
+    "text": "we build",
+    "s": 72.62,
+    "e": 73.02
+  },
+  {
+    "text": "next?",
+    "s": 73.02,
+    "e": 73.34
+  },
+  {
+    "text": "Comment",
+    "s": 74.04,
+    "e": 74.18
+  },
+  {
+    "text": "below.",
+    "s": 74.18,
+    "e": 74.68
+  }
+]

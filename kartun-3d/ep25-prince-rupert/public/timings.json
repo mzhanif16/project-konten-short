@@ -1,0 +1,1048 @@
+{
+  "voice": "ref_clean.wav (f5_tts_mlx)",
+  "duration": 55.554,
+  "audioDuration": 55.004,
+  "cues": {
+    "hammerHit": 0.42,
+    "steelDent": 5.02,
+    "pressStart": 6.54,
+    "moltenDrop": 12.0,
+    "waterQuench": 14.56,
+    "xrayShell": 19.02,
+    "tensionCore": 20.5,
+    "compression": 26.48,
+    "bulletHit": 32.32,
+    "tailPinch": 35.64,
+    "crackWave": 42.08,
+    "dustShatter": 48.96
+  },
+  "words": [
+    {
+      "text": "If",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "text": "you",
+      "start": 0.28,
+      "end": 0.42
+    },
+    {
+      "text": "slam",
+      "start": 0.42,
+      "end": 0.74
+    },
+    {
+      "text": "a",
+      "start": 0.74,
+      "end": 1.0
+    },
+    {
+      "text": "steel",
+      "start": 1.0,
+      "end": 1.28
+    },
+    {
+      "text": "hammer",
+      "start": 1.28,
+      "end": 1.66
+    },
+    {
+      "text": "onto",
+      "start": 1.66,
+      "end": 2.0
+    },
+    {
+      "text": "this",
+      "start": 2.0,
+      "end": 2.26
+    },
+    {
+      "text": "tiny",
+      "start": 2.26,
+      "end": 2.52
+    },
+    {
+      "text": "glass",
+      "start": 2.52,
+      "end": 2.86
+    },
+    {
+      "text": "teardrop,",
+      "start": 2.86,
+      "end": 3.56
+    },
+    {
+      "text": "the",
+      "start": 3.88,
+      "end": 4.18
+    },
+    {
+      "text": "steel",
+      "start": 4.18,
+      "end": 4.46
+    },
+    {
+      "text": "actually",
+      "start": 4.46,
+      "end": 5.02
+    },
+    {
+      "text": "dents.",
+      "start": 5.02,
+      "end": 5.48
+    },
+    {
+      "text": "Even",
+      "start": 6.08,
+      "end": 6.38
+    },
+    {
+      "text": "a",
+      "start": 6.38,
+      "end": 6.54
+    },
+    {
+      "text": "hydraulic",
+      "start": 6.54,
+      "end": 7.0
+    },
+    {
+      "text": "press",
+      "start": 7.0,
+      "end": 7.38
+    },
+    {
+      "text": "struggles",
+      "start": 7.38,
+      "end": 7.84
+    },
+    {
+      "text": "to",
+      "start": 7.84,
+      "end": 8.24
+    },
+    {
+      "text": "crush",
+      "start": 8.24,
+      "end": 8.54
+    },
+    {
+      "text": "it.",
+      "start": 8.54,
+      "end": 8.9
+    },
+    {
+      "text": "This",
+      "start": 9.3,
+      "end": 9.44
+    },
+    {
+      "text": "is",
+      "start": 9.44,
+      "end": 9.62
+    },
+    {
+      "text": "a",
+      "start": 9.62,
+      "end": 9.78
+    },
+    {
+      "text": "Prince",
+      "start": 9.78,
+      "end": 10.06
+    },
+    {
+      "text": "Rupert's",
+      "start": 10.06,
+      "end": 10.72
+    },
+    {
+      "text": "drop,",
+      "start": 10.72,
+      "end": 10.96
+    },
+    {
+      "text": "formed",
+      "start": 11.22,
+      "end": 11.64
+    },
+    {
+      "text": "when",
+      "start": 11.64,
+      "end": 12.0
+    },
+    {
+      "text": "molten",
+      "start": 12.0,
+      "end": 12.26
+    },
+    {
+      "text": "glass",
+      "start": 12.26,
+      "end": 12.76
+    },
+    {
+      "text": "splashes",
+      "start": 12.76,
+      "end": 13.6
+    },
+    {
+      "text": "straight",
+      "start": 13.6,
+      "end": 14.12
+    },
+    {
+      "text": "into",
+      "start": 14.12,
+      "end": 14.56
+    },
+    {
+      "text": "freezing",
+      "start": 14.56,
+      "end": 15.0
+    },
+    {
+      "text": "water.",
+      "start": 15.0,
+      "end": 15.64
+    },
+    {
+      "text": "The",
+      "start": 16.0,
+      "end": 16.08
+    },
+    {
+      "text": "outside",
+      "start": 16.08,
+      "end": 16.4
+    },
+    {
+      "text": "cools",
+      "start": 16.4,
+      "end": 17.14
+    },
+    {
+      "text": "instantly",
+      "start": 17.14,
+      "end": 17.52
+    },
+    {
+      "text": "into",
+      "start": 17.52,
+      "end": 17.9
+    },
+    {
+      "text": "a",
+      "start": 17.9,
+      "end": 18.08
+    },
+    {
+      "text": "rock,",
+      "start": 18.08,
+      "end": 18.32
+    },
+    {
+      "text": "hard",
+      "start": 18.76,
+      "end": 19.02
+    },
+    {
+      "text": "armor,",
+      "start": 19.02,
+      "end": 19.38
+    },
+    {
+      "text": "trapping",
+      "start": 19.8,
+      "end": 20.24
+    },
+    {
+      "text": "intense",
+      "start": 20.24,
+      "end": 20.5
+    },
+    {
+      "text": "tension",
+      "start": 20.5,
+      "end": 21.12
+    },
+    {
+      "text": "deep",
+      "start": 21.12,
+      "end": 21.64
+    },
+    {
+      "text": "inside",
+      "start": 21.64,
+      "end": 21.96
+    },
+    {
+      "text": "the",
+      "start": 21.96,
+      "end": 22.22
+    },
+    {
+      "text": "core.",
+      "start": 22.22,
+      "end": 22.44
+    },
+    {
+      "text": "Every",
+      "start": 22.96,
+      "end": 23.28
+    },
+    {
+      "text": "millimeter",
+      "start": 23.28,
+      "end": 23.8
+    },
+    {
+      "text": "of",
+      "start": 23.8,
+      "end": 24.06
+    },
+    {
+      "text": "the",
+      "start": 24.06,
+      "end": 24.16
+    },
+    {
+      "text": "bulbous",
+      "start": 24.16,
+      "end": 24.62
+    },
+    {
+      "text": "head",
+      "start": 24.62,
+      "end": 24.88
+    },
+    {
+      "text": "is",
+      "start": 24.88,
+      "end": 25.32
+    },
+    {
+      "text": "locked",
+      "start": 25.32,
+      "end": 25.72
+    },
+    {
+      "text": "in",
+      "start": 25.72,
+      "end": 26.12
+    },
+    {
+      "text": "massive",
+      "start": 26.12,
+      "end": 26.48
+    },
+    {
+      "text": "compression,",
+      "start": 26.48,
+      "end": 27.0
+    },
+    {
+      "text": "pushing",
+      "start": 27.66,
+      "end": 28.0
+    },
+    {
+      "text": "inward",
+      "start": 28.0,
+      "end": 28.4
+    },
+    {
+      "text": "like",
+      "start": 28.4,
+      "end": 28.76
+    },
+    {
+      "text": "a",
+      "start": 28.76,
+      "end": 28.86
+    },
+    {
+      "text": "microscopic",
+      "start": 28.86,
+      "end": 29.52
+    },
+    {
+      "text": "shield.",
+      "start": 29.52,
+      "end": 30.12
+    },
+    {
+      "text": "That",
+      "start": 30.78,
+      "end": 31.0
+    },
+    {
+      "text": "is",
+      "start": 31.0,
+      "end": 31.24
+    },
+    {
+      "text": "why",
+      "start": 31.24,
+      "end": 31.6
+    },
+    {
+      "text": "a",
+      "start": 31.6,
+      "end": 31.84
+    },
+    {
+      "text": "speeding",
+      "start": 31.84,
+      "end": 32.32
+    },
+    {
+      "text": "bullet",
+      "start": 32.32,
+      "end": 32.84
+    },
+    {
+      "text": "shatters",
+      "start": 32.84,
+      "end": 33.38
+    },
+    {
+      "text": "against",
+      "start": 33.38,
+      "end": 33.78
+    },
+    {
+      "text": "the",
+      "start": 33.78,
+      "end": 34.0
+    },
+    {
+      "text": "front.",
+      "start": 34.0,
+      "end": 34.28
+    },
+    {
+      "text": "Yet",
+      "start": 34.82,
+      "end": 34.98
+    },
+    {
+      "text": "the",
+      "start": 34.98,
+      "end": 35.14
+    },
+    {
+      "text": "moment",
+      "start": 35.14,
+      "end": 35.42
+    },
+    {
+      "text": "you",
+      "start": 35.42,
+      "end": 35.64
+    },
+    {
+      "text": "pinch",
+      "start": 35.64,
+      "end": 35.86
+    },
+    {
+      "text": "its",
+      "start": 35.86,
+      "end": 36.04
+    },
+    {
+      "text": "razor,",
+      "start": 36.04,
+      "end": 36.36
+    },
+    {
+      "text": "thin",
+      "start": 37.02,
+      "end": 37.28
+    },
+    {
+      "text": "tail,",
+      "start": 37.28,
+      "end": 37.58
+    },
+    {
+      "text": "you",
+      "start": 38.08,
+      "end": 38.28
+    },
+    {
+      "text": "expose",
+      "start": 38.28,
+      "end": 38.7
+    },
+    {
+      "text": "that",
+      "start": 38.7,
+      "end": 39.2
+    },
+    {
+      "text": "hidden",
+      "start": 39.2,
+      "end": 39.38
+    },
+    {
+      "text": "tension",
+      "start": 39.38,
+      "end": 39.82
+    },
+    {
+      "text": "core.",
+      "start": 39.82,
+      "end": 40.16
+    },
+    {
+      "text": "A",
+      "start": 40.64,
+      "end": 40.72
+    },
+    {
+      "text": "chain,",
+      "start": 40.72,
+      "end": 41.02
+    },
+    {
+      "text": "reaction",
+      "start": 41.46,
+      "end": 42.08
+    },
+    {
+      "text": "crack",
+      "start": 42.08,
+      "end": 42.4
+    },
+    {
+      "text": "rips",
+      "start": 42.4,
+      "end": 42.86
+    },
+    {
+      "text": "through",
+      "start": 42.86,
+      "end": 43.2
+    },
+    {
+      "text": "the",
+      "start": 43.2,
+      "end": 43.34
+    },
+    {
+      "text": "glass",
+      "start": 43.34,
+      "end": 43.62
+    },
+    {
+      "text": "at",
+      "start": 43.62,
+      "end": 43.96
+    },
+    {
+      "text": "1600",
+      "start": 43.96,
+      "end": 44.52
+    },
+    {
+      "text": "meters",
+      "start": 44.52,
+      "end": 45.24
+    },
+    {
+      "text": "per",
+      "start": 45.24,
+      "end": 45.54
+    },
+    {
+      "text": "second,",
+      "start": 45.54,
+      "end": 45.9
+    },
+    {
+      "text": "turning",
+      "start": 46.26,
+      "end": 46.76
+    },
+    {
+      "text": "an",
+      "start": 46.76,
+      "end": 46.98
+    },
+    {
+      "text": "indestructible",
+      "start": 46.98,
+      "end": 48.0
+    },
+    {
+      "text": "shield",
+      "start": 48.0,
+      "end": 48.34
+    },
+    {
+      "text": "into",
+      "start": 48.34,
+      "end": 48.6
+    },
+    {
+      "text": "fine",
+      "start": 48.6,
+      "end": 48.96
+    },
+    {
+      "text": "dust",
+      "start": 48.96,
+      "end": 49.26
+    },
+    {
+      "text": "in",
+      "start": 49.26,
+      "end": 49.94
+    },
+    {
+      "text": "less",
+      "start": 49.94,
+      "end": 50.18
+    },
+    {
+      "text": "than",
+      "start": 50.18,
+      "end": 50.46
+    },
+    {
+      "text": "a",
+      "start": 50.46,
+      "end": 50.6
+    },
+    {
+      "text": "millisecond.",
+      "start": 50.6,
+      "end": 51.42
+    },
+    {
+      "text": "What",
+      "start": 51.8,
+      "end": 52.22
+    },
+    {
+      "text": "should",
+      "start": 52.22,
+      "end": 52.44
+    },
+    {
+      "text": "we",
+      "start": 52.44,
+      "end": 52.6
+    },
+    {
+      "text": "explain",
+      "start": 52.6,
+      "end": 52.88
+    },
+    {
+      "text": "next?",
+      "start": 52.88,
+      "end": 53.42
+    },
+    {
+      "text": "Comment",
+      "start": 53.86,
+      "end": 54.02
+    },
+    {
+      "text": "below.",
+      "start": 54.02,
+      "end": 54.5
+    }
+  ],
+  "captions": [
+    {
+      "text": "If you",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "text": "slam a",
+      "start": 0.42,
+      "end": 1.0
+    },
+    {
+      "text": "steel hammer",
+      "start": 1.0,
+      "end": 1.66
+    },
+    {
+      "text": "onto this",
+      "start": 1.66,
+      "end": 2.26
+    },
+    {
+      "text": "tiny glass",
+      "start": 2.26,
+      "end": 2.86
+    },
+    {
+      "text": "teardrop,",
+      "start": 2.86,
+      "end": 3.56
+    },
+    {
+      "text": "the steel",
+      "start": 3.88,
+      "end": 4.46
+    },
+    {
+      "text": "actually",
+      "start": 4.46,
+      "end": 5.02
+    },
+    {
+      "text": "dents.",
+      "start": 5.02,
+      "end": 5.48
+    },
+    {
+      "text": "Even a",
+      "start": 6.08,
+      "end": 6.54
+    },
+    {
+      "text": "hydraulic",
+      "start": 6.54,
+      "end": 7.0
+    },
+    {
+      "text": "press",
+      "start": 7.0,
+      "end": 7.38
+    },
+    {
+      "text": "struggles to",
+      "start": 7.38,
+      "end": 8.24
+    },
+    {
+      "text": "crush it.",
+      "start": 8.24,
+      "end": 8.9
+    },
+    {
+      "text": "This is",
+      "start": 9.3,
+      "end": 9.62
+    },
+    {
+      "text": "a Prince",
+      "start": 9.62,
+      "end": 10.06
+    },
+    {
+      "text": "Rupert's drop,",
+      "start": 10.06,
+      "end": 10.96
+    },
+    {
+      "text": "formed when",
+      "start": 11.22,
+      "end": 12.0
+    },
+    {
+      "text": "molten glass",
+      "start": 12.0,
+      "end": 12.76
+    },
+    {
+      "text": "splashes",
+      "start": 12.76,
+      "end": 13.6
+    },
+    {
+      "text": "straight into",
+      "start": 13.6,
+      "end": 14.56
+    },
+    {
+      "text": "freezing",
+      "start": 14.56,
+      "end": 15.0
+    },
+    {
+      "text": "water.",
+      "start": 15.0,
+      "end": 15.64
+    },
+    {
+      "text": "The outside",
+      "start": 16.0,
+      "end": 16.4
+    },
+    {
+      "text": "cools",
+      "start": 16.4,
+      "end": 17.14
+    },
+    {
+      "text": "instantly into",
+      "start": 17.14,
+      "end": 17.9
+    },
+    {
+      "text": "a rock,",
+      "start": 17.9,
+      "end": 18.32
+    },
+    {
+      "text": "hard armor,",
+      "start": 18.76,
+      "end": 19.38
+    },
+    {
+      "text": "trapping",
+      "start": 19.8,
+      "end": 20.24
+    },
+    {
+      "text": "intense",
+      "start": 20.24,
+      "end": 20.5
+    },
+    {
+      "text": "tension deep",
+      "start": 20.5,
+      "end": 21.64
+    },
+    {
+      "text": "inside the",
+      "start": 21.64,
+      "end": 22.22
+    },
+    {
+      "text": "core.",
+      "start": 22.22,
+      "end": 22.44
+    },
+    {
+      "text": "Every",
+      "start": 22.96,
+      "end": 23.28
+    },
+    {
+      "text": "millimeter of",
+      "start": 23.28,
+      "end": 24.06
+    },
+    {
+      "text": "the bulbous",
+      "start": 24.06,
+      "end": 24.62
+    },
+    {
+      "text": "head is",
+      "start": 24.62,
+      "end": 25.32
+    },
+    {
+      "text": "locked in",
+      "start": 25.32,
+      "end": 26.12
+    },
+    {
+      "text": "massive",
+      "start": 26.12,
+      "end": 26.48
+    },
+    {
+      "text": "compression,",
+      "start": 26.48,
+      "end": 27.0
+    },
+    {
+      "text": "pushing inward",
+      "start": 27.66,
+      "end": 28.4
+    },
+    {
+      "text": "like a",
+      "start": 28.4,
+      "end": 28.86
+    },
+    {
+      "text": "microscopic",
+      "start": 28.86,
+      "end": 29.52
+    },
+    {
+      "text": "shield.",
+      "start": 29.52,
+      "end": 30.12
+    },
+    {
+      "text": "That is",
+      "start": 30.78,
+      "end": 31.24
+    },
+    {
+      "text": "why a",
+      "start": 31.24,
+      "end": 31.84
+    },
+    {
+      "text": "speeding",
+      "start": 31.84,
+      "end": 32.32
+    },
+    {
+      "text": "bullet",
+      "start": 32.32,
+      "end": 32.84
+    },
+    {
+      "text": "shatters",
+      "start": 32.84,
+      "end": 33.38
+    },
+    {
+      "text": "against the",
+      "start": 33.38,
+      "end": 34.0
+    },
+    {
+      "text": "front.",
+      "start": 34.0,
+      "end": 34.28
+    },
+    {
+      "text": "Yet the",
+      "start": 34.82,
+      "end": 35.14
+    },
+    {
+      "text": "moment you",
+      "start": 35.14,
+      "end": 35.64
+    },
+    {
+      "text": "pinch its",
+      "start": 35.64,
+      "end": 36.04
+    },
+    {
+      "text": "razor,",
+      "start": 36.04,
+      "end": 36.36
+    },
+    {
+      "text": "thin tail,",
+      "start": 37.02,
+      "end": 37.58
+    },
+    {
+      "text": "you expose",
+      "start": 38.08,
+      "end": 38.7
+    },
+    {
+      "text": "that hidden",
+      "start": 38.7,
+      "end": 39.38
+    },
+    {
+      "text": "tension core.",
+      "start": 39.38,
+      "end": 40.16
+    },
+    {
+      "text": "A chain,",
+      "start": 40.64,
+      "end": 41.02
+    },
+    {
+      "text": "reaction crack",
+      "start": 41.46,
+      "end": 42.4
+    },
+    {
+      "text": "rips through",
+      "start": 42.4,
+      "end": 43.2
+    },
+    {
+      "text": "the glass",
+      "start": 43.2,
+      "end": 43.62
+    },
+    {
+      "text": "at 1600",
+      "start": 43.62,
+      "end": 44.52
+    },
+    {
+      "text": "meters per",
+      "start": 44.52,
+      "end": 45.54
+    },
+    {
+      "text": "second,",
+      "start": 45.54,
+      "end": 45.9
+    },
+    {
+      "text": "turning an",
+      "start": 46.26,
+      "end": 46.98
+    },
+    {
+      "text": "indestructible",
+      "start": 46.98,
+      "end": 48.0
+    },
+    {
+      "text": "shield into",
+      "start": 48.0,
+      "end": 48.6
+    },
+    {
+      "text": "fine dust",
+      "start": 48.6,
+      "end": 49.26
+    },
+    {
+      "text": "in less",
+      "start": 49.26,
+      "end": 50.18
+    },
+    {
+      "text": "than a",
+      "start": 50.18,
+      "end": 50.6
+    },
+    {
+      "text": "millisecond.",
+      "start": 50.6,
+      "end": 51.42
+    },
+    {
+      "text": "What should",
+      "start": 51.8,
+      "end": 52.44
+    },
+    {
+      "text": "we explain",
+      "start": 52.44,
+      "end": 52.88
+    },
+    {
+      "text": "next?",
+      "start": 52.88,
+      "end": 53.42
+    },
+    {
+      "text": "Comment below.",
+      "start": 53.86,
+      "end": 54.5
+    }
+  ]
+}

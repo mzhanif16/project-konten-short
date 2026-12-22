@@ -1,0 +1,1049 @@
+{
+  "voice": "ref_clean.wav (f5_tts_mlx)",
+  "duration": 54.451,
+  "audioDuration": 53.901,
+  "cues": {
+    "cableSnap": 1.26,
+    "freeFall": 10.78,
+    "jumpTry": 19.9,
+    "subtract70": 27.46,
+    "ceilingBonk": 35.32,
+    "lieFlat": 39.4,
+    "spreadForce": 44.12,
+    "outro": 51.38
+  },
+  "words": [
+    {
+      "text": "If",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "text": "your",
+      "start": 0.36,
+      "end": 0.46
+    },
+    {
+      "text": "elevator",
+      "start": 0.46,
+      "end": 0.8
+    },
+    {
+      "text": "cable",
+      "start": 0.8,
+      "end": 1.26
+    },
+    {
+      "text": "snaps",
+      "start": 1.26,
+      "end": 1.66
+    },
+    {
+      "text": "and",
+      "start": 1.66,
+      "end": 2.42
+    },
+    {
+      "text": "you",
+      "start": 2.42,
+      "end": 2.54
+    },
+    {
+      "text": "jump",
+      "start": 2.54,
+      "end": 2.8
+    },
+    {
+      "text": "right",
+      "start": 2.8,
+      "end": 3.18
+    },
+    {
+      "text": "before",
+      "start": 3.18,
+      "end": 3.56
+    },
+    {
+      "text": "it",
+      "start": 3.56,
+      "end": 3.82
+    },
+    {
+      "text": "hits",
+      "start": 3.82,
+      "end": 4.06
+    },
+    {
+      "text": "the",
+      "start": 4.06,
+      "end": 4.22
+    },
+    {
+      "text": "bottom,",
+      "start": 4.22,
+      "end": 4.52
+    },
+    {
+      "text": "will",
+      "start": 5.08,
+      "end": 5.28
+    },
+    {
+      "text": "you",
+      "start": 5.28,
+      "end": 5.48
+    },
+    {
+      "text": "survive?",
+      "start": 5.48,
+      "end": 5.82
+    },
+    {
+      "text": "Movies",
+      "start": 6.62,
+      "end": 6.92
+    },
+    {
+      "text": "say",
+      "start": 6.92,
+      "end": 7.22
+    },
+    {
+      "text": "yes,",
+      "start": 7.22,
+      "end": 7.58
+    },
+    {
+      "text": "yet",
+      "start": 8.0,
+      "end": 8.24
+    },
+    {
+      "text": "physics",
+      "start": 8.24,
+      "end": 8.5
+    },
+    {
+      "text": "gives",
+      "start": 8.5,
+      "end": 8.82
+    },
+    {
+      "text": "a",
+      "start": 8.82,
+      "end": 9.0
+    },
+    {
+      "text": "brutal",
+      "start": 9.0,
+      "end": 9.18
+    },
+    {
+      "text": "answer",
+      "start": 9.18,
+      "end": 9.72
+    },
+    {
+      "text": "as",
+      "start": 9.72,
+      "end": 10.32
+    },
+    {
+      "text": "the",
+      "start": 10.32,
+      "end": 10.48
+    },
+    {
+      "text": "cabin",
+      "start": 10.48,
+      "end": 10.78
+    },
+    {
+      "text": "free",
+      "start": 10.78,
+      "end": 11.22
+    },
+    {
+      "text": "falls.",
+      "start": 11.22,
+      "end": 12.12
+    },
+    {
+      "text": "Both",
+      "start": 12.76,
+      "end": 13.04
+    },
+    {
+      "text": "you",
+      "start": 13.04,
+      "end": 13.28
+    },
+    {
+      "text": "and",
+      "start": 13.28,
+      "end": 13.46
+    },
+    {
+      "text": "the",
+      "start": 13.46,
+      "end": 13.56
+    },
+    {
+      "text": "floor",
+      "start": 13.56,
+      "end": 13.78
+    },
+    {
+      "text": "accelerate",
+      "start": 13.78,
+      "end": 14.04
+    },
+    {
+      "text": "straight",
+      "start": 14.04,
+      "end": 14.8
+    },
+    {
+      "text": "down",
+      "start": 14.8,
+      "end": 15.26
+    },
+    {
+      "text": "at",
+      "start": 15.26,
+      "end": 15.42
+    },
+    {
+      "text": "80",
+      "start": 15.42,
+      "end": 15.76
+    },
+    {
+      "text": "kilometers",
+      "start": 15.76,
+      "end": 16.08
+    },
+    {
+      "text": "per",
+      "start": 16.08,
+      "end": 16.62
+    },
+    {
+      "text": "hour,",
+      "start": 16.62,
+      "end": 17.0
+    },
+    {
+      "text": "even",
+      "start": 17.34,
+      "end": 17.64
+    },
+    {
+      "text": "with",
+      "start": 17.64,
+      "end": 17.88
+    },
+    {
+      "text": "perfect",
+      "start": 17.88,
+      "end": 18.32
+    },
+    {
+      "text": "timing.",
+      "start": 18.32,
+      "end": 18.82
+    },
+    {
+      "text": "A",
+      "start": 19.5,
+      "end": 19.56
+    },
+    {
+      "text": "human",
+      "start": 19.56,
+      "end": 19.9
+    },
+    {
+      "text": "jump",
+      "start": 19.9,
+      "end": 20.18
+    },
+    {
+      "text": "only",
+      "start": 20.18,
+      "end": 20.56
+    },
+    {
+      "text": "pushes",
+      "start": 20.56,
+      "end": 21.0
+    },
+    {
+      "text": "upward",
+      "start": 21.0,
+      "end": 21.34
+    },
+    {
+      "text": "at",
+      "start": 21.34,
+      "end": 21.62
+    },
+    {
+      "text": "around",
+      "start": 21.62,
+      "end": 21.8
+    },
+    {
+      "text": "10",
+      "start": 21.8,
+      "end": 22.24
+    },
+    {
+      "text": "kilometers",
+      "start": 22.24,
+      "end": 22.58
+    },
+    {
+      "text": "per",
+      "start": 22.58,
+      "end": 23.12
+    },
+    {
+      "text": "hour.",
+      "start": 23.12,
+      "end": 23.8
+    },
+    {
+      "text": "Subtract",
+      "start": 23.8,
+      "end": 24.4
+    },
+    {
+      "text": "that",
+      "start": 24.4,
+      "end": 24.6
+    },
+    {
+      "text": "from",
+      "start": 24.6,
+      "end": 24.8
+    },
+    {
+      "text": "80",
+      "start": 24.8,
+      "end": 25.08
+    },
+    {
+      "text": "and",
+      "start": 25.08,
+      "end": 25.78
+    },
+    {
+      "text": "you",
+      "start": 25.78,
+      "end": 25.86
+    },
+    {
+      "text": "still",
+      "start": 25.86,
+      "end": 26.1
+    },
+    {
+      "text": "slam",
+      "start": 26.1,
+      "end": 26.6
+    },
+    {
+      "text": "the",
+      "start": 26.6,
+      "end": 26.86
+    },
+    {
+      "text": "ground",
+      "start": 26.86,
+      "end": 27.18
+    },
+    {
+      "text": "at",
+      "start": 27.18,
+      "end": 27.46
+    },
+    {
+      "text": "70",
+      "start": 27.46,
+      "end": 27.88
+    },
+    {
+      "text": "kilometers",
+      "start": 27.88,
+      "end": 28.26
+    },
+    {
+      "text": "per",
+      "start": 28.26,
+      "end": 29.14
+    },
+    {
+      "text": "hour.",
+      "start": 29.14,
+      "end": 29.6
+    },
+    {
+      "text": "Even",
+      "start": 30.18,
+      "end": 30.34
+    },
+    {
+      "text": "worse,",
+      "start": 30.34,
+      "end": 30.72
+    },
+    {
+      "text": "jumping",
+      "start": 31.18,
+      "end": 31.5
+    },
+    {
+      "text": "inside",
+      "start": 31.5,
+      "end": 32.12
+    },
+    {
+      "text": "a",
+      "start": 32.12,
+      "end": 32.26
+    },
+    {
+      "text": "closed",
+      "start": 32.26,
+      "end": 32.52
+    },
+    {
+      "text": "box",
+      "start": 32.52,
+      "end": 33.0
+    },
+    {
+      "text": "can",
+      "start": 33.0,
+      "end": 33.6
+    },
+    {
+      "text": "launch",
+      "start": 33.6,
+      "end": 33.9
+    },
+    {
+      "text": "your",
+      "start": 33.9,
+      "end": 34.12
+    },
+    {
+      "text": "head",
+      "start": 34.12,
+      "end": 34.4
+    },
+    {
+      "text": "straight",
+      "start": 34.4,
+      "end": 34.82
+    },
+    {
+      "text": "into",
+      "start": 34.82,
+      "end": 35.16
+    },
+    {
+      "text": "the",
+      "start": 35.16,
+      "end": 35.32
+    },
+    {
+      "text": "ceiling.",
+      "start": 35.32,
+      "end": 35.64
+    },
+    {
+      "text": "So",
+      "start": 36.08,
+      "end": 36.28
+    },
+    {
+      "text": "what",
+      "start": 36.28,
+      "end": 36.52
+    },
+    {
+      "text": "actually",
+      "start": 36.52,
+      "end": 37.0
+    },
+    {
+      "text": "boosts",
+      "start": 37.0,
+      "end": 37.42
+    },
+    {
+      "text": "your",
+      "start": 37.42,
+      "end": 37.76
+    },
+    {
+      "text": "odds?",
+      "start": 37.76,
+      "end": 38.1
+    },
+    {
+      "text": "Drop",
+      "start": 38.68,
+      "end": 38.92
+    },
+    {
+      "text": "completely",
+      "start": 38.92,
+      "end": 39.4
+    },
+    {
+      "text": "flat",
+      "start": 39.4,
+      "end": 39.74
+    },
+    {
+      "text": "on",
+      "start": 39.74,
+      "end": 39.92
+    },
+    {
+      "text": "your",
+      "start": 39.92,
+      "end": 40.04
+    },
+    {
+      "text": "back,",
+      "start": 40.04,
+      "end": 40.34
+    },
+    {
+      "text": "spread",
+      "start": 40.8,
+      "end": 41.14
+    },
+    {
+      "text": "your",
+      "start": 41.14,
+      "end": 41.4
+    },
+    {
+      "text": "arms,",
+      "start": 41.4,
+      "end": 41.8
+    },
+    {
+      "text": "and",
+      "start": 42.28,
+      "end": 42.48
+    },
+    {
+      "text": "cover",
+      "start": 42.48,
+      "end": 42.74
+    },
+    {
+      "text": "your",
+      "start": 42.74,
+      "end": 42.96
+    },
+    {
+      "text": "face.",
+      "start": 42.96,
+      "end": 43.26
+    },
+    {
+      "text": "That",
+      "start": 43.9,
+      "end": 44.12
+    },
+    {
+      "text": "spreads",
+      "start": 44.12,
+      "end": 44.54
+    },
+    {
+      "text": "the",
+      "start": 44.54,
+      "end": 44.94
+    },
+    {
+      "text": "brutal",
+      "start": 44.94,
+      "end": 45.2
+    },
+    {
+      "text": "impact",
+      "start": 45.2,
+      "end": 45.62
+    },
+    {
+      "text": "force",
+      "start": 45.62,
+      "end": 46.0
+    },
+    {
+      "text": "evenly",
+      "start": 46.0,
+      "end": 46.5
+    },
+    {
+      "text": "across",
+      "start": 46.5,
+      "end": 46.96
+    },
+    {
+      "text": "your",
+      "start": 46.96,
+      "end": 47.34
+    },
+    {
+      "text": "entire",
+      "start": 47.34,
+      "end": 47.48
+    },
+    {
+      "text": "body",
+      "start": 47.48,
+      "end": 48.46
+    },
+    {
+      "text": "instead",
+      "start": 48.46,
+      "end": 48.78
+    },
+    {
+      "text": "of",
+      "start": 48.78,
+      "end": 49.04
+    },
+    {
+      "text": "crushing",
+      "start": 49.04,
+      "end": 49.4
+    },
+    {
+      "text": "your",
+      "start": 49.4,
+      "end": 49.86
+    },
+    {
+      "text": "legs.",
+      "start": 49.86,
+      "end": 50.16
+    },
+    {
+      "text": "What",
+      "start": 50.68,
+      "end": 50.96
+    },
+    {
+      "text": "should",
+      "start": 50.96,
+      "end": 51.22
+    },
+    {
+      "text": "we",
+      "start": 51.22,
+      "end": 51.38
+    },
+    {
+      "text": "explain",
+      "start": 51.38,
+      "end": 51.66
+    },
+    {
+      "text": "next?",
+      "start": 51.66,
+      "end": 52.3
+    },
+    {
+      "text": "Comment",
+      "start": 52.3,
+      "end": 53.0
+    },
+    {
+      "text": "below!",
+      "start": 53.0,
+      "end": 53.38
+    }
+  ],
+  "captions": [
+    {
+      "text": "If your",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "text": "elevator cable",
+      "start": 0.46,
+      "end": 1.26
+    },
+    {
+      "text": "snaps and",
+      "start": 1.26,
+      "end": 2.42
+    },
+    {
+      "text": "you jump",
+      "start": 2.42,
+      "end": 2.8
+    },
+    {
+      "text": "right before",
+      "start": 2.8,
+      "end": 3.56
+    },
+    {
+      "text": "it hits",
+      "start": 3.56,
+      "end": 4.06
+    },
+    {
+      "text": "the bottom,",
+      "start": 4.06,
+      "end": 4.52
+    },
+    {
+      "text": "will you",
+      "start": 5.08,
+      "end": 5.48
+    },
+    {
+      "text": "survive?",
+      "start": 5.48,
+      "end": 5.82
+    },
+    {
+      "text": "Movies say",
+      "start": 6.62,
+      "end": 7.22
+    },
+    {
+      "text": "yes,",
+      "start": 7.22,
+      "end": 7.58
+    },
+    {
+      "text": "yet physics",
+      "start": 8.0,
+      "end": 8.5
+    },
+    {
+      "text": "gives a",
+      "start": 8.5,
+      "end": 9.0
+    },
+    {
+      "text": "brutal answer",
+      "start": 9.0,
+      "end": 9.72
+    },
+    {
+      "text": "as the",
+      "start": 9.72,
+      "end": 10.48
+    },
+    {
+      "text": "cabin free",
+      "start": 10.48,
+      "end": 11.22
+    },
+    {
+      "text": "falls.",
+      "start": 11.22,
+      "end": 12.12
+    },
+    {
+      "text": "Both you",
+      "start": 12.76,
+      "end": 13.28
+    },
+    {
+      "text": "and the",
+      "start": 13.28,
+      "end": 13.56
+    },
+    {
+      "text": "floor",
+      "start": 13.56,
+      "end": 13.78
+    },
+    {
+      "text": "accelerate",
+      "start": 13.78,
+      "end": 14.04
+    },
+    {
+      "text": "straight down",
+      "start": 14.04,
+      "end": 15.26
+    },
+    {
+      "text": "at 80",
+      "start": 15.26,
+      "end": 15.76
+    },
+    {
+      "text": "kilometers per",
+      "start": 15.76,
+      "end": 16.62
+    },
+    {
+      "text": "hour,",
+      "start": 16.62,
+      "end": 17.0
+    },
+    {
+      "text": "even with",
+      "start": 17.34,
+      "end": 17.88
+    },
+    {
+      "text": "perfect",
+      "start": 17.88,
+      "end": 18.32
+    },
+    {
+      "text": "timing.",
+      "start": 18.32,
+      "end": 18.82
+    },
+    {
+      "text": "A human",
+      "start": 19.5,
+      "end": 19.9
+    },
+    {
+      "text": "jump only",
+      "start": 19.9,
+      "end": 20.56
+    },
+    {
+      "text": "pushes upward",
+      "start": 20.56,
+      "end": 21.34
+    },
+    {
+      "text": "at around",
+      "start": 21.34,
+      "end": 21.8
+    },
+    {
+      "text": "10 kilometers",
+      "start": 21.8,
+      "end": 22.58
+    },
+    {
+      "text": "per hour.",
+      "start": 22.58,
+      "end": 23.8
+    },
+    {
+      "text": "Subtract that",
+      "start": 23.8,
+      "end": 24.6
+    },
+    {
+      "text": "from 80",
+      "start": 24.6,
+      "end": 25.08
+    },
+    {
+      "text": "and you",
+      "start": 25.08,
+      "end": 25.86
+    },
+    {
+      "text": "still slam",
+      "start": 25.86,
+      "end": 26.6
+    },
+    {
+      "text": "the ground",
+      "start": 26.6,
+      "end": 27.18
+    },
+    {
+      "text": "at 70",
+      "start": 27.18,
+      "end": 27.88
+    },
+    {
+      "text": "kilometers per",
+      "start": 27.88,
+      "end": 29.14
+    },
+    {
+      "text": "hour.",
+      "start": 29.14,
+      "end": 29.6
+    },
+    {
+      "text": "Even worse,",
+      "start": 30.18,
+      "end": 30.72
+    },
+    {
+      "text": "jumping inside",
+      "start": 31.18,
+      "end": 32.12
+    },
+    {
+      "text": "a closed",
+      "start": 32.12,
+      "end": 32.52
+    },
+    {
+      "text": "box can",
+      "start": 32.52,
+      "end": 33.6
+    },
+    {
+      "text": "launch your",
+      "start": 33.6,
+      "end": 34.12
+    },
+    {
+      "text": "head straight",
+      "start": 34.12,
+      "end": 34.82
+    },
+    {
+      "text": "into the",
+      "start": 34.82,
+      "end": 35.32
+    },
+    {
+      "text": "ceiling.",
+      "start": 35.32,
+      "end": 35.64
+    },
+    {
+      "text": "So what",
+      "start": 36.08,
+      "end": 36.52
+    },
+    {
+      "text": "actually",
+      "start": 36.52,
+      "end": 37.0
+    },
+    {
+      "text": "boosts your",
+      "start": 37.0,
+      "end": 37.76
+    },
+    {
+      "text": "odds?",
+      "start": 37.76,
+      "end": 38.1
+    },
+    {
+      "text": "Drop",
+      "start": 38.68,
+      "end": 38.92
+    },
+    {
+      "text": "completely",
+      "start": 38.92,
+      "end": 39.4
+    },
+    {
+      "text": "flat on",
+      "start": 39.4,
+      "end": 39.92
+    },
+    {
+      "text": "your back,",
+      "start": 39.92,
+      "end": 40.34
+    },
+    {
+      "text": "spread your",
+      "start": 40.8,
+      "end": 41.4
+    },
+    {
+      "text": "arms,",
+      "start": 41.4,
+      "end": 41.8
+    },
+    {
+      "text": "and cover",
+      "start": 42.28,
+      "end": 42.74
+    },
+    {
+      "text": "your face.",
+      "start": 42.74,
+      "end": 43.26
+    },
+    {
+      "text": "That spreads",
+      "start": 43.9,
+      "end": 44.54
+    },
+    {
+      "text": "the brutal",
+      "start": 44.54,
+      "end": 45.2
+    },
+    {
+      "text": "impact force",
+      "start": 45.2,
+      "end": 46.0
+    },
+    {
+      "text": "evenly across",
+      "start": 46.0,
+      "end": 46.96
+    },
+    {
+      "text": "your entire",
+      "start": 46.96,
+      "end": 47.48
+    },
+    {
+      "text": "body instead",
+      "start": 47.48,
+      "end": 48.78
+    },
+    {
+      "text": "of crushing",
+      "start": 48.78,
+      "end": 49.4
+    },
+    {
+      "text": "your legs.",
+      "start": 49.4,
+      "end": 50.16
+    },
+    {
+      "text": "What should",
+      "start": 50.68,
+      "end": 51.22
+    },
+    {
+      "text": "we explain",
+      "start": 51.22,
+      "end": 51.66
+    },
+    {
+      "text": "next?",
+      "start": 51.66,
+      "end": 52.3
+    },
+    {
+      "text": "Comment below!",
+      "start": 52.3,
+      "end": 53.38
+    }
+  ]
+}

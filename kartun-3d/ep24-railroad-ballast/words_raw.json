@@ -1,0 +1,817 @@
+[
+  {
+    "word": "Imagine",
+    "start": 0.0,
+    "end": 0.64
+  },
+  {
+    "word": "laying",
+    "start": 0.64,
+    "end": 1.0
+  },
+  {
+    "word": "heavy",
+    "start": 1.0,
+    "end": 1.42
+  },
+  {
+    "word": "steel",
+    "start": 1.42,
+    "end": 1.84
+  },
+  {
+    "word": "train",
+    "start": 1.84,
+    "end": 2.26
+  },
+  {
+    "word": "tracks",
+    "start": 2.26,
+    "end": 2.7
+  },
+  {
+    "word": "straight",
+    "start": 2.7,
+    "end": 3.44
+  },
+  {
+    "word": "onto",
+    "start": 3.44,
+    "end": 3.74
+  },
+  {
+    "word": "soft",
+    "start": 3.74,
+    "end": 4.16
+  },
+  {
+    "word": "dirt,",
+    "start": 4.16,
+    "end": 4.62
+  },
+  {
+    "word": "and",
+    "start": 5.24,
+    "end": 5.46
+  },
+  {
+    "word": "on",
+    "start": 5.46,
+    "end": 5.56
+  },
+  {
+    "word": "the",
+    "start": 5.56,
+    "end": 5.68
+  },
+  {
+    "word": "very",
+    "start": 5.68,
+    "end": 5.98
+  },
+  {
+    "word": "first",
+    "start": 5.98,
+    "end": 6.38
+  },
+  {
+    "word": "pass",
+    "start": 6.38,
+    "end": 6.7
+  },
+  {
+    "word": "the",
+    "start": 6.7,
+    "end": 6.98
+  },
+  {
+    "word": "train",
+    "start": 6.98,
+    "end": 7.28
+  },
+  {
+    "word": "sinks",
+    "start": 7.28,
+    "end": 7.62
+  },
+  {
+    "word": "straight",
+    "start": 7.62,
+    "end": 8.44
+  },
+  {
+    "word": "into",
+    "start": 8.44,
+    "end": 8.88
+  },
+  {
+    "word": "the",
+    "start": 8.88,
+    "end": 9.02
+  },
+  {
+    "word": "mud,",
+    "start": 9.02,
+    "end": 9.34
+  },
+  {
+    "word": "because",
+    "start": 9.66,
+    "end": 10.1
+  },
+  {
+    "word": "of",
+    "start": 10.1,
+    "end": 10.28
+  },
+  {
+    "word": "speeding",
+    "start": 10.28,
+    "end": 10.72
+  },
+  {
+    "word": "locomotive",
+    "start": 10.72,
+    "end": 11.54
+  },
+  {
+    "word": "ways",
+    "start": 11.54,
+    "end": 11.86
+  },
+  {
+    "word": "over",
+    "start": 11.86,
+    "end": 12.38
+  },
+  {
+    "word": "100",
+    "start": 12.38,
+    "end": 12.86
+  },
+  {
+    "word": "tons,",
+    "start": 12.86,
+    "end": 13.48
+  },
+  {
+    "word": "crushing",
+    "start": 13.98,
+    "end": 14.46
+  },
+  {
+    "word": "plain",
+    "start": 14.46,
+    "end": 14.86
+  },
+  {
+    "word": "soil",
+    "start": 14.86,
+    "end": 15.4
+  },
+  {
+    "word": "until",
+    "start": 15.4,
+    "end": 16.06
+  },
+  {
+    "word": "the",
+    "start": 16.06,
+    "end": 16.28
+  },
+  {
+    "word": "rails",
+    "start": 16.28,
+    "end": 16.54
+  },
+  {
+    "word": "twist",
+    "start": 16.54,
+    "end": 16.96
+  },
+  {
+    "word": "out",
+    "start": 16.96,
+    "end": 17.4
+  },
+  {
+    "word": "of",
+    "start": 17.4,
+    "end": 17.52
+  },
+  {
+    "word": "shape.",
+    "start": 17.52,
+    "end": 17.82
+  },
+  {
+    "word": "So",
+    "start": 18.38,
+    "end": 18.66
+  },
+  {
+    "word": "you",
+    "start": 18.66,
+    "end": 18.8
+  },
+  {
+    "word": "try",
+    "start": 18.8,
+    "end": 19.04
+  },
+  {
+    "word": "smooth",
+    "start": 19.04,
+    "end": 19.64
+  },
+  {
+    "word": "round",
+    "start": 19.64,
+    "end": 20.16
+  },
+  {
+    "word": "river",
+    "start": 20.16,
+    "end": 20.52
+  },
+  {
+    "word": "pebbles",
+    "start": 20.52,
+    "end": 21.08
+  },
+  {
+    "word": "instead,",
+    "start": 21.08,
+    "end": 21.54
+  },
+  {
+    "word": "yet",
+    "start": 22.1,
+    "end": 22.42
+  },
+  {
+    "word": "they",
+    "start": 22.42,
+    "end": 22.6
+  },
+  {
+    "word": "roll",
+    "start": 22.6,
+    "end": 22.82
+  },
+  {
+    "word": "apart",
+    "start": 22.82,
+    "end": 23.14
+  },
+  {
+    "word": "like",
+    "start": 23.14,
+    "end": 23.84
+  },
+  {
+    "word": "marbles",
+    "start": 23.84,
+    "end": 24.3
+  },
+  {
+    "word": "the",
+    "start": 24.3,
+    "end": 24.58
+  },
+  {
+    "word": "moment",
+    "start": 24.58,
+    "end": 24.96
+  },
+  {
+    "word": "the",
+    "start": 24.96,
+    "end": 25.34
+  },
+  {
+    "word": "wheels",
+    "start": 25.34,
+    "end": 25.56
+  },
+  {
+    "word": "hit.",
+    "start": 25.56,
+    "end": 26.06
+  },
+  {
+    "word": "That",
+    "start": 26.06,
+    "end": 26.7
+  },
+  {
+    "word": "is",
+    "start": 26.7,
+    "end": 27.02
+  },
+  {
+    "word": "why",
+    "start": 27.02,
+    "end": 27.26
+  },
+  {
+    "word": "engineers",
+    "start": 27.26,
+    "end": 27.84
+  },
+  {
+    "word": "dump",
+    "start": 27.84,
+    "end": 28.74
+  },
+  {
+    "word": "a",
+    "start": 28.74,
+    "end": 28.94
+  },
+  {
+    "word": "thick",
+    "start": 28.94,
+    "end": 29.18
+  },
+  {
+    "word": "bed",
+    "start": 29.18,
+    "end": 29.58
+  },
+  {
+    "word": "of",
+    "start": 29.58,
+    "end": 29.72
+  },
+  {
+    "word": "sharp,",
+    "start": 29.72,
+    "end": 29.98
+  },
+  {
+    "word": "jagged",
+    "start": 30.48,
+    "end": 30.98
+  },
+  {
+    "word": "crushed",
+    "start": 30.98,
+    "end": 31.24
+  },
+  {
+    "word": "granite",
+    "start": 31.24,
+    "end": 31.78
+  },
+  {
+    "word": "underneath",
+    "start": 31.78,
+    "end": 32.36
+  },
+  {
+    "word": "wooden",
+    "start": 32.36,
+    "end": 32.9
+  },
+  {
+    "word": "sleepers.",
+    "start": 32.9,
+    "end": 33.56
+  },
+  {
+    "word": "This",
+    "start": 33.94,
+    "end": 34.24
+  },
+  {
+    "word": "is",
+    "start": 34.24,
+    "end": 34.46
+  },
+  {
+    "word": "called",
+    "start": 34.46,
+    "end": 34.72
+  },
+  {
+    "word": "railroad",
+    "start": 34.72,
+    "end": 35.14
+  },
+  {
+    "word": "ballast,",
+    "start": 35.14,
+    "end": 36.02
+  },
+  {
+    "word": "because",
+    "start": 36.4,
+    "end": 36.88
+  },
+  {
+    "word": "every",
+    "start": 36.88,
+    "end": 37.3
+  },
+  {
+    "word": "stone",
+    "start": 37.3,
+    "end": 37.84
+  },
+  {
+    "word": "has",
+    "start": 37.84,
+    "end": 38.16
+  },
+  {
+    "word": "rough",
+    "start": 38.16,
+    "end": 38.5
+  },
+  {
+    "word": "angled",
+    "start": 38.5,
+    "end": 39.02
+  },
+  {
+    "word": "edges.",
+    "start": 39.02,
+    "end": 39.58
+  },
+  {
+    "word": "They",
+    "start": 40.16,
+    "end": 40.38
+  },
+  {
+    "word": "physically",
+    "start": 40.38,
+    "end": 40.86
+  },
+  {
+    "word": "lock",
+    "start": 40.86,
+    "end": 41.3
+  },
+  {
+    "word": "together",
+    "start": 41.3,
+    "end": 41.8
+  },
+  {
+    "word": "like",
+    "start": 41.8,
+    "end": 42.12
+  },
+  {
+    "word": "a",
+    "start": 42.12,
+    "end": 42.26
+  },
+  {
+    "word": "3D",
+    "start": 42.26,
+    "end": 42.94
+  },
+  {
+    "word": "puzzle,",
+    "start": 42.94,
+    "end": 43.32
+  },
+  {
+    "word": "spreading",
+    "start": 44.04,
+    "end": 44.52
+  },
+  {
+    "word": "the",
+    "start": 44.52,
+    "end": 44.94
+  },
+  {
+    "word": "massive",
+    "start": 44.94,
+    "end": 45.42
+  },
+  {
+    "word": "weight",
+    "start": 45.42,
+    "end": 45.8
+  },
+  {
+    "word": "outward",
+    "start": 45.8,
+    "end": 46.2
+  },
+  {
+    "word": "into",
+    "start": 46.2,
+    "end": 46.78
+  },
+  {
+    "word": "the",
+    "start": 46.78,
+    "end": 47.02
+  },
+  {
+    "word": "ground.",
+    "start": 47.02,
+    "end": 47.34
+  },
+  {
+    "word": "Then",
+    "start": 47.92,
+    "end": 48.22
+  },
+  {
+    "word": "a",
+    "start": 48.22,
+    "end": 48.42
+  },
+  {
+    "word": "brutal",
+    "start": 48.42,
+    "end": 48.68
+  },
+  {
+    "word": "rainstorm",
+    "start": 48.68,
+    "end": 49.44
+  },
+  {
+    "word": "hits,",
+    "start": 49.44,
+    "end": 50.0
+  },
+  {
+    "word": "yet",
+    "start": 50.54,
+    "end": 50.94
+  },
+  {
+    "word": "the",
+    "start": 50.94,
+    "end": 51.12
+  },
+  {
+    "word": "gaps",
+    "start": 51.12,
+    "end": 51.28
+  },
+  {
+    "word": "between",
+    "start": 51.28,
+    "end": 51.8
+  },
+  {
+    "word": "those",
+    "start": 51.8,
+    "end": 52.06
+  },
+  {
+    "word": "rocks",
+    "start": 52.06,
+    "end": 52.38
+  },
+  {
+    "word": "let",
+    "start": 52.38,
+    "end": 52.86
+  },
+  {
+    "word": "water",
+    "start": 52.86,
+    "end": 53.12
+  },
+  {
+    "word": "drain",
+    "start": 53.12,
+    "end": 53.62
+  },
+  {
+    "word": "straight",
+    "start": 53.62,
+    "end": 54.08
+  },
+  {
+    "word": "through",
+    "start": 54.08,
+    "end": 54.52
+  },
+  {
+    "word": "so",
+    "start": 54.52,
+    "end": 54.76
+  },
+  {
+    "word": "the",
+    "start": 54.76,
+    "end": 54.92
+  },
+  {
+    "word": "tracks",
+    "start": 54.92,
+    "end": 55.24
+  },
+  {
+    "word": "never",
+    "start": 55.24,
+    "end": 56.08
+  },
+  {
+    "word": "flood",
+    "start": 56.08,
+    "end": 56.48
+  },
+  {
+    "word": "or",
+    "start": 56.48,
+    "end": 56.98
+  },
+  {
+    "word": "rot.",
+    "start": 56.98,
+    "end": 57.24
+  },
+  {
+    "word": "Now",
+    "start": 57.84,
+    "end": 58.02
+  },
+  {
+    "word": "the",
+    "start": 58.02,
+    "end": 58.2
+  },
+  {
+    "word": "express",
+    "start": 58.2,
+    "end": 58.46
+  },
+  {
+    "word": "train",
+    "start": 58.46,
+    "end": 59.0
+  },
+  {
+    "word": "rockets",
+    "start": 59.0,
+    "end": 59.32
+  },
+  {
+    "word": "across",
+    "start": 59.32,
+    "end": 59.8
+  },
+  {
+    "word": "smoothly,",
+    "start": 59.8,
+    "end": 60.3
+  },
+  {
+    "word": "steady",
+    "start": 60.92,
+    "end": 61.32
+  },
+  {
+    "word": "as",
+    "start": 61.32,
+    "end": 61.64
+  },
+  {
+    "word": "steel.",
+    "start": 61.64,
+    "end": 62.02
+  },
+  {
+    "word": "Congrats,",
+    "start": 62.68,
+    "end": 63.06
+  },
+  {
+    "word": "you",
+    "start": 63.56,
+    "end": 63.74
+  },
+  {
+    "word": "just",
+    "start": 63.74,
+    "end": 63.88
+  },
+  {
+    "word": "built",
+    "start": 63.88,
+    "end": 64.22
+  },
+  {
+    "word": "an",
+    "start": 64.22,
+    "end": 64.42
+  },
+  {
+    "word": "unshakable",
+    "start": 64.42,
+    "end": 65.2
+  },
+  {
+    "word": "railway.",
+    "start": 65.2,
+    "end": 65.6
+  },
+  {
+    "word": "Sometimes",
+    "start": 66.32,
+    "end": 66.72
+  },
+  {
+    "word": "the",
+    "start": 66.72,
+    "end": 67.1
+  },
+  {
+    "word": "roughest",
+    "start": 67.1,
+    "end": 67.6
+  },
+  {
+    "word": "foundation",
+    "start": 67.6,
+    "end": 68.06
+  },
+  {
+    "word": "is",
+    "start": 68.06,
+    "end": 68.8
+  },
+  {
+    "word": "the",
+    "start": 68.8,
+    "end": 68.94
+  },
+  {
+    "word": "strongest",
+    "start": 68.94,
+    "end": 69.4
+  },
+  {
+    "word": "one",
+    "start": 69.4,
+    "end": 69.96
+  },
+  {
+    "word": "you",
+    "start": 69.96,
+    "end": 70.58
+  },
+  {
+    "word": "can",
+    "start": 70.58,
+    "end": 70.74
+  },
+  {
+    "word": "stand",
+    "start": 70.74,
+    "end": 71.0
+  },
+  {
+    "word": "on.",
+    "start": 71.0,
+    "end": 71.4
+  },
+  {
+    "word": "What",
+    "start": 72.02,
+    "end": 72.3
+  },
+  {
+    "word": "should",
+    "start": 72.3,
+    "end": 72.62
+  },
+  {
+    "word": "we",
+    "start": 72.62,
+    "end": 72.8
+  },
+  {
+    "word": "build",
+    "start": 72.8,
+    "end": 73.02
+  },
+  {
+    "word": "next?",
+    "start": 73.02,
+    "end": 73.34
+  },
+  {
+    "word": "Comment",
+    "start": 74.04,
+    "end": 74.18
+  },
+  {
+    "word": "below.",
+    "start": 74.18,
+    "end": 74.68
+  }
+]

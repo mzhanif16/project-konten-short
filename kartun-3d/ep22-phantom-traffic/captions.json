@@ -1,0 +1,497 @@
+[
+  {
+    "text": "Imagine 12",
+    "s": 0.0,
+    "e": 0.94
+  },
+  {
+    "text": "cars cruising",
+    "s": 0.94,
+    "e": 1.84
+  },
+  {
+    "text": "smoothly",
+    "s": 1.84,
+    "e": 2.42
+  },
+  {
+    "text": "around an",
+    "s": 2.42,
+    "e": 3.16
+  },
+  {
+    "text": "empty loop",
+    "s": 3.16,
+    "e": 3.86
+  },
+  {
+    "text": "with zero",
+    "s": 3.86,
+    "e": 4.38
+  },
+  {
+    "text": "accidents,",
+    "s": 4.38,
+    "e": 4.98
+  },
+  {
+    "text": "zero red",
+    "s": 5.6,
+    "e": 6.38
+  },
+  {
+    "text": "lights, and",
+    "s": 6.38,
+    "e": 7.34
+  },
+  {
+    "text": "zero lane",
+    "s": 7.34,
+    "e": 8.1
+  },
+  {
+    "text": "changes.",
+    "s": 8.1,
+    "e": 8.52
+  },
+  {
+    "text": "Then one",
+    "s": 9.2,
+    "e": 9.92
+  },
+  {
+    "text": "sleepy driver",
+    "s": 9.92,
+    "e": 10.88
+  },
+  {
+    "text": "taps the",
+    "s": 10.88,
+    "e": 12.14
+  },
+  {
+    "text": "brake for",
+    "s": 12.14,
+    "e": 12.68
+  },
+  {
+    "text": "half a",
+    "s": 12.68,
+    "e": 13.08
+  },
+  {
+    "text": "second.",
+    "s": 13.08,
+    "e": 13.48
+  },
+  {
+    "text": "Because a",
+    "s": 14.08,
+    "e": 14.56
+  },
+  {
+    "text": "single pigeon",
+    "s": 14.56,
+    "e": 15.32
+  },
+  {
+    "text": "crossed near",
+    "s": 15.32,
+    "e": 16.18
+  },
+  {
+    "text": "their bumper,",
+    "s": 16.18,
+    "e": 16.6
+  },
+  {
+    "text": "the car",
+    "s": 17.2,
+    "e": 17.6
+  },
+  {
+    "text": "behind reacts",
+    "s": 17.6,
+    "e": 18.34
+  },
+  {
+    "text": "slightly",
+    "s": 18.34,
+    "e": 19.12
+  },
+  {
+    "text": "slower and",
+    "s": 19.12,
+    "e": 20.18
+  },
+  {
+    "text": "brakes a",
+    "s": 20.18,
+    "e": 21.0
+  },
+  {
+    "text": "little",
+    "s": 21.0,
+    "e": 21.24
+  },
+  {
+    "text": "harder.",
+    "s": 21.24,
+    "e": 21.58
+  },
+  {
+    "text": "Each driver",
+    "s": 22.28,
+    "e": 22.92
+  },
+  {
+    "text": "amplifies the",
+    "s": 22.92,
+    "e": 23.94
+  },
+  {
+    "text": "slowdown",
+    "s": 23.94,
+    "e": 24.38
+  },
+  {
+    "text": "until the",
+    "s": 24.38,
+    "e": 25.3
+  },
+  {
+    "text": "last car",
+    "s": 25.3,
+    "e": 25.98
+  },
+  {
+    "text": "comes to",
+    "s": 25.98,
+    "e": 26.74
+  },
+  {
+    "text": "a complete",
+    "s": 26.74,
+    "e": 27.26
+  },
+  {
+    "text": "dead stop.",
+    "s": 27.26,
+    "e": 28.16
+  },
+  {
+    "text": "This is",
+    "s": 28.16,
+    "e": 29.06
+  },
+  {
+    "text": "called a",
+    "s": 29.06,
+    "e": 29.48
+  },
+  {
+    "text": "Phantom",
+    "s": 29.48,
+    "e": 29.9
+  },
+  {
+    "text": "Traffic Jam.",
+    "s": 29.9,
+    "e": 30.94
+  },
+  {
+    "text": "Even",
+    "s": 31.5,
+    "e": 31.82
+  },
+  {
+    "text": "creepier, the",
+    "s": 31.82,
+    "e": 32.84
+  },
+  {
+    "text": "cars move",
+    "s": 32.84,
+    "e": 33.38
+  },
+  {
+    "text": "forward.",
+    "s": 33.38,
+    "e": 33.82
+  },
+  {
+    "text": "Yet that",
+    "s": 34.44,
+    "e": 34.9
+  },
+  {
+    "text": "glowing red",
+    "s": 34.9,
+    "e": 35.6
+  },
+  {
+    "text": "traffic wave",
+    "s": 35.6,
+    "e": 36.44
+  },
+  {
+    "text": "actually",
+    "s": 36.44,
+    "e": 37.32
+  },
+  {
+    "text": "travels",
+    "s": 37.32,
+    "e": 37.84
+  },
+  {
+    "text": "backward",
+    "s": 37.84,
+    "e": 38.5
+  },
+  {
+    "text": "around the",
+    "s": 38.5,
+    "e": 39.22
+  },
+  {
+    "text": "entire",
+    "s": 39.22,
+    "e": 39.52
+  },
+  {
+    "text": "highway.",
+    "s": 39.52,
+    "e": 40.18
+  },
+  {
+    "text": "So even",
+    "s": 40.66,
+    "e": 41.18
+  },
+  {
+    "text": "after the",
+    "s": 41.18,
+    "e": 41.84
+  },
+  {
+    "text": "pigeon flies",
+    "s": 41.84,
+    "e": 42.54
+  },
+  {
+    "text": "away, you",
+    "s": 42.54,
+    "e": 44.02
+  },
+  {
+    "text": "are stuck",
+    "s": 44.02,
+    "e": 44.56
+  },
+  {
+    "text": "in traffic",
+    "s": 44.56,
+    "e": 45.28
+  },
+  {
+    "text": "caused by",
+    "s": 45.28,
+    "e": 46.18
+  },
+  {
+    "text": "literally",
+    "s": 46.18,
+    "e": 46.58
+  },
+  {
+    "text": "nothing. Want",
+    "s": 46.58,
+    "e": 47.84
+  },
+  {
+    "text": "to kill",
+    "s": 47.84,
+    "e": 48.34
+  },
+  {
+    "text": "the wave?",
+    "s": 48.34,
+    "e": 48.86
+  },
+  {
+    "text": "Instead of",
+    "s": 49.48,
+    "e": 50.08
+  },
+  {
+    "text": "riding the",
+    "s": 50.08,
+    "e": 50.66
+  },
+  {
+    "text": "bumper ahead,",
+    "s": 50.66,
+    "e": 51.4
+  },
+  {
+    "text": "leave a",
+    "s": 52.06,
+    "e": 52.58
+  },
+  {
+    "text": "steady buffer",
+    "s": 52.58,
+    "e": 53.2
+  },
+  {
+    "text": "gap and",
+    "s": 53.2,
+    "e": 54.2
+  },
+  {
+    "text": "glide at",
+    "s": 54.2,
+    "e": 55.0
+  },
+  {
+    "text": "a constant",
+    "s": 55.0,
+    "e": 55.38
+  },
+  {
+    "text": "speed.",
+    "s": 55.38,
+    "e": 55.9
+  },
+  {
+    "text": "That tiny",
+    "s": 55.9,
+    "e": 56.94
+  },
+  {
+    "text": "cushion",
+    "s": 56.94,
+    "e": 57.38
+  },
+  {
+    "text": "absorbs the",
+    "s": 57.38,
+    "e": 58.58
+  },
+  {
+    "text": "brake ripple",
+    "s": 58.58,
+    "e": 59.4
+  },
+  {
+    "text": "like a",
+    "s": 59.4,
+    "e": 59.86
+  },
+  {
+    "text": "sponge,",
+    "s": 59.86,
+    "e": 60.18
+  },
+  {
+    "text": "turning a",
+    "s": 60.72,
+    "e": 61.32
+  },
+  {
+    "text": "dead stop",
+    "s": 61.32,
+    "e": 61.9
+  },
+  {
+    "text": "back into",
+    "s": 61.9,
+    "e": 62.48
+  },
+  {
+    "text": "smooth green",
+    "s": 62.48,
+    "e": 63.48
+  },
+  {
+    "text": "flow.",
+    "s": 63.48,
+    "e": 64.0
+  },
+  {
+    "text": "Congrats, you",
+    "s": 64.62,
+    "e": 65.72
+  },
+  {
+    "text": "just deleted",
+    "s": 65.72,
+    "e": 66.34
+  },
+  {
+    "text": "a phantom",
+    "s": 66.34,
+    "e": 66.92
+  },
+  {
+    "text": "Traffic Jam.",
+    "s": 66.92,
+    "e": 67.82
+  },
+  {
+    "text": "Sometimes",
+    "s": 68.42,
+    "e": 68.74
+  },
+  {
+    "text": "slowing down",
+    "s": 68.74,
+    "e": 69.8
+  },
+  {
+    "text": "a little",
+    "s": 69.8,
+    "e": 70.18
+  },
+  {
+    "text": "helps",
+    "s": 70.18,
+    "e": 70.62
+  },
+  {
+    "text": "everyone move",
+    "s": 70.62,
+    "e": 71.7
+  },
+  {
+    "text": "faster.",
+    "s": 71.7,
+    "e": 72.2
+  },
+  {
+    "text": "What should",
+    "s": 73.2,
+    "e": 73.58
+  },
+  {
+    "text": "we explain",
+    "s": 73.58,
+    "e": 74.0
+  },
+  {
+    "text": "next?",
+    "s": 74.0,
+    "e": 74.72
+  },
+  {
+    "text": "Comment",
+    "s": 75.14,
+    "e": 75.3
+  },
+  {
+    "text": "below.",
+    "s": 75.3,
+    "e": 75.78
+  }
+]

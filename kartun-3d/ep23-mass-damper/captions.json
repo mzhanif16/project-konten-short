@@ -1,0 +1,472 @@
+[
+  {
+    "text": "Imagine",
+    "s": 0.0,
+    "e": 0.52
+  },
+  {
+    "text": "building a",
+    "s": 0.52,
+    "e": 1.3
+  },
+  {
+    "text": "giant glass",
+    "s": 1.3,
+    "e": 2.1
+  },
+  {
+    "text": "skyscraper",
+    "s": 2.1,
+    "e": 3.2
+  },
+  {
+    "text": "500 meters",
+    "s": 3.2,
+    "e": 4.6
+  },
+  {
+    "text": "tall.",
+    "s": 4.6,
+    "e": 5.18
+  },
+  {
+    "text": "And on",
+    "s": 5.94,
+    "e": 6.14
+  },
+  {
+    "text": "the first",
+    "s": 6.14,
+    "e": 6.54
+  },
+  {
+    "text": "typhoon day,",
+    "s": 6.54,
+    "e": 7.36
+  },
+  {
+    "text": "the top",
+    "s": 7.5,
+    "e": 7.74
+  },
+  {
+    "text": "floor swings",
+    "s": 7.74,
+    "e": 8.48
+  },
+  {
+    "text": "like a",
+    "s": 8.48,
+    "e": 9.38
+  },
+  {
+    "text": "pirate ship",
+    "s": 9.38,
+    "e": 10.14
+  },
+  {
+    "text": "because",
+    "s": 10.14,
+    "e": 10.74
+  },
+  {
+    "text": "fierce wind",
+    "s": 10.74,
+    "e": 11.66
+  },
+  {
+    "text": "pushes the",
+    "s": 11.66,
+    "e": 12.54
+  },
+  {
+    "text": "tower",
+    "s": 12.54,
+    "e": 12.84
+  },
+  {
+    "text": "sideways,",
+    "s": 12.84,
+    "e": 13.34
+  },
+  {
+    "text": "turning every",
+    "s": 13.95,
+    "e": 14.72
+  },
+  {
+    "text": "office desk",
+    "s": 14.72,
+    "e": 15.6
+  },
+  {
+    "text": "into a",
+    "s": 15.6,
+    "e": 16.32
+  },
+  {
+    "text": "slippery",
+    "s": 16.32,
+    "e": 16.72
+  },
+  {
+    "text": "roller",
+    "s": 16.72,
+    "e": 17.2
+  },
+  {
+    "text": "coaster.",
+    "s": 17.2,
+    "e": 17.62
+  },
+  {
+    "text": "So engineers",
+    "s": 18.32,
+    "e": 18.86
+  },
+  {
+    "text": "open up",
+    "s": 18.86,
+    "e": 19.54
+  },
+  {
+    "text": "the top",
+    "s": 19.54,
+    "e": 19.84
+  },
+  {
+    "text": "floors and",
+    "s": 19.84,
+    "e": 20.72
+  },
+  {
+    "text": "hang a",
+    "s": 20.72,
+    "e": 21.08
+  },
+  {
+    "text": "giant 660-",
+    "s": 21.08,
+    "e": 21.7
+  },
+  {
+    "text": "ton",
+    "s": 22.42,
+    "e": 23.76
+  },
+  {
+    "text": "golden steel",
+    "s": 23.76,
+    "e": 24.64
+  },
+  {
+    "text": "ball on",
+    "s": 24.64,
+    "e": 25.18
+  },
+  {
+    "text": "massive",
+    "s": 25.18,
+    "e": 25.56
+  },
+  {
+    "text": "cables.",
+    "s": 25.56,
+    "e": 25.96
+  },
+  {
+    "text": "This is",
+    "s": 26.6,
+    "e": 27.0
+  },
+  {
+    "text": "called a",
+    "s": 27.0,
+    "e": 27.62
+  },
+  {
+    "text": "Tuned Mass",
+    "s": 27.62,
+    "e": 28.42
+  },
+  {
+    "text": "Damper.",
+    "s": 28.42,
+    "e": 29.0
+  },
+  {
+    "text": "When a",
+    "s": 29.0,
+    "e": 29.8
+  },
+  {
+    "text": "wind gust",
+    "s": 29.8,
+    "e": 30.48
+  },
+  {
+    "text": "shoves the",
+    "s": 30.48,
+    "e": 31.5
+  },
+  {
+    "text": "skyscraper",
+    "s": 31.5,
+    "e": 32.14
+  },
+  {
+    "text": "right,",
+    "s": 32.14,
+    "e": 32.42
+  },
+  {
+    "text": "inertia keeps",
+    "s": 33.24,
+    "e": 34.02
+  },
+  {
+    "text": "that heavy",
+    "s": 34.02,
+    "e": 34.68
+  },
+  {
+    "text": "golden ball",
+    "s": 34.68,
+    "e": 35.38
+  },
+  {
+    "text": "lagging left.",
+    "s": 35.38,
+    "e": 36.22
+  },
+  {
+    "text": "Its opposite",
+    "s": 37.18,
+    "e": 37.88
+  },
+  {
+    "text": "pull",
+    "s": 37.88,
+    "e": 38.18
+  },
+  {
+    "text": "literally",
+    "s": 38.18,
+    "e": 38.62
+  },
+  {
+    "text": "fights the",
+    "s": 38.62,
+    "e": 39.4
+  },
+  {
+    "text": "wind and",
+    "s": 39.4,
+    "e": 40.42
+  },
+  {
+    "text": "cancels out",
+    "s": 40.42,
+    "e": 41.18
+  },
+  {
+    "text": "the sway.",
+    "s": 41.18,
+    "e": 41.58
+  },
+  {
+    "text": "Then they",
+    "s": 42.04,
+    "e": 42.56
+  },
+  {
+    "text": "bolt eight",
+    "s": 42.56,
+    "e": 43.34
+  },
+  {
+    "text": "giant",
+    "s": 43.34,
+    "e": 43.86
+  },
+  {
+    "text": "hydraulic",
+    "s": 43.86,
+    "e": 44.72
+  },
+  {
+    "text": "shock",
+    "s": 44.72,
+    "e": 45.26
+  },
+  {
+    "text": "absorbers",
+    "s": 45.26,
+    "e": 46.22
+  },
+  {
+    "text": "underneath",
+    "s": 46.22,
+    "e": 46.64
+  },
+  {
+    "text": "the ball,",
+    "s": 46.64,
+    "e": 47.34
+  },
+  {
+    "text": "so it",
+    "s": 47.7,
+    "e": 48.1
+  },
+  {
+    "text": "stops",
+    "s": 48.1,
+    "e": 48.46
+  },
+  {
+    "text": "swinging",
+    "s": 48.46,
+    "e": 48.84
+  },
+  {
+    "text": "smoothly",
+    "s": 48.84,
+    "e": 49.52
+  },
+  {
+    "text": "without",
+    "s": 49.52,
+    "e": 49.98
+  },
+  {
+    "text": "smashing the",
+    "s": 49.98,
+    "e": 50.96
+  },
+  {
+    "text": "walls.",
+    "s": 50.96,
+    "e": 51.18
+  },
+  {
+    "text": "Now even",
+    "s": 51.88,
+    "e": 52.62
+  },
+  {
+    "text": "in a",
+    "s": 52.62,
+    "e": 52.92
+  },
+  {
+    "text": "roaring",
+    "s": 52.92,
+    "e": 53.2
+  },
+  {
+    "text": "typhoon, your",
+    "s": 53.2,
+    "e": 54.44
+  },
+  {
+    "text": "coffee stays",
+    "s": 54.44,
+    "e": 55.28
+  },
+  {
+    "text": "completely",
+    "s": 55.28,
+    "e": 55.96
+  },
+  {
+    "text": "flat.",
+    "s": 55.96,
+    "e": 56.48
+  },
+  {
+    "text": "Congrats, you",
+    "s": 56.48,
+    "e": 58.0
+  },
+  {
+    "text": "just built",
+    "s": 58.0,
+    "e": 58.54
+  },
+  {
+    "text": "a wind-",
+    "s": 58.54,
+    "e": 59.02
+  },
+  {
+    "text": "proof",
+    "s": 59.02,
+    "e": 59.4
+  },
+  {
+    "text": "skyscraper.",
+    "s": 59.4,
+    "e": 60.28
+  },
+  {
+    "text": "Sometimes",
+    "s": 60.7,
+    "e": 61.1
+  },
+  {
+    "text": "adding dead",
+    "s": 61.1,
+    "e": 62.04
+  },
+  {
+    "text": "weight inside",
+    "s": 62.04,
+    "e": 63.02
+  },
+  {
+    "text": "is what",
+    "s": 63.02,
+    "e": 64.04
+  },
+  {
+    "text": "keeps you",
+    "s": 64.04,
+    "e": 64.58
+  },
+  {
+    "text": "steady in",
+    "s": 64.58,
+    "e": 65.22
+  },
+  {
+    "text": "a storm.",
+    "s": 65.22,
+    "e": 65.66
+  },
+  {
+    "text": "What should",
+    "s": 66.38,
+    "e": 66.78
+  },
+  {
+    "text": "we build",
+    "s": 66.78,
+    "e": 67.18
+  },
+  {
+    "text": "next?",
+    "s": 67.18,
+    "e": 67.5
+  },
+  {
+    "text": "Comment",
+    "s": 68.24,
+    "e": 68.38
+  },
+  {
+    "text": "below.",
+    "s": 68.38,
+    "e": 68.92
+  }
+]

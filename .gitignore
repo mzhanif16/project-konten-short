@@ -28,3 +28,7 @@ blender/render/
 **/tmp_name/
 **/tmp_sidewalk/
 **/tmp_sun_segments/
+**/qa/
+qa_sheet*.jpg
+**/tex/
+**/node_modules

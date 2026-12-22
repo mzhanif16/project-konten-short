@@ -1,0 +1,857 @@
+[
+  {
+    "word": "Imagine",
+    "start": 0.0,
+    "end": 0.48
+  },
+  {
+    "word": "12",
+    "start": 0.48,
+    "end": 0.94
+  },
+  {
+    "word": "cars",
+    "start": 0.94,
+    "end": 1.36
+  },
+  {
+    "word": "cruising",
+    "start": 1.36,
+    "end": 1.84
+  },
+  {
+    "word": "smoothly",
+    "start": 1.84,
+    "end": 2.42
+  },
+  {
+    "word": "around",
+    "start": 2.42,
+    "end": 2.98
+  },
+  {
+    "word": "an",
+    "start": 2.98,
+    "end": 3.16
+  },
+  {
+    "word": "empty",
+    "start": 3.16,
+    "end": 3.5
+  },
+  {
+    "word": "loop",
+    "start": 3.5,
+    "end": 3.86
+  },
+  {
+    "word": "with",
+    "start": 3.86,
+    "end": 4.1
+  },
+  {
+    "word": "zero",
+    "start": 4.1,
+    "end": 4.38
+  },
+  {
+    "word": "accidents,",
+    "start": 4.38,
+    "end": 4.98
+  },
+  {
+    "word": "zero",
+    "start": 5.6,
+    "end": 6.12
+  },
+  {
+    "word": "red",
+    "start": 6.12,
+    "end": 6.38
+  },
+  {
+    "word": "lights,",
+    "start": 6.38,
+    "end": 6.66
+  },
+  {
+    "word": "and",
+    "start": 7.16,
+    "end": 7.34
+  },
+  {
+    "word": "zero",
+    "start": 7.34,
+    "end": 7.8
+  },
+  {
+    "word": "lane",
+    "start": 7.8,
+    "end": 8.1
+  },
+  {
+    "word": "changes.",
+    "start": 8.1,
+    "end": 8.52
+  },
+  {
+    "word": "Then",
+    "start": 9.2,
+    "end": 9.42
+  },
+  {
+    "word": "one",
+    "start": 9.42,
+    "end": 9.92
+  },
+  {
+    "word": "sleepy",
+    "start": 9.92,
+    "end": 10.46
+  },
+  {
+    "word": "driver",
+    "start": 10.46,
+    "end": 10.88
+  },
+  {
+    "word": "taps,",
+    "start": 10.88,
+    "end": 11.38
+  },
+  {
+    "word": "the",
+    "start": 11.98,
+    "end": 12.14
+  },
+  {
+    "word": "brake",
+    "start": 12.14,
+    "end": 12.38
+  },
+  {
+    "word": "for",
+    "start": 12.38,
+    "end": 12.68
+  },
+  {
+    "word": "half",
+    "start": 12.68,
+    "end": 12.92
+  },
+  {
+    "word": "a",
+    "start": 12.92,
+    "end": 13.08
+  },
+  {
+    "word": "second.",
+    "start": 13.08,
+    "end": 13.48
+  },
+  {
+    "word": "Because",
+    "start": 14.08,
+    "end": 14.38
+  },
+  {
+    "word": "a",
+    "start": 14.38,
+    "end": 14.56
+  },
+  {
+    "word": "single",
+    "start": 14.56,
+    "end": 14.96
+  },
+  {
+    "word": "pigeon",
+    "start": 14.96,
+    "end": 15.32
+  },
+  {
+    "word": "crossed",
+    "start": 15.32,
+    "end": 15.82
+  },
+  {
+    "word": "near",
+    "start": 15.82,
+    "end": 16.18
+  },
+  {
+    "word": "their",
+    "start": 16.18,
+    "end": 16.36
+  },
+  {
+    "word": "bumper,",
+    "start": 16.36,
+    "end": 16.6
+  },
+  {
+    "word": "the",
+    "start": 17.2,
+    "end": 17.32
+  },
+  {
+    "word": "car",
+    "start": 17.32,
+    "end": 17.6
+  },
+  {
+    "word": "behind",
+    "start": 17.6,
+    "end": 18.0
+  },
+  {
+    "word": "reacts",
+    "start": 18.0,
+    "end": 18.34
+  },
+  {
+    "word": "slightly",
+    "start": 18.34,
+    "end": 19.12
+  },
+  {
+    "word": "slower",
+    "start": 19.12,
+    "end": 19.68
+  },
+  {
+    "word": "and",
+    "start": 19.68,
+    "end": 20.18
+  },
+  {
+    "word": "breaks",
+    "start": 20.18,
+    "end": 20.58
+  },
+  {
+    "word": "a",
+    "start": 20.58,
+    "end": 21.0
+  },
+  {
+    "word": "little",
+    "start": 21.0,
+    "end": 21.24
+  },
+  {
+    "word": "harder.",
+    "start": 21.24,
+    "end": 21.58
+  },
+  {
+    "word": "Each",
+    "start": 22.28,
+    "end": 22.44
+  },
+  {
+    "word": "driver",
+    "start": 22.44,
+    "end": 22.92
+  },
+  {
+    "word": "amplifies",
+    "start": 22.92,
+    "end": 23.8
+  },
+  {
+    "word": "the",
+    "start": 23.8,
+    "end": 23.94
+  },
+  {
+    "word": "slowdown",
+    "start": 23.94,
+    "end": 24.38
+  },
+  {
+    "word": "until",
+    "start": 24.38,
+    "end": 25.08
+  },
+  {
+    "word": "the",
+    "start": 25.08,
+    "end": 25.3
+  },
+  {
+    "word": "last",
+    "start": 25.3,
+    "end": 25.54
+  },
+  {
+    "word": "car",
+    "start": 25.54,
+    "end": 25.98
+  },
+  {
+    "word": "comes",
+    "start": 25.98,
+    "end": 26.5
+  },
+  {
+    "word": "to",
+    "start": 26.5,
+    "end": 26.74
+  },
+  {
+    "word": "a",
+    "start": 26.74,
+    "end": 26.86
+  },
+  {
+    "word": "complete",
+    "start": 26.86,
+    "end": 27.26
+  },
+  {
+    "word": "dead",
+    "start": 27.26,
+    "end": 27.7
+  },
+  {
+    "word": "stop.",
+    "start": 27.7,
+    "end": 28.16
+  },
+  {
+    "word": "This",
+    "start": 28.16,
+    "end": 28.82
+  },
+  {
+    "word": "is",
+    "start": 28.82,
+    "end": 29.06
+  },
+  {
+    "word": "called",
+    "start": 29.06,
+    "end": 29.36
+  },
+  {
+    "word": "a",
+    "start": 29.36,
+    "end": 29.48
+  },
+  {
+    "word": "phantom",
+    "start": 29.48,
+    "end": 29.9
+  },
+  {
+    "word": "traffic",
+    "start": 29.9,
+    "end": 30.46
+  },
+  {
+    "word": "jam.",
+    "start": 30.46,
+    "end": 30.94
+  },
+  {
+    "word": "Even",
+    "start": 31.5,
+    "end": 31.82
+  },
+  {
+    "word": "creepier,",
+    "start": 31.82,
+    "end": 32.48
+  },
+  {
+    "word": "the",
+    "start": 32.72,
+    "end": 32.84
+  },
+  {
+    "word": "cars",
+    "start": 32.84,
+    "end": 33.08
+  },
+  {
+    "word": "move",
+    "start": 33.08,
+    "end": 33.38
+  },
+  {
+    "word": "forward.",
+    "start": 33.38,
+    "end": 33.82
+  },
+  {
+    "word": "Yet",
+    "start": 34.44,
+    "end": 34.68
+  },
+  {
+    "word": "that",
+    "start": 34.68,
+    "end": 34.9
+  },
+  {
+    "word": "glowing",
+    "start": 34.9,
+    "end": 35.22
+  },
+  {
+    "word": "red",
+    "start": 35.22,
+    "end": 35.6
+  },
+  {
+    "word": "traffic",
+    "start": 35.6,
+    "end": 36.06
+  },
+  {
+    "word": "wave",
+    "start": 36.06,
+    "end": 36.44
+  },
+  {
+    "word": "actually",
+    "start": 36.44,
+    "end": 37.32
+  },
+  {
+    "word": "travels",
+    "start": 37.32,
+    "end": 37.84
+  },
+  {
+    "word": "backward",
+    "start": 37.84,
+    "end": 38.5
+  },
+  {
+    "word": "around",
+    "start": 38.5,
+    "end": 38.98
+  },
+  {
+    "word": "the",
+    "start": 38.98,
+    "end": 39.22
+  },
+  {
+    "word": "entire",
+    "start": 39.22,
+    "end": 39.52
+  },
+  {
+    "word": "highway.",
+    "start": 39.52,
+    "end": 40.18
+  },
+  {
+    "word": "So",
+    "start": 40.66,
+    "end": 40.84
+  },
+  {
+    "word": "even",
+    "start": 40.84,
+    "end": 41.18
+  },
+  {
+    "word": "after",
+    "start": 41.18,
+    "end": 41.64
+  },
+  {
+    "word": "the",
+    "start": 41.64,
+    "end": 41.84
+  },
+  {
+    "word": "pigeon",
+    "start": 41.84,
+    "end": 42.18
+  },
+  {
+    "word": "flies",
+    "start": 42.18,
+    "end": 42.54
+  },
+  {
+    "word": "away,",
+    "start": 42.54,
+    "end": 43.04
+  },
+  {
+    "word": "you",
+    "start": 43.74,
+    "end": 44.02
+  },
+  {
+    "word": "are",
+    "start": 44.02,
+    "end": 44.16
+  },
+  {
+    "word": "stuck",
+    "start": 44.16,
+    "end": 44.56
+  },
+  {
+    "word": "in",
+    "start": 44.56,
+    "end": 44.82
+  },
+  {
+    "word": "traffic",
+    "start": 44.82,
+    "end": 45.28
+  },
+  {
+    "word": "caused",
+    "start": 45.28,
+    "end": 45.86
+  },
+  {
+    "word": "by",
+    "start": 45.86,
+    "end": 46.18
+  },
+  {
+    "word": "literally",
+    "start": 46.18,
+    "end": 46.58
+  },
+  {
+    "word": "nothing,",
+    "start": 46.58,
+    "end": 47.1
+  },
+  {
+    "word": "want",
+    "start": 47.46,
+    "end": 47.84
+  },
+  {
+    "word": "to",
+    "start": 47.84,
+    "end": 48.12
+  },
+  {
+    "word": "kill",
+    "start": 48.12,
+    "end": 48.34
+  },
+  {
+    "word": "the",
+    "start": 48.34,
+    "end": 48.6
+  },
+  {
+    "word": "wave.",
+    "start": 48.6,
+    "end": 48.86
+  },
+  {
+    "word": "Instead",
+    "start": 49.48,
+    "end": 49.7
+  },
+  {
+    "word": "of",
+    "start": 49.7,
+    "end": 50.08
+  },
+  {
+    "word": "riding",
+    "start": 50.08,
+    "end": 50.38
+  },
+  {
+    "word": "the",
+    "start": 50.38,
+    "end": 50.66
+  },
+  {
+    "word": "bumper",
+    "start": 50.66,
+    "end": 50.9
+  },
+  {
+    "word": "ahead,",
+    "start": 50.9,
+    "end": 51.4
+  },
+  {
+    "word": "leave",
+    "start": 52.06,
+    "end": 52.4
+  },
+  {
+    "word": "a",
+    "start": 52.4,
+    "end": 52.58
+  },
+  {
+    "word": "steady",
+    "start": 52.58,
+    "end": 52.86
+  },
+  {
+    "word": "buffer",
+    "start": 52.86,
+    "end": 53.2
+  },
+  {
+    "word": "gap",
+    "start": 53.2,
+    "end": 53.56
+  },
+  {
+    "word": "and",
+    "start": 53.56,
+    "end": 54.2
+  },
+  {
+    "word": "glide",
+    "start": 54.2,
+    "end": 54.52
+  },
+  {
+    "word": "at",
+    "start": 54.52,
+    "end": 55.0
+  },
+  {
+    "word": "a",
+    "start": 55.0,
+    "end": 55.06
+  },
+  {
+    "word": "constant",
+    "start": 55.06,
+    "end": 55.38
+  },
+  {
+    "word": "speed.",
+    "start": 55.38,
+    "end": 55.9
+  },
+  {
+    "word": "That",
+    "start": 55.9,
+    "end": 56.56
+  },
+  {
+    "word": "tiny",
+    "start": 56.56,
+    "end": 56.94
+  },
+  {
+    "word": "cushion",
+    "start": 56.94,
+    "end": 57.38
+  },
+  {
+    "word": "absorbs",
+    "start": 57.38,
+    "end": 58.04
+  },
+  {
+    "word": "the",
+    "start": 58.04,
+    "end": 58.58
+  },
+  {
+    "word": "brake",
+    "start": 58.58,
+    "end": 58.96
+  },
+  {
+    "word": "ripple",
+    "start": 58.96,
+    "end": 59.4
+  },
+  {
+    "word": "like",
+    "start": 59.4,
+    "end": 59.72
+  },
+  {
+    "word": "a",
+    "start": 59.72,
+    "end": 59.86
+  },
+  {
+    "word": "sponge,",
+    "start": 59.86,
+    "end": 60.18
+  },
+  {
+    "word": "turning",
+    "start": 60.72,
+    "end": 61.14
+  },
+  {
+    "word": "a",
+    "start": 61.14,
+    "end": 61.32
+  },
+  {
+    "word": "dead",
+    "start": 61.32,
+    "end": 61.5
+  },
+  {
+    "word": "stop",
+    "start": 61.5,
+    "end": 61.9
+  },
+  {
+    "word": "back",
+    "start": 61.9,
+    "end": 62.28
+  },
+  {
+    "word": "into",
+    "start": 62.28,
+    "end": 62.48
+  },
+  {
+    "word": "smooth",
+    "start": 62.48,
+    "end": 62.86
+  },
+  {
+    "word": "green",
+    "start": 62.86,
+    "end": 63.48
+  },
+  {
+    "word": "flow.",
+    "start": 63.48,
+    "end": 64.0
+  },
+  {
+    "word": "Congrats,",
+    "start": 64.62,
+    "end": 65.04
+  },
+  {
+    "word": "you",
+    "start": 65.48,
+    "end": 65.72
+  },
+  {
+    "word": "just",
+    "start": 65.72,
+    "end": 65.92
+  },
+  {
+    "word": "deleted",
+    "start": 65.92,
+    "end": 66.34
+  },
+  {
+    "word": "a",
+    "start": 66.34,
+    "end": 66.58
+  },
+  {
+    "word": "phantom",
+    "start": 66.58,
+    "end": 66.92
+  },
+  {
+    "word": "traffic",
+    "start": 66.92,
+    "end": 67.38
+  },
+  {
+    "word": "jam.",
+    "start": 67.38,
+    "end": 67.82
+  },
+  {
+    "word": "Sometimes",
+    "start": 68.42,
+    "end": 68.74
+  },
+  {
+    "word": "slowing",
+    "start": 68.74,
+    "end": 69.34
+  },
+  {
+    "word": "down",
+    "start": 69.34,
+    "end": 69.8
+  },
+  {
+    "word": "a",
+    "start": 69.8,
+    "end": 69.96
+  },
+  {
+    "word": "little",
+    "start": 69.96,
+    "end": 70.18
+  },
+  {
+    "word": "helps",
+    "start": 70.18,
+    "end": 70.62
+  },
+  {
+    "word": "everyone",
+    "start": 70.62,
+    "end": 71.14
+  },
+  {
+    "word": "move",
+    "start": 71.14,
+    "end": 71.7
+  },
+  {
+    "word": "faster.",
+    "start": 71.7,
+    "end": 72.2
+  },
+  {
+    "word": "What",
+    "start": 73.2,
+    "end": 73.38
+  },
+  {
+    "word": "should",
+    "start": 73.38,
+    "end": 73.58
+  },
+  {
+    "word": "we",
+    "start": 73.58,
+    "end": 73.74
+  },
+  {
+    "word": "explain",
+    "start": 73.74,
+    "end": 74.0
+  },
+  {
+    "word": "next?",
+    "start": 74.0,
+    "end": 74.72
+  },
+  {
+    "word": "Comment",
+    "start": 75.14,
+    "end": 75.3
+  },
+  {
+    "word": "below.",
+    "start": 75.3,
+    "end": 75.78
+  }
+]

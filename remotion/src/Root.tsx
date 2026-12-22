@@ -23,6 +23,10 @@ import { DoorwayEffectShort } from "./Shorts/DoorwayEffectShort";
 import { SidewalkDanceShort } from "./Shorts/SidewalkDanceShort";
 import { ForgetNamesShort } from "./Shorts/ForgetNamesShort";
 import { DisciplineReplicaShort } from "./Shorts/DisciplineReplicaShort";
+import {
+  PenjaraReplicaShort,
+  PENJARA_REPLICA_FRAMES,
+} from "./Shorts/PenjaraReplicaShort";
 import narrationManifest from "./Shorts/data/narrationManifest.json";
 import stardustManifest from "./Shorts/data/stardustManifest.json";
 import sunPastManifest from "./Shorts/data/sunPastManifest.json";
@@ -153,6 +157,14 @@ export const RemotionRoot: React.FC = () => {
           component={SleepParadoxShort}
           durationInFrames={SLEEP_DURATION_FRAMES}
           fps={60}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PenjaraReplicaShort"
+          component={PenjaraReplicaShort}
+          durationInFrames={PENJARA_REPLICA_FRAMES}
+          fps={30}
           width={1080}
           height={1920}
         />
