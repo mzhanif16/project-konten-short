@@ -23,7 +23,8 @@ blender/render/
 *.log
 **/out/
 **/sb/
-**/render/frames/
+**/render/
+**/proof/
 **/tmp_vo/
 **/tmp_name/
 **/tmp_sidewalk/

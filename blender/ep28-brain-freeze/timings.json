@@ -1,0 +1,959 @@
+{
+  "voice": "ref_clean.wav (f5_tts_mlx)",
+  "duration": 47.059,
+  "audioDuration": 46.509,
+  "cues": {
+    "stabbed": 5.54,
+    "mythBust": 7.44,
+    "coldShock": 9.8,
+    "warmRush": 18.08,
+    "painNerve": 25.32,
+    "fixStart": 32.22,
+    "relief": 39.94,
+    "outro": 44.18
+  },
+  "words": [
+    {
+      "text": "Ever",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "text": "take",
+      "start": 0.3,
+      "end": 0.54
+    },
+    {
+      "text": "a",
+      "start": 0.54,
+      "end": 0.68
+    },
+    {
+      "text": "huge",
+      "start": 0.68,
+      "end": 0.98
+    },
+    {
+      "text": "sip",
+      "start": 0.98,
+      "end": 1.44
+    },
+    {
+      "text": "of",
+      "start": 1.44,
+      "end": 1.6
+    },
+    {
+      "text": "an",
+      "start": 1.6,
+      "end": 1.72
+    },
+    {
+      "text": "iced",
+      "start": 1.72,
+      "end": 2.06
+    },
+    {
+      "text": "drink",
+      "start": 2.06,
+      "end": 2.3
+    },
+    {
+      "text": "and",
+      "start": 2.3,
+      "end": 3.02
+    },
+    {
+      "text": "suddenly",
+      "start": 3.02,
+      "end": 3.4
+    },
+    {
+      "text": "feel",
+      "start": 3.4,
+      "end": 3.74
+    },
+    {
+      "text": "like",
+      "start": 3.74,
+      "end": 3.94
+    },
+    {
+      "text": "your",
+      "start": 3.94,
+      "end": 4.08
+    },
+    {
+      "text": "forehead",
+      "start": 4.08,
+      "end": 4.38
+    },
+    {
+      "text": "just",
+      "start": 4.38,
+      "end": 5.34
+    },
+    {
+      "text": "got",
+      "start": 5.34,
+      "end": 5.54
+    },
+    {
+      "text": "stabbed.",
+      "start": 5.54,
+      "end": 5.94
+    },
+    {
+      "text": "That",
+      "start": 6.56,
+      "end": 6.78
+    },
+    {
+      "text": "is",
+      "start": 6.78,
+      "end": 6.98
+    },
+    {
+      "text": "not",
+      "start": 6.98,
+      "end": 7.22
+    },
+    {
+      "text": "your",
+      "start": 7.22,
+      "end": 7.44
+    },
+    {
+      "text": "brain",
+      "start": 7.44,
+      "end": 7.84
+    },
+    {
+      "text": "freezing",
+      "start": 7.84,
+      "end": 8.16
+    },
+    {
+      "text": "at",
+      "start": 8.16,
+      "end": 8.52
+    },
+    {
+      "text": "all.",
+      "start": 8.52,
+      "end": 8.7
+    },
+    {
+      "text": "The",
+      "start": 9.3,
+      "end": 9.32
+    },
+    {
+      "text": "second",
+      "start": 9.32,
+      "end": 9.8
+    },
+    {
+      "text": "icy",
+      "start": 9.8,
+      "end": 10.16
+    },
+    {
+      "text": "liquid",
+      "start": 10.16,
+      "end": 10.68
+    },
+    {
+      "text": "hits",
+      "start": 10.68,
+      "end": 11.02
+    },
+    {
+      "text": "the",
+      "start": 11.02,
+      "end": 11.3
+    },
+    {
+      "text": "roof",
+      "start": 11.3,
+      "end": 11.62
+    },
+    {
+      "text": "of",
+      "start": 11.62,
+      "end": 11.84
+    },
+    {
+      "text": "your",
+      "start": 11.84,
+      "end": 12.0
+    },
+    {
+      "text": "mouth.",
+      "start": 12.0,
+      "end": 12.3
+    },
+    {
+      "text": "Blood",
+      "start": 12.86,
+      "end": 13.04
+    },
+    {
+      "text": "vessels",
+      "start": 13.04,
+      "end": 13.38
+    },
+    {
+      "text": "above",
+      "start": 13.38,
+      "end": 13.8
+    },
+    {
+      "text": "your",
+      "start": 13.8,
+      "end": 14.22
+    },
+    {
+      "text": "throat",
+      "start": 14.22,
+      "end": 14.64
+    },
+    {
+      "text": "slam",
+      "start": 14.64,
+      "end": 15.14
+    },
+    {
+      "text": "shut",
+      "start": 15.14,
+      "end": 15.54
+    },
+    {
+      "text": "from",
+      "start": 15.54,
+      "end": 15.8
+    },
+    {
+      "text": "the",
+      "start": 15.8,
+      "end": 15.94
+    },
+    {
+      "text": "cold",
+      "start": 15.94,
+      "end": 16.2
+    },
+    {
+      "text": "shock.",
+      "start": 16.2,
+      "end": 16.54
+    },
+    {
+      "text": "Your",
+      "start": 17.02,
+      "end": 17.12
+    },
+    {
+      "text": "body",
+      "start": 17.12,
+      "end": 17.34
+    },
+    {
+      "text": "panics",
+      "start": 17.34,
+      "end": 17.92
+    },
+    {
+      "text": "and",
+      "start": 17.92,
+      "end": 18.08
+    },
+    {
+      "text": "rushes",
+      "start": 18.08,
+      "end": 18.34
+    },
+    {
+      "text": "warm",
+      "start": 18.34,
+      "end": 18.8
+    },
+    {
+      "text": "blood",
+      "start": 18.8,
+      "end": 19.14
+    },
+    {
+      "text": "right",
+      "start": 19.14,
+      "end": 19.42
+    },
+    {
+      "text": "back",
+      "start": 19.42,
+      "end": 19.74
+    },
+    {
+      "text": "in,",
+      "start": 19.74,
+      "end": 20.0
+    },
+    {
+      "text": "making",
+      "start": 20.34,
+      "end": 20.68
+    },
+    {
+      "text": "that",
+      "start": 20.68,
+      "end": 20.94
+    },
+    {
+      "text": "artery",
+      "start": 20.94,
+      "end": 21.26
+    },
+    {
+      "text": "swell",
+      "start": 21.26,
+      "end": 21.78
+    },
+    {
+      "text": "fast.",
+      "start": 21.78,
+      "end": 22.28
+    },
+    {
+      "text": "Sudden",
+      "start": 22.86,
+      "end": 23.14
+    },
+    {
+      "text": "expansion",
+      "start": 23.14,
+      "end": 23.7
+    },
+    {
+      "text": "presses",
+      "start": 23.7,
+      "end": 24.2
+    },
+    {
+      "text": "straight",
+      "start": 24.2,
+      "end": 24.7
+    },
+    {
+      "text": "on",
+      "start": 24.7,
+      "end": 25.0
+    },
+    {
+      "text": "a",
+      "start": 25.0,
+      "end": 25.32
+    },
+    {
+      "text": "nerve",
+      "start": 25.32,
+      "end": 25.7
+    },
+    {
+      "text": "connected",
+      "start": 25.7,
+      "end": 26.32
+    },
+    {
+      "text": "directly",
+      "start": 26.32,
+      "end": 27.12
+    },
+    {
+      "text": "to",
+      "start": 27.12,
+      "end": 27.5
+    },
+    {
+      "text": "your",
+      "start": 27.5,
+      "end": 27.62
+    },
+    {
+      "text": "forehead.",
+      "start": 27.62,
+      "end": 28.08
+    },
+    {
+      "text": "So",
+      "start": 28.82,
+      "end": 29.1
+    },
+    {
+      "text": "your",
+      "start": 29.1,
+      "end": 29.26
+    },
+    {
+      "text": "brain",
+      "start": 29.26,
+      "end": 29.6
+    },
+    {
+      "text": "thinks",
+      "start": 29.6,
+      "end": 30.14
+    },
+    {
+      "text": "the",
+      "start": 30.14,
+      "end": 30.32
+    },
+    {
+      "text": "pain",
+      "start": 30.32,
+      "end": 30.62
+    },
+    {
+      "text": "is",
+      "start": 30.62,
+      "end": 30.92
+    },
+    {
+      "text": "up",
+      "start": 30.92,
+      "end": 31.1
+    },
+    {
+      "text": "there.",
+      "start": 31.1,
+      "end": 31.38
+    },
+    {
+      "text": "Want",
+      "start": 31.84,
+      "end": 32.02
+    },
+    {
+      "text": "to",
+      "start": 32.02,
+      "end": 32.22
+    },
+    {
+      "text": "stop",
+      "start": 32.22,
+      "end": 32.48
+    },
+    {
+      "text": "it",
+      "start": 32.48,
+      "end": 32.66
+    },
+    {
+      "text": "in",
+      "start": 32.66,
+      "end": 32.78
+    },
+    {
+      "text": "five",
+      "start": 32.78,
+      "end": 33.02
+    },
+    {
+      "text": "seconds?",
+      "start": 33.02,
+      "end": 33.54
+    },
+    {
+      "text": "Press",
+      "start": 34.08,
+      "end": 34.24
+    },
+    {
+      "text": "your",
+      "start": 34.24,
+      "end": 34.5
+    },
+    {
+      "text": "warm",
+      "start": 34.5,
+      "end": 34.88
+    },
+    {
+      "text": "tongue",
+      "start": 34.88,
+      "end": 35.24
+    },
+    {
+      "text": "flat",
+      "start": 35.24,
+      "end": 35.68
+    },
+    {
+      "text": "against",
+      "start": 35.68,
+      "end": 36.42
+    },
+    {
+      "text": "the",
+      "start": 36.42,
+      "end": 36.82
+    },
+    {
+      "text": "roof",
+      "start": 36.82,
+      "end": 37.06
+    },
+    {
+      "text": "of",
+      "start": 37.06,
+      "end": 37.3
+    },
+    {
+      "text": "your",
+      "start": 37.3,
+      "end": 37.46
+    },
+    {
+      "text": "mouth.",
+      "start": 37.46,
+      "end": 37.78
+    },
+    {
+      "text": "It",
+      "start": 38.34,
+      "end": 38.4
+    },
+    {
+      "text": "warms",
+      "start": 38.4,
+      "end": 38.8
+    },
+    {
+      "text": "the",
+      "start": 38.8,
+      "end": 38.9
+    },
+    {
+      "text": "spot",
+      "start": 38.9,
+      "end": 39.1
+    },
+    {
+      "text": "fast,",
+      "start": 39.1,
+      "end": 39.42
+    },
+    {
+      "text": "relaxes",
+      "start": 39.94,
+      "end": 40.54
+    },
+    {
+      "text": "the",
+      "start": 40.54,
+      "end": 40.72
+    },
+    {
+      "text": "artery,",
+      "start": 40.72,
+      "end": 40.9
+    },
+    {
+      "text": "and",
+      "start": 41.54,
+      "end": 41.6
+    },
+    {
+      "text": "kills",
+      "start": 41.6,
+      "end": 41.86
+    },
+    {
+      "text": "the",
+      "start": 41.86,
+      "end": 42.12
+    },
+    {
+      "text": "headache",
+      "start": 42.12,
+      "end": 42.38
+    },
+    {
+      "text": "faster.",
+      "start": 42.38,
+      "end": 42.78
+    },
+    {
+      "text": "What",
+      "start": 43.66,
+      "end": 43.82
+    },
+    {
+      "text": "should",
+      "start": 43.82,
+      "end": 44.04
+    },
+    {
+      "text": "we",
+      "start": 44.04,
+      "end": 44.18
+    },
+    {
+      "text": "explain",
+      "start": 44.18,
+      "end": 44.42
+    },
+    {
+      "text": "next?",
+      "start": 44.42,
+      "end": 44.96
+    },
+    {
+      "text": "Comment",
+      "start": 45.64,
+      "end": 45.64
+    },
+    {
+      "text": "below.",
+      "start": 45.64,
+      "end": 46.02
+    }
+  ],
+  "captions": [
+    {
+      "text": "Ever take",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "text": "a huge",
+      "start": 0.54,
+      "end": 0.98
+    },
+    {
+      "text": "sip of",
+      "start": 0.98,
+      "end": 1.6
+    },
+    {
+      "text": "an iced",
+      "start": 1.6,
+      "end": 2.06
+    },
+    {
+      "text": "drink and",
+      "start": 2.06,
+      "end": 3.02
+    },
+    {
+      "text": "suddenly feel",
+      "start": 3.02,
+      "end": 3.74
+    },
+    {
+      "text": "like your",
+      "start": 3.74,
+      "end": 4.08
+    },
+    {
+      "text": "forehead just",
+      "start": 4.08,
+      "end": 5.34
+    },
+    {
+      "text": "got stabbed.",
+      "start": 5.34,
+      "end": 5.94
+    },
+    {
+      "text": "That is",
+      "start": 6.56,
+      "end": 6.98
+    },
+    {
+      "text": "not your",
+      "start": 6.98,
+      "end": 7.44
+    },
+    {
+      "text": "brain freezing",
+      "start": 7.44,
+      "end": 8.16
+    },
+    {
+      "text": "at all.",
+      "start": 8.16,
+      "end": 8.7
+    },
+    {
+      "text": "The second",
+      "start": 9.3,
+      "end": 9.8
+    },
+    {
+      "text": "icy liquid",
+      "start": 9.8,
+      "end": 10.68
+    },
+    {
+      "text": "hits the",
+      "start": 10.68,
+      "end": 11.3
+    },
+    {
+      "text": "roof of",
+      "start": 11.3,
+      "end": 11.84
+    },
+    {
+      "text": "your mouth.",
+      "start": 11.84,
+      "end": 12.3
+    },
+    {
+      "text": "Blood vessels",
+      "start": 12.86,
+      "end": 13.38
+    },
+    {
+      "text": "above your",
+      "start": 13.38,
+      "end": 14.22
+    },
+    {
+      "text": "throat slam",
+      "start": 14.22,
+      "end": 15.14
+    },
+    {
+      "text": "shut from",
+      "start": 15.14,
+      "end": 15.8
+    },
+    {
+      "text": "the cold",
+      "start": 15.8,
+      "end": 16.2
+    },
+    {
+      "text": "shock.",
+      "start": 16.2,
+      "end": 16.54
+    },
+    {
+      "text": "Your body",
+      "start": 17.02,
+      "end": 17.34
+    },
+    {
+      "text": "panics and",
+      "start": 17.34,
+      "end": 18.08
+    },
+    {
+      "text": "rushes warm",
+      "start": 18.08,
+      "end": 18.8
+    },
+    {
+      "text": "blood right",
+      "start": 18.8,
+      "end": 19.42
+    },
+    {
+      "text": "back in,",
+      "start": 19.42,
+      "end": 20.0
+    },
+    {
+      "text": "making that",
+      "start": 20.34,
+      "end": 20.94
+    },
+    {
+      "text": "artery swell",
+      "start": 20.94,
+      "end": 21.78
+    },
+    {
+      "text": "fast.",
+      "start": 21.78,
+      "end": 22.28
+    },
+    {
+      "text": "Sudden",
+      "start": 22.86,
+      "end": 23.14
+    },
+    {
+      "text": "expansion",
+      "start": 23.14,
+      "end": 23.7
+    },
+    {
+      "text": "presses",
+      "start": 23.7,
+      "end": 24.2
+    },
+    {
+      "text": "straight on",
+      "start": 24.2,
+      "end": 25.0
+    },
+    {
+      "text": "a nerve",
+      "start": 25.0,
+      "end": 25.7
+    },
+    {
+      "text": "connected",
+      "start": 25.7,
+      "end": 26.32
+    },
+    {
+      "text": "directly to",
+      "start": 26.32,
+      "end": 27.5
+    },
+    {
+      "text": "your forehead.",
+      "start": 27.5,
+      "end": 28.08
+    },
+    {
+      "text": "So your",
+      "start": 28.82,
+      "end": 29.26
+    },
+    {
+      "text": "brain thinks",
+      "start": 29.26,
+      "end": 30.14
+    },
+    {
+      "text": "the pain",
+      "start": 30.14,
+      "end": 30.62
+    },
+    {
+      "text": "is up",
+      "start": 30.62,
+      "end": 31.1
+    },
+    {
+      "text": "there.",
+      "start": 31.1,
+      "end": 31.38
+    },
+    {
+      "text": "Want to",
+      "start": 31.84,
+      "end": 32.22
+    },
+    {
+      "text": "stop it",
+      "start": 32.22,
+      "end": 32.66
+    },
+    {
+      "text": "in five",
+      "start": 32.66,
+      "end": 33.02
+    },
+    {
+      "text": "seconds?",
+      "start": 33.02,
+      "end": 33.54
+    },
+    {
+      "text": "Press your",
+      "start": 34.08,
+      "end": 34.5
+    },
+    {
+      "text": "warm tongue",
+      "start": 34.5,
+      "end": 35.24
+    },
+    {
+      "text": "flat against",
+      "start": 35.24,
+      "end": 36.42
+    },
+    {
+      "text": "the roof",
+      "start": 36.42,
+      "end": 37.06
+    },
+    {
+      "text": "of your",
+      "start": 37.06,
+      "end": 37.46
+    },
+    {
+      "text": "mouth.",
+      "start": 37.46,
+      "end": 37.78
+    },
+    {
+      "text": "It warms",
+      "start": 38.34,
+      "end": 38.8
+    },
+    {
+      "text": "the spot",
+      "start": 38.8,
+      "end": 39.1
+    },
+    {
+      "text": "fast,",
+      "start": 39.1,
+      "end": 39.42
+    },
+    {
+      "text": "relaxes the",
+      "start": 39.94,
+      "end": 40.72
+    },
+    {
+      "text": "artery,",
+      "start": 40.72,
+      "end": 40.9
+    },
+    {
+      "text": "and kills",
+      "start": 41.54,
+      "end": 41.86
+    },
+    {
+      "text": "the headache",
+      "start": 41.86,
+      "end": 42.38
+    },
+    {
+      "text": "faster.",
+      "start": 42.38,
+      "end": 42.78
+    },
+    {
+      "text": "What should",
+      "start": 43.66,
+      "end": 44.04
+    },
+    {
+      "text": "we explain",
+      "start": 44.04,
+      "end": 44.42
+    },
+    {
+      "text": "next?",
+      "start": 44.42,
+      "end": 44.96
+    },
+    {
+      "text": "Comment below.",
+      "start": 45.64,
+      "end": 46.02
+    }
+  ]
+}
