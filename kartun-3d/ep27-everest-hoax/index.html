@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>PlainSight EP27 — Everest Fiberglass Peak Hoax (3D PBR Remake)</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.min.js",
+          "three/addons/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <style>
+      @font-face {
+        font-family: Montserrat;
+        src: url('/public/Montserrat.ttf') format('truetype');
+        font-weight: 100 900;
+      }
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #56b4d3;
+      }
+      canvas {
+        display: block;
+        width: 1080px;
+        height: 1920px;
+      }
+      #hud-badge {
+        position: absolute;
+        top: 175px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 15px 40px;
+        border-radius: 999px;
+        background: rgba(15, 23, 42, 0.80);
+        border: 2px solid rgba(56, 189, 248, 0.45);
+        color: #f8fafc;
+        font-family: Montserrat, sans-serif;
+        font-weight: 900;
+        font-size: 36px;
+        letter-spacing: 0.05em;
+        white-space: nowrap;
+        text-transform: uppercase;
+        box-shadow: 0 12px 34px rgba(0, 0, 0, 0.50);
+        opacity: 0;
+        pointer-events: none;
+      }
+      #captions {
+        position: absolute;
+        left: 60px;
+        right: 60px;
+        bottom: 300px;
+        text-align: center;
+        font-family: Montserrat, sans-serif;
+        font-weight: 900;
+        font-size: 72px;
+        line-height: 1.1;
+        color: #ffffff;
+        -webkit-text-stroke: 12px #070b14;
+        paint-order: stroke fill;
+        text-shadow: 0 8px 24px rgba(0, 0, 0, 0.72);
+        pointer-events: none;
+      }
+      #brand {
+        position: absolute;
+        top: 88px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-family: Montserrat, sans-serif;
+        font-size: 34px;
+        font-weight: 900;
+        letter-spacing: 0.05em;
+        color: rgba(255, 255, 255, 0.88);
+        text-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+        pointer-events: none;
+      }
+      #brand span {
+        color: #f97316;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <div id="brand">Plain<span>Sight</span></div>
+    <div id="hud-badge"></div>
+    <div id="captions"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

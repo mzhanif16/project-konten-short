@@ -1,0 +1,857 @@
+{
+  "voice": "ref_clean.wav (f5_tts_mlx)",
+  "duration": 42.184,
+  "audioDuration": 41.634,
+  "cues": {
+    "wireWrap": 2.52,
+    "slice": 7.78,
+    "lift": 10.78,
+    "heli": 14.12,
+    "gallery": 15.62,
+    "reporter": 23.32,
+    "hollow": 27.36,
+    "fiberglass": 30.2,
+    "neverShort": 32.22,
+    "test": 35.88,
+    "outro": 39.16
+  },
+  "words": [
+    {
+      "text": "he",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "climbed",
+      "start": 0.16,
+      "end": 0.44
+    },
+    {
+      "text": "to",
+      "start": 0.44,
+      "end": 0.7
+    },
+    {
+      "text": "the",
+      "start": 0.7,
+      "end": 0.76
+    },
+    {
+      "text": "top",
+      "start": 0.76,
+      "end": 1.08
+    },
+    {
+      "text": "of",
+      "start": 1.08,
+      "end": 1.26
+    },
+    {
+      "text": "Mount",
+      "start": 1.26,
+      "end": 1.52
+    },
+    {
+      "text": "Everest,",
+      "start": 1.52,
+      "end": 1.9
+    },
+    {
+      "text": "wrapped",
+      "start": 2.52,
+      "end": 2.92
+    },
+    {
+      "text": "a",
+      "start": 2.92,
+      "end": 3.22
+    },
+    {
+      "text": "thick",
+      "start": 3.22,
+      "end": 3.48
+    },
+    {
+      "text": "wire",
+      "start": 3.48,
+      "end": 3.84
+    },
+    {
+      "text": "around",
+      "start": 3.84,
+      "end": 4.24
+    },
+    {
+      "text": "the",
+      "start": 4.24,
+      "end": 4.4
+    },
+    {
+      "text": "peak,",
+      "start": 4.4,
+      "end": 4.62
+    },
+    {
+      "text": "and",
+      "start": 5.08,
+      "end": 5.34
+    },
+    {
+      "text": "powered",
+      "start": 5.34,
+      "end": 5.86
+    },
+    {
+      "text": "up",
+      "start": 5.86,
+      "end": 6.1
+    },
+    {
+      "text": "the",
+      "start": 6.1,
+      "end": 6.3
+    },
+    {
+      "text": "engine.",
+      "start": 6.3,
+      "end": 6.58
+    },
+    {
+      "text": "Then",
+      "start": 7.22,
+      "end": 7.46
+    },
+    {
+      "text": "he",
+      "start": 7.46,
+      "end": 7.78
+    },
+    {
+      "text": "drove",
+      "start": 7.78,
+      "end": 8.02
+    },
+    {
+      "text": "the",
+      "start": 8.02,
+      "end": 8.28
+    },
+    {
+      "text": "wire",
+      "start": 8.28,
+      "end": 8.66
+    },
+    {
+      "text": "straight",
+      "start": 8.66,
+      "end": 9.12
+    },
+    {
+      "text": "through",
+      "start": 9.12,
+      "end": 9.5
+    },
+    {
+      "text": "until",
+      "start": 9.5,
+      "end": 10.18
+    },
+    {
+      "text": "he",
+      "start": 10.18,
+      "end": 10.5
+    },
+    {
+      "text": "sliced",
+      "start": 10.5,
+      "end": 10.78
+    },
+    {
+      "text": "six",
+      "start": 10.78,
+      "end": 11.5
+    },
+    {
+      "text": "feet",
+      "start": 11.5,
+      "end": 11.86
+    },
+    {
+      "text": "right",
+      "start": 11.86,
+      "end": 12.18
+    },
+    {
+      "text": "off",
+      "start": 12.18,
+      "end": 12.42
+    },
+    {
+      "text": "the",
+      "start": 12.42,
+      "end": 12.54
+    },
+    {
+      "text": "mountain.",
+      "start": 12.54,
+      "end": 12.78
+    },
+    {
+      "text": "Next,",
+      "start": 13.28,
+      "end": 13.62
+    },
+    {
+      "text": "a",
+      "start": 13.92,
+      "end": 14.12
+    },
+    {
+      "text": "helicopter",
+      "start": 14.12,
+      "end": 14.56
+    },
+    {
+      "text": "carried",
+      "start": 14.56,
+      "end": 15.06
+    },
+    {
+      "text": "it",
+      "start": 15.06,
+      "end": 15.2
+    },
+    {
+      "text": "down",
+      "start": 15.2,
+      "end": 15.38
+    },
+    {
+      "text": "to",
+      "start": 15.38,
+      "end": 15.54
+    },
+    {
+      "text": "a",
+      "start": 15.54,
+      "end": 15.62
+    },
+    {
+      "text": "gallery",
+      "start": 15.62,
+      "end": 15.98
+    },
+    {
+      "text": "where",
+      "start": 15.98,
+      "end": 16.76
+    },
+    {
+      "text": "he",
+      "start": 16.76,
+      "end": 16.98
+    },
+    {
+      "text": "put",
+      "start": 16.98,
+      "end": 17.2
+    },
+    {
+      "text": "it",
+      "start": 17.2,
+      "end": 17.32
+    },
+    {
+      "text": "on",
+      "start": 17.32,
+      "end": 17.46
+    },
+    {
+      "text": "display",
+      "start": 17.46,
+      "end": 17.82
+    },
+    {
+      "text": "surrounded",
+      "start": 17.82,
+      "end": 18.26
+    },
+    {
+      "text": "by",
+      "start": 18.26,
+      "end": 18.74
+    },
+    {
+      "text": "photos",
+      "start": 18.74,
+      "end": 19.14
+    },
+    {
+      "text": "and",
+      "start": 19.14,
+      "end": 19.54
+    },
+    {
+      "text": "videos.",
+      "start": 19.54,
+      "end": 19.86
+    },
+    {
+      "text": "And",
+      "start": 20.58,
+      "end": 20.68
+    },
+    {
+      "text": "almost",
+      "start": 20.68,
+      "end": 21.0
+    },
+    {
+      "text": "everyone",
+      "start": 21.0,
+      "end": 21.6
+    },
+    {
+      "text": "believed",
+      "start": 21.6,
+      "end": 22.18
+    },
+    {
+      "text": "it",
+      "start": 22.18,
+      "end": 22.46
+    },
+    {
+      "text": "until",
+      "start": 22.46,
+      "end": 23.0
+    },
+    {
+      "text": "a",
+      "start": 23.0,
+      "end": 23.32
+    },
+    {
+      "text": "reporter",
+      "start": 23.32,
+      "end": 23.64
+    },
+    {
+      "text": "tapped",
+      "start": 23.64,
+      "end": 23.98
+    },
+    {
+      "text": "the",
+      "start": 23.98,
+      "end": 24.32
+    },
+    {
+      "text": "glass",
+      "start": 24.32,
+      "end": 24.58
+    },
+    {
+      "text": "and",
+      "start": 24.58,
+      "end": 25.2
+    },
+    {
+      "text": "looked",
+      "start": 25.2,
+      "end": 25.34
+    },
+    {
+      "text": "closer.",
+      "start": 25.34,
+      "end": 25.72
+    },
+    {
+      "text": "The",
+      "start": 26.32,
+      "end": 26.4
+    },
+    {
+      "text": "peak",
+      "start": 26.4,
+      "end": 26.64
+    },
+    {
+      "text": "was",
+      "start": 26.64,
+      "end": 26.88
+    },
+    {
+      "text": "completely",
+      "start": 26.88,
+      "end": 27.36
+    },
+    {
+      "text": "hollow",
+      "start": 27.36,
+      "end": 27.78
+    },
+    {
+      "text": "inside",
+      "start": 27.78,
+      "end": 28.12
+    },
+    {
+      "text": "and",
+      "start": 28.12,
+      "end": 29.02
+    },
+    {
+      "text": "made",
+      "start": 29.02,
+      "end": 29.16
+    },
+    {
+      "text": "entirely",
+      "start": 29.16,
+      "end": 29.7
+    },
+    {
+      "text": "out",
+      "start": 29.7,
+      "end": 30.12
+    },
+    {
+      "text": "of",
+      "start": 30.12,
+      "end": 30.2
+    },
+    {
+      "text": "fiberglass.",
+      "start": 30.2,
+      "end": 30.82
+    },
+    {
+      "text": "Everest",
+      "start": 31.58,
+      "end": 31.86
+    },
+    {
+      "text": "was",
+      "start": 31.86,
+      "end": 32.22
+    },
+    {
+      "text": "never",
+      "start": 32.22,
+      "end": 32.56
+    },
+    {
+      "text": "shortened",
+      "start": 32.56,
+      "end": 33.12
+    },
+    {
+      "text": "at",
+      "start": 33.12,
+      "end": 33.4
+    },
+    {
+      "text": "all,",
+      "start": 33.4,
+      "end": 33.64
+    },
+    {
+      "text": "and",
+      "start": 34.22,
+      "end": 34.38
+    },
+    {
+      "text": "the",
+      "start": 34.38,
+      "end": 34.5
+    },
+    {
+      "text": "whole",
+      "start": 34.5,
+      "end": 34.72
+    },
+    {
+      "text": "stunt",
+      "start": 34.72,
+      "end": 35.1
+    },
+    {
+      "text": "was",
+      "start": 35.1,
+      "end": 35.4
+    },
+    {
+      "text": "just",
+      "start": 35.4,
+      "end": 35.72
+    },
+    {
+      "text": "a",
+      "start": 35.72,
+      "end": 35.88
+    },
+    {
+      "text": "test",
+      "start": 35.88,
+      "end": 36.22
+    },
+    {
+      "text": "to",
+      "start": 36.22,
+      "end": 36.56
+    },
+    {
+      "text": "see",
+      "start": 36.56,
+      "end": 36.78
+    },
+    {
+      "text": "what",
+      "start": 36.78,
+      "end": 36.96
+    },
+    {
+      "text": "people",
+      "start": 36.96,
+      "end": 37.28
+    },
+    {
+      "text": "would",
+      "start": 37.28,
+      "end": 37.56
+    },
+    {
+      "text": "believe.",
+      "start": 37.56,
+      "end": 37.92
+    },
+    {
+      "text": "What",
+      "start": 38.56,
+      "end": 38.82
+    },
+    {
+      "text": "should",
+      "start": 38.82,
+      "end": 39.0
+    },
+    {
+      "text": "we",
+      "start": 39.0,
+      "end": 39.16
+    },
+    {
+      "text": "explain",
+      "start": 39.16,
+      "end": 39.46
+    },
+    {
+      "text": "next?",
+      "start": 39.46,
+      "end": 40.12
+    },
+    {
+      "text": "Comment",
+      "start": 40.56,
+      "end": 40.74
+    },
+    {
+      "text": "below.",
+      "start": 40.74,
+      "end": 41.16
+    }
+  ],
+  "captions": [
+    {
+      "text": "he climbed",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "text": "to the",
+      "start": 0.44,
+      "end": 0.76
+    },
+    {
+      "text": "top of",
+      "start": 0.76,
+      "end": 1.26
+    },
+    {
+      "text": "Mount Everest,",
+      "start": 1.26,
+      "end": 1.9
+    },
+    {
+      "text": "wrapped a",
+      "start": 2.52,
+      "end": 3.22
+    },
+    {
+      "text": "thick wire",
+      "start": 3.22,
+      "end": 3.84
+    },
+    {
+      "text": "around the",
+      "start": 3.84,
+      "end": 4.4
+    },
+    {
+      "text": "peak,",
+      "start": 4.4,
+      "end": 4.62
+    },
+    {
+      "text": "and powered",
+      "start": 5.08,
+      "end": 5.86
+    },
+    {
+      "text": "up the",
+      "start": 5.86,
+      "end": 6.3
+    },
+    {
+      "text": "engine.",
+      "start": 6.3,
+      "end": 6.58
+    },
+    {
+      "text": "Then he",
+      "start": 7.22,
+      "end": 7.78
+    },
+    {
+      "text": "drove the",
+      "start": 7.78,
+      "end": 8.28
+    },
+    {
+      "text": "wire straight",
+      "start": 8.28,
+      "end": 9.12
+    },
+    {
+      "text": "through until",
+      "start": 9.12,
+      "end": 10.18
+    },
+    {
+      "text": "he sliced",
+      "start": 10.18,
+      "end": 10.78
+    },
+    {
+      "text": "six feet",
+      "start": 10.78,
+      "end": 11.86
+    },
+    {
+      "text": "right off",
+      "start": 11.86,
+      "end": 12.42
+    },
+    {
+      "text": "the mountain.",
+      "start": 12.42,
+      "end": 12.78
+    },
+    {
+      "text": "Next,",
+      "start": 13.28,
+      "end": 13.62
+    },
+    {
+      "text": "a helicopter",
+      "start": 13.92,
+      "end": 14.56
+    },
+    {
+      "text": "carried it",
+      "start": 14.56,
+      "end": 15.2
+    },
+    {
+      "text": "down to",
+      "start": 15.2,
+      "end": 15.54
+    },
+    {
+      "text": "a gallery",
+      "start": 15.54,
+      "end": 15.98
+    },
+    {
+      "text": "where he",
+      "start": 15.98,
+      "end": 16.98
+    },
+    {
+      "text": "put it",
+      "start": 16.98,
+      "end": 17.32
+    },
+    {
+      "text": "on display",
+      "start": 17.32,
+      "end": 17.82
+    },
+    {
+      "text": "surrounded by",
+      "start": 17.82,
+      "end": 18.74
+    },
+    {
+      "text": "photos and",
+      "start": 18.74,
+      "end": 19.54
+    },
+    {
+      "text": "videos.",
+      "start": 19.54,
+      "end": 19.86
+    },
+    {
+      "text": "And almost",
+      "start": 20.58,
+      "end": 21.0
+    },
+    {
+      "text": "everyone",
+      "start": 21.0,
+      "end": 21.6
+    },
+    {
+      "text": "believed it",
+      "start": 21.6,
+      "end": 22.46
+    },
+    {
+      "text": "until a",
+      "start": 22.46,
+      "end": 23.32
+    },
+    {
+      "text": "reporter tapped",
+      "start": 23.32,
+      "end": 23.98
+    },
+    {
+      "text": "the glass",
+      "start": 23.98,
+      "end": 24.58
+    },
+    {
+      "text": "and looked",
+      "start": 24.58,
+      "end": 25.34
+    },
+    {
+      "text": "closer.",
+      "start": 25.34,
+      "end": 25.72
+    },
+    {
+      "text": "The peak",
+      "start": 26.32,
+      "end": 26.64
+    },
+    {
+      "text": "was completely",
+      "start": 26.64,
+      "end": 27.36
+    },
+    {
+      "text": "hollow inside",
+      "start": 27.36,
+      "end": 28.12
+    },
+    {
+      "text": "and made",
+      "start": 28.12,
+      "end": 29.16
+    },
+    {
+      "text": "entirely out",
+      "start": 29.16,
+      "end": 30.12
+    },
+    {
+      "text": "of fiberglass.",
+      "start": 30.12,
+      "end": 30.82
+    },
+    {
+      "text": "Everest was",
+      "start": 31.58,
+      "end": 32.22
+    },
+    {
+      "text": "never shortened",
+      "start": 32.22,
+      "end": 33.12
+    },
+    {
+      "text": "at all,",
+      "start": 33.12,
+      "end": 33.64
+    },
+    {
+      "text": "and the",
+      "start": 34.22,
+      "end": 34.5
+    },
+    {
+      "text": "whole stunt",
+      "start": 34.5,
+      "end": 35.1
+    },
+    {
+      "text": "was just",
+      "start": 35.1,
+      "end": 35.72
+    },
+    {
+      "text": "a test",
+      "start": 35.72,
+      "end": 36.22
+    },
+    {
+      "text": "to see",
+      "start": 36.22,
+      "end": 36.78
+    },
+    {
+      "text": "what people",
+      "start": 36.78,
+      "end": 37.28
+    },
+    {
+      "text": "would believe.",
+      "start": 37.28,
+      "end": 37.92
+    },
+    {
+      "text": "What should",
+      "start": 38.56,
+      "end": 39.0
+    },
+    {
+      "text": "we explain",
+      "start": 39.0,
+      "end": 39.46
+    },
+    {
+      "text": "next?",
+      "start": 39.46,
+      "end": 40.12
+    },
+    {
+      "text": "Comment below.",
+      "start": 40.56,
+      "end": 41.16
+    }
+  ]
+}
