@@ -14,6 +14,10 @@ remotion/out/
 # Blender rendered outputs & backup files
 blender/render/
 *.blend1
+**/final_frames/
+**/final_frames_captioned/
+blender/ep30-stuck-freezer/assets/
+rea_out/
 
 # Rendered videos, frame sequences & temp audio/logs
 *.mp4

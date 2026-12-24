@@ -107,3 +107,19 @@ Outputs: `blender/ep28-brain-freeze/Brain_Freeze_EP28_FINAL.mp4`.
 2. **Never touch locked elements** (right-hand cup grip, lighting, exposure, camera framing, or `Basis`/`mouthOpen`/`mouthSmile` shape keys) unless explicitly asked.
 3. **Always verify visually and mathematically (`BVHTree` overlap checks)** before reporting 3D pose/clipping fixes as done.
 4. **Keep git clean:** Never commit `.mp4`, `.blend1`, `proof/`, `render/`, or `tmp_vo/` (already covered by `.gitignore`).
+
+---
+
+## 7. Latest Progress (EP29 Completed & EP30 Active)
+
+### EP29 — *"Why Stopped Escalators Feel So Weird"* (`blender/ep29-stopped-escalator/`) — **COMPLETED (Final Cycles 1080×1920)**
+- `ep29_storyboard.blend`, `audio/master.mp3`, `timings.json`, `scripts/render_final_ep29.py` (Metal GPU 32spp Cycles `1080×1920`, 624 frames = `26.0s` @ 24fps), and `scripts/mux_final_ep29.py` are all finalized and verified.
+- All shoulder deformations fixed (welded armpit seam, Preserve Volume, `1/3` clavicle + `2/3` upper arm), escalator side steel gap sealed (`EscSkirtCover_L`), and final Cycles MP4 rendered cleanly.
+
+### EP30 — *"Why Won't the Freezer Open Again?"* (`blender/ep30-stuck-freezer/`) — **CHARACTER READY FOR APPROVAL → NEXT: STORYBOARD**
+- **New Character (`ep30_character.blend`, 31 MB, self-contained):** Customized from official **Blender Studio "Rain" v4** (Blender 5.2, **CC-BY 4.0** — commercial monetization allowed with credit: `Rain Rig © Blender Foundation | studio.blender.org`, source: `https://studio.blender.org/characters/rain/v4/`).
+- **Outfit & Rig Verified (`character_qa_sheet.jpg`):**
+  - Messy bun flush on head + yellow scrunchie wrapping its base, oversized mint-green long-sleeve hoodie (hood, kangaroo pocket, cream drawstrings), loose heather-grey shorts, conforming procedural striped socks, plush white bunny house slippers with open ankle collars.
+  - Full anatomical legs (thighs → knees → calves → ankles), 1-target eyes (`TGT-Eyes`, zero cross-eye), 100% closed blink (`ACT-Eyelid_Upper/Lower`), full brows/jaw/grimace/smile, clean arm-raise / squat / step deformation.
+- **PlainSight Identity (copied directly from EP28):** `blender/ep28-brain-freeze/Montserrat.ttf`, logo `"Plain"` white + `"Sight"` orange `#F97316` (`36px`, top-center ~8%, blinks orange once in final 1s), cutaway dark navy `(0.015, 0.024, 0.048)` + X-ray blue `(0.48, 0.78, 1.0)` + focus orange `(1.0, 0.45, 0.08)`, caption `74px` white with dark outline & orange keywords.
+- **Next Step at Home:** Once the user approves `character_qa_sheet.jpg`, build the warm kitchen set + side-door fridge/freezer + props and render the **S01–S08 storyboard** (`9:16`, `24 fps`, `27s`).
